@@ -13,7 +13,7 @@ for t,title in zip(ax,['A     Remaining welfare loss','B     Tail after rescalin
     t.grid(axis='y',color='black',alpha=.11,lw=.6)
     t.tick_params(length=0,pad=5)
     t.set_axisbelow(True)
-for h,color,ls in zip([0,1,5,10],['#000000','#3E6253','#000000','#3E6253'],['-','--','-.',':']):
+for h,color,ls in zip([0,1,5,10],['#000000','#287A52','#000000','#287A52'],['-','--','-.',':']):
     R=z['R'];y=z['loss'+str(h)]
     assert abs(y-b['loss'+str(h)]).max()<1e-8 and z['err'+str(h)].max()<1e-8
     t=z['s_I']*100

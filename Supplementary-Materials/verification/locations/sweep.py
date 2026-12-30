@@ -19,11 +19,11 @@ if __name__=='__main__':
             rows.append([b,r,*ce,err]);data.append([r,*ce])
         data=np.array(data)
         print('survival',b,'M-H crossings (lower grid point)',data[:-1,0][np.diff(np.sign(data[:,2]-data[:,3]))!=0])
-        for i,label,c,ls in zip([1,2,3],['55%','70%','90%'],['#000000','#3E6253','#000000'],[':', '-', '--']):
+        for i,label,c,ls in zip([1,2,3],['55%','70%','90%'],['#000000','#287A52','#000000'],[':', '-', '--']):
             ax.plot(data[:,0],data[:,i],ls=ls,label=label,color=c,lw=2.3)
         for v in [.1,2.5]:ax.axvline(v,ls=':',lw=.9,color='#000000')
         ax.set_xlim(0,4);ax.set_ylim(bottom=0)
-        ax.set_title(title,loc='left',fontsize=11,weight='bold',color='#3E6253')
+        ax.set_title(title,loc='left',fontsize=11,weight='bold',color='#287A52')
         ax.set_xlabel('Prewar income ratio L / M')
         ax.set_ylabel('Welfare gain from release (%)')
         ax.grid(axis='y',color='black',alpha=.14)

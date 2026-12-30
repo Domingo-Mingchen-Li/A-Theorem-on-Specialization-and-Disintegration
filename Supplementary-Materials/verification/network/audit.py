@@ -24,7 +24,7 @@ for a in ax:
     a.set_xlabel('Relative productivity R')
     a.axvline(2.1,ls=':',color='#000000')
     a.set_xlim(1,4)
-ax[0].plot(d['R'],d['CE'],color='#3E6253',lw=2.5)
+ax[0].plot(d['R'],d['CE'],color='#287A52',lw=2.5)
 ax[0].set_title('A    Welfare gain from release (%)',loc='left')
 ax[1].set_title('B    Production at prewar prices (periods)',loc='left')
 for k,c,l in [('absV','#000000','Inside band'),('V10','#000000','Above floor')]:
