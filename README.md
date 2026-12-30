@@ -20,3 +20,5 @@ The [supplementary materials](Supplementary-Materials/) include the following fi
 ---
 
 I initially conjectured the relationship stated in the theorem, which I discovered by chance during numerical simulations. I distilled it into a proposition. ChatGPT and Gemini contributed to its formal proof and generalization. The results remain preliminary and subject to further review.
+
+<!-- Preliminary version, December 2026 -->
