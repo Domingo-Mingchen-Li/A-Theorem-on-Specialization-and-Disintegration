@@ -1,0 +1,84 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=25mm,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,graphicx,microtype,fancyhdr,xcolor}
+\definecolor{ink}{HTML}{3E6253}
+\definecolor{accent}{HTML}{3E6253}
+\usepackage[colorlinks=true,linkcolor=accent,urlcolor=accent]{hyperref}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small\color{ink}SPECIALIZATION AND DISINTEGRATION}\fancyhead[R]{\small\color{ink}\nouppercase{\rightmark}}\fancyfoot[C]{\thepage}
+\newtheoremstyle{greenhead}{6pt}{6pt}{\itshape}{}{\color{ink}\bfseries}{.}{.5em}{}
+\theoremstyle{greenhead}
+\newtheorem{thm}{Theorem}[section]\newtheorem{lem}[thm]{Lemma}\newtheorem{cor}[thm]{Corollary}
+\newtheorem{prop}[thm]{Proposition}
+\newcommand{\E}{\mathbb E}
+\newcommand{\R}{\mathbb R}
+\newcommand{\st}{\mathcal S}
+\newcommand{\op}{\operatorname}
+\newcommand{\hd}[1]{\par\medskip\noindent\textbf{\color{ink}#1}\quad}
+
+\newcommand{\block}[2]{\clearpage\refstepcounter{part}\setcounter{section}{0}
+\markright{PART \Roman{part}}\addcontentsline{toc}{part}{\Roman{part}. #1}
+{\noindent\small\color{accent}\bfseries PART \Roman{part}\par}\smallskip
+{\noindent\Large\color{ink}\bfseries #1\par}\medskip\noindent #2\par\medskip\hrule}
+\renewcommand{\thesection}{\Roman{part}.\arabic{section}}
+\renewcommand{\theHsection}{\arabic{part}.\arabic{section}}
+\renewcommand{\sectionmark}[1]{}
+\makeatletter
+\renewcommand*\l@section{\@dottedtocline{1}{0em}{4.4em}}
+\makeatother
+\hypersetup{pdftitle={A Theorem on Specialization and Disintegration},pdfauthor={Mingchen Li}}
+\setcounter{tocdepth}{1}
+\setlength\parindent{1.2em}\setlength\emergencystretch{2em}
+
+\newcommand{\sub}[1]{\par\medskip\noindent{\color{ink}\bfseries #1}\par\nobreak}
+\newcommand{\hi}[1]{\textcolor{ink}{\textbf{#1}}}
+\newcommand{\boxline}[1]{\par\smallskip\noindent #1\par}
+\newcommand{\lgt}{\operatorname{logit}}
+\newcommand{\CE}{\operatorname{CE}}
+\newcommand{\Rz}{R_{\mathrm e}}
+\newcommand{\Loss}{\mathcal L}
+\newcommand{\sech}{\operatorname{sech}}
+\begin{document}
+\input{sections/overview}
+\input{sections/scope}
+\clearpage\markright{CONTENTS}\tableofcontents
+\block{Sectoral displacement and aggregate scale}{Start with the adjustment that would be required if each location reached its new steady state. The composition of production and the scale of the economy can move quite differently.}
+\input{sections/static_displacement}
+\input{sections/static_ces}
+\input{sections/static_scale}
+\input{sections/static_vectors}
+\input{sections/static_fixed}
+\input{sections/static_validation}
+\block{Inherited capital and transitional welfare}{Now let the location choose investment and consumption at every date. A resource comparison links an impact efficiency loss to the entire optimal transition. This part gives the main welfare theorem.}
+\input{sections/allocation_core}
+\input{sections/allocation_ces}
+\input{sections/allocation_general}
+\input{sections/allocation_many}
+\input{sections/allocation_factors}
+\input{sections/allocation_hetero}
+\input{sections/allocation_spatial}
+\input{sections/allocation_local}
+\input{sections/allocation_delay}
+\input{sections/allocation_edge}
+\input{sections/allocation_partial}
+\input{sections/allocation_figures}
+\block{Local budgets, prices and recovery}{With a separate budget, the price at which a location trades changes when its factors become mobile. The experiment here releases inherited assignments. Its welfare effects can be signed.}
+\input{sections/network_eight}
+\input{sections/network_sharp}
+\input{sections/network_output}
+\input{sections/network_exactcheck}
+\input{sections/network_net}
+\input{sections/network_tailnet}
+\input{sections/network_unequal}
+\input{sections/network_capital}
+\input{sections/network_recovery}
+\input{sections/network_audit}
+\block{Comparing locations in one union}{Hold the union fixed and compare its members. The intervention can free everyone at once or one location at a time. Only the latter experiment gives each location its own counterfactual price path.}
+\input{sections/locations_common}
+\input{sections/locations_balanced}
+\input{sections/locations_finite}
+\input{sections/locations_trio}
+\block{When is the peak unique?}{Here total capital is fixed. A depreciation floor can bind for several dates. I return to a two-good symmetric planner to isolate the additional restrictions needed for strict unimodality. Equation and proposition numbers in this part are local.}
+\input{sections/benchmark}
+\clearpage\markright{DISCUSSION}
+\input{sections/discussion}
+\end{document}

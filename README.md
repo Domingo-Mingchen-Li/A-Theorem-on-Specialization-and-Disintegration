@@ -2,7 +2,11 @@
 
 > **Theorem.** The transitional welfare loss suffered by a location following the dissolution of an economic union exhibits an inverted U-shaped relationship with its degree of specialization prior to dissolution.
 
-In the manuscript, I derive conditions under which this relationship holds and examine when it extends to comparisons across locations within the same union. The inverted U allows for multiple peaks.
+Why might a location with an intermediate degree of specialization face the largest adjustment costs? A diversified location may already produce much of what it needs after dissolution. A highly specialized location may retain a sufficiently strong comparative advantage to sustain its leading industry even after trade barriers rise. At intermediate levels of specialization, however, the expansion of that industry may have depended heavily on access to the union's internal market.
+
+Under the conditions I establish in the [manuscript](manuscript/Theorem.pdf), the inverted U also arises in the sectoral distance between the pre- and post-dissolution steady states, the time required to approach the new steady state, and transitional output gaps. These results provide a lens for interpreting differences in post-dissolution dynamics across locations.
+
+The welfare result holds across a broad class of economic environments. It does not hinge on a single functional form for preferences or production. I examine which assumptions each extension requires and when the relationship carries over to comparisons across locations within the same union. The inverted U allows for multiple peaks.
 
 ## Repository contents
 

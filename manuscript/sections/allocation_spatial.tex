@@ -1,0 +1,63 @@
+\section{An asymmetric network with equilibrium goods prices}
+\label{sec:network}
+Remove mirror symmetry. Locations trade intermediates and pool a transferable final good for consumption and investment. At location $l$ the unit used for final output is the Cobb--Douglas composite $\prod_j(c_{lj}/\gamma_j)^{\gamma_j}$ of delivered goods, where $\sum\gamma_j=1$, $\gamma_j>0$. To give every destination positive final demand, let the network final good be the Cobb--Douglas aggregate of these composites with weights $w_l>0$, $\sum w_l=1$, dividing each composite by its weight. Equivalently the network has a single constant-returns final sector using delivered inputs with weights $w_l\gamma_j$ and the corresponding normalization. It can be consumed or invested anywhere. Consumption risk is fully shared with fixed consumption shares. This defines a pooled planner, with competitive supporting prices, not a model of independent national budgets.
+
+At each of $n$ locations the $n$ sector technologies before normalization are
+\[
+       y_{ij}=h_i e^{x\,{\bf1}_{i=j}} k_{ij}^{\alpha},\qquad
+       h_i>0,\quad w_i=\frac{h_i^p}{\sum_l h_l^p}.
+\]
+Initially all iceberg costs are one. Subsequently $\tau_{ilj}\in(1,\bar\tau]$ for $i\ne l$ are arbitrary directed delivered-unit costs, with domestic cost one. If routing is allowed take the least-cost routes. The optimized frontier $F$ maximizes final output over shipments $d_{ilj}$ with $\sum_l \tau_{ilj}d_{ilj}\le y_{ij}$ and $c_{lj}=\sum_i d_{ilj}$. Concavity follows by pooling, continuity by scaling down shipments source by source when supplies fall, and homogeneity has degree $\alpha$. At a positive solution the destination value of a marginal delivered unit is $w_l\gamma_j F/c_{lj}$. Origins ship only to maximizers of that value divided by route cost. These are endogenous market-clearing prices. Diminishing returns can be supported by a fixed local factor receiving the residual. Investment uses the common law of Section~II.1 and $\phi$ is twice continuously differentiable near replacement with $\phi'(\delta)=0$.
+
+\hd{The reset}
+Fix any nonempty subset $\mathcal J$ of locations, including a singleton. At date zero only these locations may reassign capital among their own sectors; no inherited capital may cross a location boundary. All later sector stocks remain subject to the common accumulation laws. Write $\lambda_{\mathcal J}$ for the resulting supplement on actual pooled consumption. With fixed shares of consumption this is also the proportional supplement for every participant. It measures the value of unlocking a location, not a ranking of observed national losses.
+
+\begin{thm}[Location-specific reset in a directed network]\label{t:network}
+Suppose $H/\bar\tau>\delta$ and CRRA preferences. For any nonempty $\mathcal J$, $\lambda_{\mathcal J}$ is continuous, is zero at $x=0$, is $\Theta(x^2)$ as $x\downarrow0$, and is $O(e^{-x})$ as $x\to\infty$. It therefore attains a strictly positive interior maximum. Each location's inherited own-good share increases strictly from $\gamma_i$ to one, so a singleton's gain has an interior maximum in that share. This conclusion allows unequal sizes, expenditure shares, and bilateral barriers. It does not assert positivity at all intermediate points.
+\end{thm}
+\begin{proof}
+\emph{Integrated shares.}
+With free delivery each sector has a common price, and the final technology over sector totals is Cobb--Douglas. At fixed global stock one, sector $j$ receives total capital $\gamma_j$, and maximization within that sector gives
+\[
+ u_{ij}(x)=\gamma_j\,\frac{w_i e^{px{\bf1}_{i=j}}}{1+w_j(e^{px}-1)},\qquad
+ u_i=\sum_j u_{ij},\qquad s_{ij}=u_{ij}/u_i .
+\]
+This follows by equating marginal products and maximizing the weighted sum of log sector outputs. The diagonal numerator share rises strictly while every off-diagonal stock in that row falls strictly. Thus $s_{ii}'(x)>0$ for finite $x$ including zero. At infinity $u_i\to\gamma_i$ and $1-s_{ii}=O(e^{-px})$.
+
+\emph{Common bounds.}
+Use global integrated steady capital as numeraire, so initial stocks are $u_{ij}$. Let $A_I,A_D$ be maximal physical output at global unit stock and write $F_x=H F_D/A_I$ for the normalized frontier. Then $F_x(k)\le H K^\alpha$; sending the old shipments with deliveries scaled down by $1/\bar\tau$ gives replacement margin $m_0=H/\bar\tau-\delta>0$. The continuity proof of Lemma~\ref{l:exist} applies by shifting all initial stocks and subsequent paths by the vector difference in $u_{ij}$, preserving the new row budgets. At zero the common optimum is $k^0_{ij}=w_i\gamma_j$. With domestic delivery alone the delivered marginal prices at $k^0$ are equal across destinations for each good since $h_i w_i^\alpha$ is proportional to $w_i$. All foreign routes are strictly dominated. This supports the integrated allocation domestically and makes replacement optimal.
+
+\emph{Local loss bound.}
+In a neighborhood of $(0,k^0)$ the strict route inequalities persist. The normalized frontier there has the form
+\[
+                  F_x(k)=C(x)\prod_{ij} k_{ij}^{\alpha w_i\gamma_j}.
+\]
+Indeed all deliveries are domestic. Maximizing at unit stock gives $k^0$ throughout this neighborhood of $x=0$ by global concavity. Write $a_x=F_x(k^0)$, $b_x=F_x(u(x))$. Then $a_x-b_x=O(x^2)$ by a tangent expansion. Also $H-a_x=O(x^2)$: before normalization, integrated output at unit stock is proportional to
+$\prod_j(\sum_i h_i^p e^{px{\bf1}_{i=j}})^{\gamma_j/p}$.
+Its log derivative at zero is $\sum_j w_j\gamma_j$, the same as that of domestic output at $k^0$. Thus $H-b_x=O(x^2)$.
+
+Define the supporting-plane remainder
+\[
+           D_x(k)=a_x+\alpha a_x(K-1)-F_x(k)\ge0 .
+\]
+Uniformly on the bounded stock box for small $x$, $D_x(k)\ge c\|k-k^0\|^2$ for some $c>0$. The local Cobb--Douglas Hessian is negative definite because the exponents sum to less than one. Along each line from $k^0$ the local quadratic bound extends to the box by convexity and bounded diameter. For any feasible path the budget and telescoping give
+\[
+ \E c_t\le a_x-\delta+(\alpha a_x-\rho)\E(K_t-1)-\E D_x(k_t).
+\]
+The actual optimum can always replace, so $\E c^A\ge W_A\ge b_x-\delta$. Jensen for either optimum and the preceding bounds yield
+\[
+         \lambda_{\mathcal J}=O(x^2),\qquad
+         \sum_{t\ge0}\beta^t\|k^A_t-k^0\|^2\le C_0 x^2 .
+\]
+In particular all stocks and investments converge to their positive stationary values on every fixed finite prefix.
+
+\emph{Why even one reset is valuable.}
+Choose $i\in\mathcal J$. On dates $0$ through $T$ replace its stocks by $\gamma_j K^A_{it}$, where $K^A_{it}=\sum_j k^A_{ijt}$. Reassign row investments proportionally for $t<T$. At date $T$ choose investments to regain the actual vector at $T+1$, and follow the actual path thereafter. For any fixed upper bound on $T$ these investments are positive for sufficiently small $x$. Within the domestic region, row output is maximized by this split, and the gain at date zero is at least $c_i x^2$ by strict local curvature and $s_{ii}'(0)>0$. Jensen saves installation costs until the last date. At $T$, the investment deviation from proportionality is exactly the row deviation at $T+1$. A Taylor bound around the common investment rate cancels the linear terms across sectors. Relative to the original costs the increase is at most $C_1\|k^A_{T+1}-k^0\|^2$, using the bounded linear projection onto the row deviation and the positive stock floor near $k^0$.
+
+Choose $T$ in $\{1,\ldots,N\}$ minimizing $\beta^T\|k^A_{T+1}-k^0\|^2$. The minimum is at most $C_0 x^2/(\beta N)$. All consumption on this prefix stays near $H-\delta>0$ by the budget with equality, so marginal utilities have fixed positive lower and upper bounds on this neighborhood. First choose $N$ large enough to make the discounted terminal penalty less than half the guaranteed utility gain, then take $x$ sufficiently small for the entire finite prefix. This yields a gain of at least a positive constant times $x^2$ in normalized utility. The mean-value bound for CRRA on $[m_0,M]$ transfers it to $\lambda_{\mathcal J}$.
+
+\emph{Right tail.}
+Take the free optimum and keep its row totals and row investments, assigning each row the inherited shares $s_{ij}$ forever. This starts at the exact actual allocation and reduces installation costs. Scale intermediate outputs by $H/A_I$ as well, valid by constant returns of final assembly. Since $A_I=\Theta(e^x)$ and stocks are bounded, each off-diagonal supply is $O(e^{-x})$. The possible loss in any diagonal supply is $O(e^{-px})$ because the diagonal stock is at least its free level times $s_{ii}$. Scaling down shipments by origin therefore reduces each delivered component by at most $C_2 e^{-x}$. This argument estimates goods, without a global Lipschitz assumption on their aggregate.
+
+The inherited stationary plan can deliver a vector $d^0$ uniformly positive in every component with final output at least $\delta+m_0$: send the integrated deliveries reduced by $1/\bar\tau$. Every integrated sector total in normalized units has a strictly positive limit, and its destination shares are $w_l$. Choose a constant fraction $r\in(0,1)$ with $r(\delta+m_0)>\delta$. Mix stocks and investments with stationary weight $h=O(e^{-x})$ chosen so $h(1-r)\min_{lj}d^0_{lj}\ge(1-h)C_2 e^{-x}$. Concave production permits the mixed shipments. Deliveries dominate $(1-h)$ times free deliveries plus $hr d^0$. Concavity and homogeneity of final assembly, and convex costs, fund $(1-h)c_t^B$ every date. Hence $\lambda_{\mathcal J}\le h/(1-h)$. Continuity completes the argument.
+\end{proof}

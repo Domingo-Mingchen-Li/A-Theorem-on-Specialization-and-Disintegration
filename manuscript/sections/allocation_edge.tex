@@ -1,0 +1,29 @@
+\section{The feasibility boundary is economically substantive}
+\label{sec:edge}
+The replacement condition in Section~\ref{sec:mirror} is stronger than necessary. Define
+\[
+        r_*=\min_{i\ge0}\{i+\phi(i)\},\qquad b_\infty=H\Phi_D/\Phi_I .
+\]
+Common installation costs and $\phi'(\delta)=0$ imply $0\le r_*<\delta$. At inherited shares $b$ is output per initial unit of capital. For each finite parameter $b>r_*$ is necessary for strictly positive impact consumption by Jensen, and sufficient for a strictly positive infinite path by partial replacement.
+
+\begin{thm}[A weaker condition and its sharp boundary]\label{t:edge}
+In the mirror economy, all conclusions of Theorems~\ref{t:ces} and \ref{t:delay} hold under their respective cost assumptions if $b_\infty>r_*$ replaces $b_\infty>\delta$. If $b_\infty<r_*$, positive impact consumption fails for sufficiently large $R$. If $b_\infty=r_*$, every finite $R$ admits a positive path, yet for log utility the impact-inclusive loss has strictly positive lower limit. Thus for log utility the strict inequality is necessary and sufficient for feasibility at all finite $R$ together with a vanishing impact-inclusive right tail.
+\end{thm}
+\begin{proof}
+For $b_\infty>r_*$ choose a common rate $i\in(0,\delta)$ with $i+\phi(i)<b_\infty$. Keep inherited shares and let $K$ fall geometrically at factor $1-\delta+i$ until some fixed date $T$ such that $b_\infty K_T^{\alpha-1}>\delta$. Then replace forever. Since $b\ge b_\infty$, the minimum consumption on this finite prefix and constant continuation is bounded below by a fixed $m'>0$ uniformly in $R$. Use this safe path in every mixture, with $m'$ in place of $m$. Stocks and investments have local positive floors in each sector, so the continuity shifts are valid. The consumption comparison, prefix moment bound and one-step proof are unchanged. If $b_\infty<r_*$, use $b\to b_\infty$.
+
+At equality $b>b_\infty$ for finite $R$ because both inherited outputs are positive and $F_\tau/\Phi_\tau$ is strictly increasing for those fixed outputs. The construction works pointwise. In the double-trading tail with $q,r$ from Section~\ref{sec:mirror},
+\[
+ b=b_\infty(1+r q)/(1+q),\qquad
+ a=b_\infty[(1+r^p q)/(1+q)]^{1/p}.
+\]
+Since $c_0^A\le b-r_*$, projection raises log consumption by at least $\log(1+G/(b-r_*))$ on impact without subsequent loss. Hence
+\[
+ \liminf_{R\to\infty}(1+\lambda)
+ \ \ge\ \left(\frac{r^p-1}{p(r-1)}\right)^{1-\beta}>1 .
+\]
+For example, $\alpha=\beta=1/2$, $\eta=\delta=\tau_I=1$, $\phi(i)=(i-1)^2$ and $\tau_D=(16/3)^2$ give $H=4$, $r_*=b_\infty=3/4$. This counterexample uses identical strictly convex costs. The output gap vanishes but its value relative to spendable resources does not.
+\end{proof}
+
+\hd{Which boundary matters?}
+The sector-specific counterexample in Section~\ref{sec:hetero} has ample replacement resources and a disposal option. The current example has symmetric costs but too little net consumption on impact. These are distinct ways in which a small distance between capital shares can mislead.

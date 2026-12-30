@@ -1,0 +1,61 @@
+\section{Own shares, sharp network effects and a reversal}
+\label{sec:tailnet}
+\begin{prop}[Monotone own shares on an open set]
+For fixed $N,a,\kappa$, all diagonal shares increase strictly in $x$ for an open neighborhood of equal $B_i^*$. The bilateral costs after separation may be asymmetric and need not be close to one another.
+\end{prop}
+\begin{proof}
+Write $q=e^{-nx}$. After dividing by $e^{mx}$ the integrated objective on centered prices becomes
+$\sum_i B_i^*(e^{nv_i}+q\sum_{j\ne i}e^{nv_j})^{1-a}$.
+Its Hessian restricted to the centered subspace is positive definite at every $q\in[0,1]$, including zero. Thus the minimizer is smooth locally also at the endpoints by the implicit function theorem. At equal coefficients $S_{ii}=1/(1+(N-1)q)$, whose derivative in $q$ is bounded strictly below zero throughout this compact interval. Uniform continuity gives the result. For unrestricted sizes the cross-ratio theorem remains available.
+\end{proof}
+
+\hd{A response formula}
+Let $h$ be the location freed. For $j\ne h$ put
+\[
+ u_j=\lim_{x\to\infty} S_{hj}/q,\qquad
+ d_{j0}=\tau_{jhj},\qquad d_{jt}=\tau_{jhj}(D_j/D_h)^\kappa\quad(t\ge1).
+\]
+The $u_j$ are strictly positive. They are the $n$th powers of integrated limiting price ratios $p_j/p_h$. Define $f_{jt}=d_{jt}^n$ and $l_{jt}=\max\{b_{ht},f_{jt}\}$. Use
+\[
+ \Delta_{jt}=u_j d_{jt}^m(f_{jt}^a-l_{jt}^a),\qquad
+ C_t=\frac1m\sum_{j\ne h}[\Delta_{jt}-a u_j(f_{jt}-l_{jt})].
+\]
+Note $C_t\ge0$ because $d^m v^a-av$ is maximized at $v=d^n$. At date zero $l_{j0}$ must instead be set to $1$: no capacity is mobile and the diagonal lower bound is binding. In these definitions $f$ always refers to the released allocation. Write $E_t=\sum_{j\ne h}\Delta_{jt}$.
+
+\begin{thm}[Network tail and spillovers]\label{t:netprice}
+The unilateral local log welfare change divided by $q$ converges to
+\[
+ (1-\beta_h)\sum_{t\ge0}\beta_h^t
+ \left(E_t+\frac{C_t}{N(1-\beta_h\kappa)}\right).
+\]
+For a partner $j\ne h$, replace $E_t$ by $-\Delta_{jt}$ and $\beta_h$ by $\beta_j$. If delivery costs are independent of the good (they may be directed), the home coefficient is positive, the welfare tail is $\Theta(e^{-nx})$ and only date-zero terms enter these sums.
+\end{thm}
+\begin{proof}
+At date zero leading producer price ratios are unchanged in the large-$x$ limit since both integrated and post-shock normalized incomes are equalized across locations in nominal terms. From date one the ratio of normalized equipment in locations $j,h$ is the prior integrated ratio times $D_h/D_j$ to leading order, by the output equation of Section~\ref{sec:net}. Thus the relative delivered price of good $j$ in $h$ is the old limiting ratio times $d_{jt}$. When any positive fixed share of capacity has become mobile the diagonal bound is slack for sufficiently large $x$. The optimal weak capacity is $q u_j f_{jt}+o(q)$ in the released economy and $q u_j l_{jt}+o(q)$ in the inherited economy. This follows from the common normalizer of the free coordinates and the diagonal share tending to one.
+
+Expansion of the equipment formula gives the change at order $q$ in the weak sector's revenue share as $\Delta_{jt}$. All other rows have unchanged first-order coefficients across histories because the two paths have identical limiting price ratios. At mean nominal income one, column balance implies changes in nominal log incomes with coefficients $E_t$ at home and $-\Delta_{jt}$ in each partner. Write this zero-sum vector as $b_t^*$. Expanding log maximized revenue at fixed prices and total equipment gives the coefficient $C_t$ at home and zero elsewhere. Thus the change in the log leader price equals the log income change less the contribution of stocks and this direct productivity term. Each consumer price index changes by the average log leader price change. If $y_t$ is the vector of log real output responses divided by $q$ in the limit, these equations yield
+\[
+     y_t=b_t^*+{\bf1}\left(\kappa\operatorname{mean}(y_{t-1})+C_t/N\right),
+       \qquad y_{-1}=0 .
+\]
+Geometric summation and the previous uniform bound give the formulas. With common route costs the triangle inequality implies $D_h\le D_j\tau_{jh}$. Hence $d_{jt}\ge\tau_{jh}^{1-\kappa}>1$ after impact. There are no subsequent direct weak-share differences. At date zero every $\Delta_{j0}>0$.
+\end{proof}
+
+\begin{cor}[A negative home gain with good-specific barriers]\label{c:reverse}
+A unilateral release can lower the reforming location's own competitive-equilibrium welfare, despite expanding its choice set at any fixed price vector.
+\end{cor}
+\begin{proof}
+Take $N=3$, $a=\kappa=1/2$, $\beta_i=.95$ and $h=1$. Let delivery from leader 2 into 1 cost $1.01$, from 3 into 1 cost $8$, and from any leader into 2 or 3 cost $1.01$ unless domestic. For each good implement these shortest costs by charging its specified destination cost on every foreign route into that destination. Put $b_{11}=.9$ and $b_{1t}=0$ for $t\ge2$ (first subscript denotes the home location). Then $D_1=(8.08)^{1/3}$, $D_2=D_3=(1.01^2)^{1/3}$. For the second good $d_{21}\simeq .715$ and $d_{21}^4<.9$. At date one, removing the residual weak-sector commitment now \emph{raises} specialization. It cuts the home share of nominal world income.
+
+More precisely the coefficient in Theorem~\ref{t:netprice} divided by $1-\beta_1$ is linear in $u_2,u_3$. The coefficient on $u_2$ is $0.0205681-.95(0.193297)<-0.1630$ to the shown precision, using the two direct dates. The positive coefficient $4662$ on $u_3$ can be made negligible: $u_j=(B_1^*/B_j^*)^{n/m}$ from the limiting integrated minimizer. Take $u_2=1$, $u_3=10^{-8}$ by taking $(A_1,A_2,A_3)=(1,1,100)$. Thus the home gain is strictly negative at sufficiently large finite $x$ despite being positive just beyond zero. The maximum theorem survives as a signed statement. This compares price-taking equilibria, not options of a government able to choose or suppress a reform strategically.
+\end{proof}
+
+\hd{Finite-parameter check}
+The direct solver \texttt{netcheck.py} solves for leader prices by column balance and computes domestic quantities, residual net imports, and budgets from the resulting physical allocations. It accepts this trade pattern only when all nonleaders import. In the first example $R=100$ gives a negative log gain of about $-1.32\cdot10^{-11}$. The scaled value is only $-0.00132$ versus a limit near $-0.00815$, so this example is poorly conditioned for measuring the asymptote. To check the prediction with milder parameters set $A_3=5$ and replace $8$ by $2$, keeping the remaining specifications. The limiting coefficient is $-0.0030180$. The computed results are
+\[
+\begin{array}{r|rrrr}
+ R&5&10&20&50\\\hline
+ R^4\log(1+\lambda_1)&0.003886&-0.000866&-0.002805&-0.003012 .
+\end{array}
+\]
+Truncations at 40 and 80 periods agree to the shown digits. The largest normalized clearing or budget residual in the milder example is below $2\cdot10^{-14}$. This is a sign counterexample, not evidence for an economically large reversal.

@@ -1,0 +1,52 @@
+\clearpage
+\section{The entire two-sector capital vector}
+Specialize here to power production and Cobb--Douglas demand. The integrated labor and capital shares are both $f(x)$. Write
+\[
+ \begin{gathered}
+ \alpha=m/n=1-a,\quad h=nd/2,\quad u=nx/2,\quad z=(u-h)_+,\\
+ i=\tanh u,\quad j=\tanh z,\quad
+ R=K^D/K^I=(\cosh z/\cosh u)^\alpha .
+ \end{gathered}
+\]
+This $R$ is a capital ratio. The last equality follows by integrating Theorem~\ref{t:scale}. I retain both sectoral capital stocks, normalized by the \emph{same} integrated total. The signed sector changes, measured as old minus new, are
+\[
+ \Delta=\frac{\mathbf K^I-\mathbf K^D}{K^I}
+     =\tfrac12(B+A_*,B-A_*),\qquad B=1-R,\quad A_*=i-Rj .
+\]
+These are total equipment and its intratemporal allocation. If only aggregate equipment is predetermined, the sectoral split is an allocation, not a second independent dynamic state. Labor commitments have disappeared in both steady states.
+\begin{thm}[Gross movement of capital]\label{t:lone}
+For every $x>0$ the leading sector contracts in absolute units while the other sector expands. The normalized $L^1$ distance $\|\Delta\|_1=A_*$ increases strictly to $x=d$ and declines strictly thereafter. Its peak and limit are
+\[
+ \|\Delta(d)\|_1=\tanh h,\qquad
+ \lim_{x\to\infty}\|\Delta(x)\|_1=1-e^{-md/2}>0.
+\]
+\end{thm}
+\begin{proof}
+Put $r=\cosh z/\cosh u$. Then $(1-i)/(1-j)=r e^{z-u}<r^\alpha=R$. The strong sector shrinks since $i>j$ and $R<1$. Thus $A_*>B$ and the norm is $A_*$. Up to $h$ in $u$, $A_*=i$. For $u>h$ primes below are with respect to $u$. Use
+\[
+ B'=\alpha R(i-j)>0,\quad A_*'=(1-i^2)-R(1-j^2)+B'j,\quad
+ (i-j)/(1-j^2)=r\sinh h .
+\]
+It follows that
+\[
+ U=-A_*'/B'=\frac{1-r^{2-\alpha}}{\alpha r\sinh h}-j>0
+\]
+because $1-r^{2-\alpha}>1-r=r(\cosh h-1+j\sinh h)$. The limits now follow.
+\end{proof}
+
+\begin{thm}[A sharp Euclidean restriction]\label{t:euclid}
+For all positive shocks the normalized Euclidean distance peaks at $d$ and falls strictly thereafter if $\alpha\le 2/3$, equivalently $a\ge1/3$. This condition is necessary for a declining right branch for \emph{all} shocks. For some admissible parameters the Euclidean distance has no finite global maximum.
+\end{thm}
+\begin{proof}
+Twice the squared distance equals $A_*^2+B^2$. Both terms rise before the cutoff. After it the sign of the derivative is that of $B/A_*-U$. First, $B/A_*<i$ because
+$(1-i^2)/(1-ij)=r/\cosh h<R$. Second, $U\ge i$ exactly when
+\[
+ \frac{1-r^{2-\alpha}}{1-r^2}\ge\alpha ,
+\]
+using $(i+j)r\sinh h=1-r^2$. The left side is at least $(2-\alpha)/2$ by concavity of $t^{(2-\alpha)/2}$ at one. This suffices for $\alpha\le2/3$. For $\alpha>2/3$, take $h$ small. As $u\to\infty$, $r\to e^{-h}$ and $B/A_*\to1$. The displayed ratio at $e^{-h}$ tends to $(2-\alpha)/2<\alpha$ as $h\downarrow0$. Hence for small fixed $h$ the tail rises.
+
+For the last claim fix $h>0$ and continuously extend the formulas to $\alpha=1$ as a limit only. For $j\in[0,1]$, $r=1/(\cosh h+j\sinh h)$. At this limit $U=b=\tanh(h/2)$ and $B/A_*=(b+j)/(1+bj)$. Thus the distance strictly rises for $0<j<1$, and the sign gap is strictly positive uniformly on $[1/2,1]$. Its limiting value at $j=1$ strictly exceeds the maximum on $[0,1/2]$. Both facts persist by continuity for $\alpha<1$ sufficiently close to one. The pre-cutoff maximum is the value at $j=0$. The supremum is therefore reached only at infinity.
+\end{proof}
+
+\hd{Accounting}
+$B$ is the net capital contraction. $(A_*-B)/2$ is the absolute expansion of the initially smaller sector divided by the old total. Adding twice this expansion to the net contraction yields gross movement. No installed capital needs to be physically transported for these stock differences to arise.

@@ -1,0 +1,26 @@
+\section{The scale and composition theorem}
+Keep the production and demand assumptions of Sections I.1 and I.3. Let $Q=K^\kappa q(x,v)$ denote real gross income in final composite units. At given prices the revenue formula gives
+\[
+ q(x,v)=\frac{Ae^v}{P(v)}
+ \left[e^{m(x-v)}g(f(x-v))+g(1-f(x-v))\right]^{1/m}.
+\]
+Take identical saving fundamentals across the two steady states of each location. In Part IV, log preferences and full depreciation imply $K=\beta\kappa Q$ in steady state. More generally the argument requires $K=\omega Q$ for the same $\omega>0$ in each regime. For example, with capital bought in composite units, a price-taking household with an interior stationary Euler equation, depreciation $\delta_K$, discount factor $\beta$ and constant steady consumption has $\omega=\kappa/(\beta^{-1}-1+\delta_K)$ since the rental rate is $\kappa Q/K$. This is a steady-state statement only. It does not extend the transition solution to other preferences.
+\begin{thm}[A monotone scale loss with an interior composition maximum]\label{t:scale}
+For every fixed finite $d>0$, steady-state log losses satisfy
+\[
+ {\quad M(x)=\log(K^I/K^D)=\log(Q^I/Q^D)
+ =m\int_0^x[\pi(z)-\pi(z-v(z))]\,dz .\quad}
+\]
+The loss starts at zero and is strictly increasing, with
+\[
+ \lim_{x\to\infty}M(x)=m\log[P(d)/P(0)]>0.
+\]
+In contrast the distances in labor and equipment shares vanish at both ends, with positive interior maxima. In the power case $\pi=f$, so $M'=mD_s$. Thus the biggest shift in labor shares identifies the steepest increase of the log scale loss with respect to log comparative strength. This derivative is taken with respect to $x$, not to the initial share.
+\end{thm}
+\begin{proof}
+Steady income equals $(q\omega^\kappa)^m$. The envelope derivatives are
+$\partial_x\log q=\pi(x-v)$ and $\partial_v\log q=p_D(v)-\pi(x-v)$.
+On the domestic branch the latter vanishes by goods clearing. In trade the cap is constant. The same derivative in $x$ follows on both branches and at the join. Subtract from the integrated derivative and use $v(0)=0$. The result is strictly positive for $x>0$. As $x$ grows the post-shock cap equals $d$ and the maximized nominal revenue divided by $AK^\kappa e^x$ tends to $g(1)^{1/m}$ in both regimes. The remaining wedge is the price index. Theorem~\ref{t:demand} gives the composition result.
+\end{proof}
+\hd{A restriction across shocks}
+For power technology, $\int_0^\infty D_s(x)\,dx=\log[P(d)/P(0)]$. With Cobb--Douglas demand this is $d/2$, independent of the technology curvature. More generally the area formula always holds for the equipment share. The integral uses equal increments in log productivity. It is not a population-weighted average. In the Cobb--Douglas case starting at positive trade costs one may use excess log productivity over the original trade cutoff and the change in log costs.

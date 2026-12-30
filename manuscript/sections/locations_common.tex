@@ -1,0 +1,42 @@
+\section{One integrated allocation and one common breakup}
+There are finitely many locations and two goods. Each location has an orientation $\sigma_i=+1$ (good 1 leads) or $-1$ (good 2 leads). In local leader-first order production is
+\[
+ A_i e^{x_i} K_{i1}^{\kappa}s_i^{a(1-\kappa)},\qquad
+ A_i K_{i2}^{\kappa}(1-s_i)^{a(1-\kappa)},\qquad a,\kappa\in(0,1).
+\]
+Here $K_{i1}+K_{i2}=K_i$. Units place the common integrated price ratio at one, so $x_i\ge0$ measures comparative strength \emph{at that price}. A rescaling of goods can be absorbed in productivities and units of the final composite. Each household has log utility, a local budget, equal expenditure weights and full depreciation. The final good is the geometric mean of the two goods and serves both consumption and investment. As in Part III, maximizing log utility at given prices gives
+$K'=\kappa\beta_i Q,\ C=(1-\kappa\beta_i)Q$, with $Q$ real local income. Indeed, a saving fraction $\xi$ has objective contribution $\log(1-\xi)+\beta_i\kappa\log(\xi)/(1-\beta_i\kappa)$ up to constants and discounting. There is no financial pooling.
+
+Use $m=1/(1-\kappa),\ n=m/(1-a)$, $L(u)=\log\cosh u$, $p(u)=(1+e^{-2u})^{-1}$. In the initial free-trade steady state
+\[
+ y_i=nx_i/2,\quad S_i=p(y_i),\quad H_i=S_i^2+(1-S_i)^2,\quad
+ Q_i^I=[A_i(\beta_i\kappa)^\kappa 2^{1/n-1}e^{x_i/2+L(y_i)/n}]^m .
+\]
+The inherited share $S_i$ is the leader's share of the dedicated input (employment if that input is labor). It also equals the pre-dissolution revenue share. Both $S_i$ and HHI $H_i$ strictly order $y_i$ on $[0,\infty)$. Integrated clearing requires
+$\sum_i\sigma_i Q_i^I\tanh y_i=0$. Heterogeneous profiles must satisfy this one condition. Positive income weights satisfying it are implementable by solving the displayed equation for $A_i$.
+
+At date zero all cross-border iceberg factors rise permanently to $e^d$, $d>0$. In history $A$ a share $b_{it}$ of the initial assignments is immobile, so $s$ lies in $[b_{it} S_i,1-b_{it}(1-S_i)]$. Take $b_{i0}=1$ and $b_{it}\downarrow0$. Let $B_i$ abolish only $i$'s constraints and $B_*$ abolish all. Under either intervention $B$ the log consumption-equivalent gain is
+\[
+ W_i(B)=\log(1+\lambda_i(B))=(1-\beta_i)\sum_{t\ge0}\beta_i^t
+ \log(Q_{it}^B/Q_{it}^A).
+\]
+All locations are ranked against the SAME history $A$. No productivity or trade cost changes across these comparisons.
+
+\hd{The world price}
+Write $w$ for the log ratio of the export prices of good 2 and good 1. For a location exporting its leader the log import price is $v=d+\sigma_i w$. Near a balanced world price, $|w|\le d$. At fixed stock and local log price $v$ the maximized real income is
+\[
+ Q=A K^\kappa\max_s
+ \frac{[e^{mx}s^a+e^{mv}(1-s)^a]^{1/m}}{2e^{v/2}} .
+\]
+The solution projects $p(n(x-v)/2)$ onto the interval. The equipment and revenue share $\pi$ has log odds $m(x-v)+a\log(s/(1-s))$. Net exports in units of half nominal income are $X=2\pi-1$. When the cap $v$ would give $X\le0$, the location clears domestically at $v^0=x+(a/m)\log(s^0/(1-s^0))$, $s^0=\max(1/2,b S)$, with $X=0$. Hence evaluate at $\min(v,v^0)$. Domestic prices can be scaled within the two world bid and ask prices since the domestic ratio lies in the band. Active locations have the same geometric mean of local prices, so clearing is
+\[
+ \sum_i\sigma_i Q_i X_i=0 .
+\]
+Each active location sells its surplus at the common export price, buys its deficit at the delivered price, and balances its own trade. Common iceberg costs permit matching these shipments directly. With two goods, a net exporter of either good must import the other. The common price band thus describes the trading equilibrium. If the root is an interval without trade, local real allocations are unchanged throughout it.
+
+\hd{A useful formula}
+At fixed share $s=p(z)$, $z\ge0$, put $u=n(x-v)/2$. Relative to $A K^\kappa 2^{1/n-1}e^{x/2}$, log real income multiplied by $m$ equals
+\[
+ -aL(z)+L\big([(1-a)u+az]_+\big)
+\]
+when domestic clearing is used for a negative export incentive. This follows by factoring $2\cosh z$ out of the revenue expression. Free capacity gives $(1-a)L([u]_+)$. The constrained solution uses $z=\max([u]_+,\frac12\log(b S/(1-b S)))$ for $v\ge0$, interpreting a zero floor by a limit. Throughout, $[h]_+=\max(h,0)$.

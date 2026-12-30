@@ -1,0 +1,33 @@
+\section{Exact rankings with balanced groups}
+Suppose types come in opposite pairs with identical $(x,A,\beta,b_t)$ in each pair. Across types allow arbitrary $x,A$ and here take common $\beta$ and common lock schedule. At each date the mirror partners clear at $w=0$ in both $A$ and $B_*$. This is also the unilateral price for a negligible individual in an atomless economy of matched types. A finite unilateral intervention generally changes the price.
+
+\begin{thm}[A strict peak in the common release comparison]
+With only date zero locked, let $c=nd/2$, $h=(1-a)c$. In this single cross section the log welfare gain is
+\[
+ W_i(B_*)=\frac{1-\beta}{m(1-\beta\kappa)}G(y_i),\qquad
+ G(y)=aL(y)-L([y-h]_+)+(1-a)L([y-c]_+).
+\]
+There is a unique peak $y^*\in(h,c)$ given by
+$\tanh(y^*-h)=a\tanh y^*$. The same ordering holds for $S$ and HHI. At the optimum a locked producer trades, while a released producer clears domestically. A finite sample need not straddle the peak.
+\end{thm}
+\begin{proof}
+At impact use $z=y$ in the constrained formula. From date one the log income difference decays by $\kappa$ each period. Up to $h$ the derivative of $G$ is positive for $y>0$. Over $(h,c)$, $\tanh(y-h)/\tanh y$ rises strictly from zero, since the log derivative of $\tanh$ decreases. At $c$ this ratio exceeds $a$ by strict concavity. Beyond $c$, $y-h=ay+(1-a)(y-c)$, so strict concavity of $\tanh$ on the nonnegative half-line makes $G'<0$. Linear terms cancel in the limit $L(y)=y-\log2+o(1)$. Thus the two ends vanish.
+\end{proof}
+
+\begin{cor}[Staggered release]
+For a common schedule, maxima of the type function occur in $[h,c]$, with strict increase up to $h$ and strict decline after $c$. Multiple peaks inside are allowed.
+\end{cor}
+\begin{proof}
+The general expression replaces $G$ by $\sum_{t\ge0}\beta^t G_{b_t}$ where, for $u=y-c$ and $z$ from the useful formula,
+\[
+ G_b=aL(z)-L([(1-a)u+az]_+)+(1-a)L([u]_+).
+\]
+This follows by summing the stock recursion. Pointwise $0\le G_b\le G_1$. Up to $h$ the middle term vanishes and $z$ is nondecreasing. Beyond $c$, a slack floor gives zero. For a binding floor, $u<z$ and $0\le z'=(1-S)/(1-b S)\le1$. Write $v=(1-a)u+az$. Then
+\[
+ G_b'=az'(\tanh z-\tanh v)-(1-a)(\tanh v-\tanh u)<0
+\]
+by strict concavity. Continuity at switches and the date-zero term give the claim.
+\end{proof}
+
+\hd{A counterexample even for unilateral release}
+Choose three distinct $0<y_1<y_2<y_3<h$ with both orientations, positive income weights that clear, common preferences and a single locked date. At $w=0$ all three clear domestically in all histories. Then $W_i(B_i)=(1-\beta)aL(y_i)/(m(1-\beta\kappa))$ strictly increases. Even a perfectly single-peaked underlying curve cannot impose an interior sample maximum without sufficient support.

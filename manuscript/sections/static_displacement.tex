@@ -1,0 +1,64 @@
+\section{Production and market clearing}
+
+Use two goods. Write each location's leading good first. With log relative productivity $x\ge0$, mobile equipment $K_1+K_2=K$ and labor shares $(s,1-s)$, output is
+\[
+ Y=A e^x K_1^\kappa g(s)^{1-\kappa},\qquad
+ Z=A K_2^\kappa g(1-s)^{1-\kappa},\qquad m=(1-\kappa)^{-1}.
+\]
+Take $A>0$, $0<\kappa<1$. Let $g$ be continuous on $[0,1]$, $C^2$ in its interior, with $g(0)=0$, $g'>0$, $g''<0$, $g'(0+)=\infty$ and $g'(1-)>0$. This is a technology restriction on the labor aggregator. For an original plant $K^\kappa h(s)$ the test applies to $g=h^m$. Both factors can be reallocated in either steady state. I compare competitive allocations, holding the aggregate labor endowment fixed at one. No transition law for sector assignments is needed.
+
+Locations can be grouped in mirror pairs with the same primitives and opposite leading goods. The integrated prices are equal and foreign shipments incur no cost. Following dissolution, delivery requires $e^d>1$ units per unit delivered on each international route. In the symmetric equilibrium the two goods have the same export price. Write $v$ for the log domestic price of the other good in units of the leader. An exporter faces $v=d$. A self-sufficient location has $v\in[0,d]$. Opposite exporters clear in pairs and domestic prices at inactive locations can be placed within the bid and ask bounds. Thus different values of $x$ can coexist in one union. All results also apply to a price-taking small location facing this same price schedule. With asymmetric groups, distinct effective price caps can break the common curve.
+
+\hd{Production response}
+Optimizing equipment at given $s$ gives revenue
+\[
+ A K^\kappa e^v\big[e^{m u}g(s)+g(1-s)\big]^{1/m},
+ \qquad u=x-v.
+\]
+The unique optimizer $s=f(u)$ satisfies
+\[
+ mu=H(s)=\log g'(1-s)-\log g'(s),\qquad
+ H'(s)=R(s)+R(1-s),\quad R(s)=-g''(s)/g'(s).
+\]
+Thus $f$ increases continuously from zero to one and $f(-u)=1-f(u)$. Let $\pi$ be the leader's share of revenue, also its equipment share. Its log odds are
+\[
+ B(u)=\log\frac{\pi(u)}{1-\pi(u)}
+ =mu+\log\frac{g(f(u))}{g(1-f(u))}.
+\]
+This is odd and $B'(u)>m$. Labor and equipment shares need not coincide.
+
+\hd{Demand}
+One unit of the final composite costs $P(v)$ at prices $(1,e^v)$. Consumption and investment use this same composite. First take equal Cobb--Douglas weights, so $P(v)/P(0)=e^{v/2}$. Half of expenditure goes to the leader. Domestic clearing requires $\pi=1/2$, hence $v=x$ when $x\le d$. If $x>d$ the location exports its leader, since $\pi(x-d)>1/2$. Thus the pre- and post-dissolution labor shares are
+\[
+ S^I=f(x),\quad S^D=f((x-d)_+),\qquad
+ D_s=\tfrac12\|(S^I,1-S^I)-(S^D,1-S^D)\|_1=S^I-S^D .
+\]
+Here $q_+=\max(q,0)$. The distance is the minimum mass of workers changing sectors under fixed employment and identical units of labor. Both $S^I$ and its two-industry HHI strictly order $x$. A change in HHI is a different outcome.
+
+\section{Which shape is implied by technology?}
+\begin{thm}[Interior maximum and exact curvature tests]\label{t:shape}
+For every $d>0$ the distance is zero at $x=0$, positive for all finite $x>0$, and tends to zero at infinity. All maximizers lie in $[d,\infty)$. In addition,
+\begin{enumerate}
+\item For a given shock, $d$ is a global maximizer exactly when
+$f(u+d)-f(u)\le f(d)-f(0)$ for all $u\ge0$. For every shock this is equivalent to subadditivity of $f-f(0)$ on the positive half-line.
+\item The distance is nonincreasing to the right of the cutoff for \emph{every} shock exactly when $f$ is concave on $[0,\infty)$, equivalently when $R(s)+R(1-s)$ is nondecreasing for $1/2\le s<1$. Strict increase of this last expression gives a unique peak at $x=d$ and strict decline thereafter.
+\end{enumerate}
+\end{thm}
+\begin{proof}
+Continuity and saturation of $f$ give the endpoints and existence of a positive finite maximum. Up to the cutoff the distance rises strictly. At $x=u+d$ subtracting the value at $d$ gives the first test. For $x>d$ the derivative is $f'(x)-f'(x-d)$. Requiring this to be nonpositive for every $x>d>0$ orders $f'$ at every pair of positive arguments. Finally $f'=m/H'(f)$, proving the primitive test.
+\end{proof}
+
+\hd{Economic interpretation}
+After trade stops, further increases in comparative strength initially affect only the integrated allocation. Beyond the cutoff the location exports in both regimes. The displacement is then the accumulated share response over a moving interval of width $d$. A declining response makes this interval contribute less at higher specialization. Under strict curvature the peak in initial shares is $f(d)$ and the maximum movement is $f(d)-1/2$. Both rise with the size of the barrier. For initially positive log costs $0\le d_I<d_D$, replace $x$ by $(x-d_I)_+$ and $d$ by $d_D-d_I$ under these same demand assumptions.
+
+\hd{A sufficient family}
+Convexity of $R$ suffices since $R(s)+R(1-s)$ is then symmetric and convex. For example $g'(s)=s^{-b}\exp(-cs)$ with $0<b<1$ and $c\ge0$ gives $R=b/s+c$ and a strict peak. This family includes power production at $c=0$ and non-power production at $c>0$.
+
+\begin{prop}[Strict production concavity alone does not locate the peak]
+Let $g$ be the integral from zero to $s$ of
+$g'(s)=s^{-b}\exp[-C(s^2/2-s^3/3)]$, with $0<b<1$ and $C>8b$.
+Then the distance rises immediately to the right of the cutoff for sufficiently small $d$.
+\end{prop}
+\begin{proof}
+The assumptions on $g$ hold and $H'=b/[s(1-s)]+2Cs(1-s)$. This decreases strictly just to the right of one half, since as a function of $z=s(1-s)$ its derivative there is $-16b+2C>0$ and $z$ falls. Hence $f'(d)>f'(0)$ for small positive $d$. The right derivative of the distance at $d$ is positive. The broad interior-maximum result survives.
+\end{proof}

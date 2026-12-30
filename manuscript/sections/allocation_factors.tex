@@ -1,0 +1,19 @@
+\section{Several productive factors and costly mobility}
+\label{sec:factors}
+Use the cyclic economy of Section~\ref{sec:many}. Let $y_j=A_j\prod_{r=1}^h k_{rj}^{\alpha_r}$ with all $\alpha_r>0$ and $\alpha=\sum_r\alpha_r<1$. There are accumulated factors $r\in U$ and possibly fixed local supplies $r\in V$ such as workers. At least one is accumulated. Factor $r\in U$ has its own depreciation $\delta_r$, user cost $\rho_r$, and closed convex perspective fee with zero level and derivative at replacement, common across sectors within that factor. Each unit of gross investment costs one. For $r\in V$ the total is constant. There may be an additional continuous convex nonnegative resource cost of changes in its sector stocks, zero at no change, for instance a quadratic cost of employment flows. The initial reset reallocates all factors within the location simultaneously. From date zero all subsequent moves face their usual costs.
+
+\begin{thm}[Common optimal shares across factors]\label{t:factors}
+Set $l_r=\alpha_r/\rho_r$ for accumulated factors. If
+$\tau_I/\tau_D>\sum_{r\in U}\delta_r l_r$,
+the zero region, strict positivity, interior maximum and exact tail exponent in Theorem~\ref{t:many} hold with $p=1/(1-\sum_r\alpha_r)$. The inherited shares and their indexing conditions are the same.
+\end{thm}
+\begin{proof}
+Write $K_r=\sum_j k_{rj}$ and $s_{rj}=k_{rj}/K_r$ for positive totals. The effective shares $z_j=\prod_r s_{rj}^{\alpha_r/\alpha}$ sum to at most one by weighted AM--GM. Hence, for any totals, the optimal output is exactly $A_\tau^*\prod_r K_r^{\alpha_r}$, where $A_\tau^*$ denotes the one-input unit-stock maximum with exponent $\alpha$. Indeed, industry outputs are proportional to $A_j z_j^\alpha$ and equality is attainable by assigning every factor the same maximizing vector. Zero totals give zero output. At positive totals equality requires identical share vectors. This also explains why the power law for shares uses the sum of exponents including labor.
+
+In the integrated steady state with output $Y_I$, total stocks satisfy $K_{rI}=l_r Y_I$ for $r\in U$. Substitution in the production formula gives a unique positive $Y_I$ since $\sum_{U}\alpha_r<1$. The supporting tangent argument of Section~\ref{sec:mirror} sums over accumulated factors; fixed factors have no total changes and mobility fees are nonnegative. Express resources in units of $Y_I$ and totals as multiples $X_r=K_r/K_{rI}$. Then the free frontier is $(A_D^*/A_I^*)\prod_{U}X_r^{\alpha_r}$. Replacing all factors at the inherited split yields consumption at least $\tau_I/\tau_D-\sum_U\delta_r l_r>0$.
+
+Uniform bounds follow by choosing $L\ge1$ so large that $L^{\sum_U\alpha_r}\le\min_U(\delta_r l_r)L$. If all $X_r\le L$, then $X'_r\le(1-\delta_r)L+L^{\sum_U\alpha_r}/l_r\le L$. Existence and continuity follow by the slack proof of Lemma~\ref{l:exist}, mixing every factor with its inherited stationary path and using continuous normalized mobility costs on compact parameter ranges. For each accumulated factor pool investments by Jensen. Assigning all factors the optimal shares keeps fixed-supply employment constant and eliminates mobility costs. Copying totals in the other direction at inherited shares likewise costs no mobility. Thus the impact improvement is the one-input $G/H$, and the reverse-copy deficit is at most $L^{\sum_U\alpha_r}G/H$. Theorem~\ref{t:resource} completes the proof.
+\end{proof}
+
+\hd{Scope}
+This result allows different adjustment speeds and technologies for machines, structures and workers. It requires identical production exponents across sectors. A reset of capital alone while labor remains predetermined is a different welfare experiment. Positive mobility costs may affect the size of the loss even though both comparison paths avoid them.

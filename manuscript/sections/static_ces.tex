@@ -1,0 +1,37 @@
+\section{Endogenous domestic prices beyond Cobb--Douglas}
+Let the log odds of expenditure on the leader be $b_D(v)$, with $b_D(0)=0$, continuously differentiable and $b_D'(v)>-1$. This includes smooth symmetric homothetic demand with positive finite elasticity of substitution. The slope equals that elasticity minus one. Write $p_D(v)$ for the expenditure share, so $(\log P)'=1-p_D$ by the expenditure envelope. For CES with elasticity $\sigma>0$,
+\[
+ b_D(v)=(\sigma-1)v,\qquad
+ P(v)/P(0)=\left[(1+e^{(1-\sigma)v})/2\right]^{1/(1-\sigma)}
+\]
+with the usual continuous extension at one.
+
+\begin{thm}[A general domestic demand margin]\label{t:demand}
+Define $v_A(x)$ by $B(x-v_A)=b_D(v_A)$. Then
+\[
+ v(x)=\min\{v_A(x),d\},\qquad
+ x_c=d+B^{-1}(b_D(d))>0,\qquad
+ D_s(x)=f(x)-f(x-v(x)).
+\]
+There is a positive interior maximum, allowing multiple peaks. This also holds for the share of mobile equipment on replacing $f$ by $\pi$, and for any fixed norm of the joint vector of the two share changes.
+\end{thm}
+\begin{proof}
+$B(x-v)-b_D(v)$ decreases strictly in $v$ with slope below $-(m-1)$. At zero it is positive for $x>0$, so domestic clearing occurs at a unique positive price and $v_A$ increases strictly with $x$. If the root exceeds $d$, the leader is exported. At $x=0$ the domestic price is zero in logs. Each response is increasing and bounded with limit one, and the wedge is bounded by $d$. Both coordinates are therefore positive for $x>0$, vanish at both ends and vary continuously. A compact truncation gives a positive maximum. In fact for any increasing bounded response $f$, the endpoint argument needs only a continuous nonnegative wedge starting at zero, positive somewhere, with $x-v(x)\to\infty$.
+\end{proof}
+
+\begin{cor}[Exact peak for CES demand and power production]\label{t:staticCES}
+Let $g(s)=s^a$, $0<a<1$, $n=m/(1-a)$, $\rho=(\sigma-1)/(n+\sigma-1)$. Then $f(u)=\pi(u)=(1+e^{-nu})^{-1}$, $x_c=d/(1-\rho)$ and
+\[
+ S^D=f(\max\{\rho x,x-d\}).
+\]
+There is a unique peak. For $0<\sigma\le1$ its location is $\max(x_c,d/2)$. For $\sigma>1$ it is $\min(x_c,x_0)$ where $x_0>0$ uniquely solves
+\[
+ \cosh(nx_0/2)/\cosh(n\rho x_0/2)=1/\sqrt{\rho}.
+\]
+\end{cor}
+\begin{proof}
+Here $B(u)=nu$. Below $x_c$ the derivative is $f'(x)-\rho f'(\rho x)$. This is positive for $\rho\le0$. For $0<\rho<1$ it changes from positive to negative at the stated root since the cosh ratio increases strictly from one to infinity by log differentiation. Above $x_c$ the derivative $f'(x)-f'(x-d)$ is positive for $x<d/2$ and negative for $x>d/2$, as $f'$ is even and strictly decreases in absolute argument. For $\rho>0$, $x_c>d$. Joining the pieces proves the claim.
+\end{proof}
+
+\hd{Measurement}
+For complementary goods $S^D$ can be below one half. Keeping industry identities fixed matters. Taking the larger share separately in each regime can hide a reversal of the leading sector. The common special case $\sigma=1$ gives exactly $x^*=d$. Other elasticities can move the peak away from the trade cutoff even when production is power-based.

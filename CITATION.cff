@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite the manuscript by author, title, draft date and version."
+title: "A Theorem on Specialization and Disintegration"
+authors:
+  - family-names: Li
+    given-names: Mingchen
+version: "0.2.0-draft"
+preferred-citation:
+  type: unpublished
+  title: "A Theorem on Specialization and Disintegration"
+  authors:
+    - family-names: Li
+      given-names: Mingchen
+  year: 2026
+  notes: "Research draft, 31 December 2026."

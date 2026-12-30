@@ -1,0 +1,61 @@
+\section{Resetting capital while employment is predetermined}
+\label{sec:partial}
+A gain from changing all initial assignments need not logically imply a gain from changing a specified one. Here I establish a gain for each factor separately near the first trade threshold.
+
+\begin{thm}[A single factor suffices]\label{t:partial}
+Use the two-good mirror case of Section~\ref{sec:factors}, CRRA utility and its uniform replacement condition. Accumulated factors have twice continuously differentiable fees near replacement. Fixed-supply factors can move after date zero with nonnegative convex costs minimized at zero changes and separable across factors. For each such factor the cost depends on its change in sector-one stock and is twice continuously differentiable near zero. Assume continuous variation of local cost derivatives in normalized units. Allow any nonempty subset of factors to reset their own shares at date zero. Keep every other initial assignment unchanged. The gain $\lambda_P$ is continuous, zero up to $T_I$, and
+\[
+ \lambda_P=\Theta((\log(R/T_I))^2)\quad(R\downarrow T_I),\qquad
+ 0\le\lambda_P=O(R^{-p})\quad(R\to\infty).
+\]
+It therefore has a positive interior maximum. This includes releasing equipment alone while employment is predetermined. Positivity at every trading point is not asserted.
+\end{thm}
+
+\begin{proof}
+For continuity the stationary mixture shifts each factor's stocks by the change in its inherited vector. For reset factors this preserves their total. The joint reset supplies the upper bounds by Section~\ref{sec:factors} and the local quadratic gap calculation of Section~\ref{sec:hetero}. I prove the missing lower bound.
+
+\emph{Local coordinates.}
+Let $\epsilon=s_I-s_D>0$, proportional to $\log(R/T_I)$ to first order. Let $s_*$ be the common share at $T_I$, $\mathbf a=(\alpha_1,\ldots,\alpha_h)'$, $\alpha=\sum_r\alpha_r$ and $\theta=1-1/\eta$. Write $s_t$ for the vector of actual sector-one shares across factors. Use $X_r$ as in Section~\ref{sec:factors} and write $z$ for sector stocks in units of each factor's inherited total. Normalized post-shock output at totals one and shares $s_D$ is $a_R=A_D^*/A_I^*=1-O(\epsilon^2)$, by smooth pasting at entry into trade. Its gradient on each of the two stocks of factor $r$ is $a_R\alpha_r$. At the threshold the post-shock frontier is locally autarkic since $\tau_D>\tau_I$. Its negative share Hessian at that optimum is
+\[
+      B=\frac{\operatorname{diag}(\mathbf a)-\theta\mathbf a\mathbf a'}
+                    {s_*(1-s_*)}.
+\]
+Indeed the two CES expenditure weights are $s_*$ and $1-s_*$ by the allocation first-order conditions. Differentiating log output gives the weighted log production Hessian plus $\theta$ times the covariance of the two log production gradients. The first share derivative vanishes. This gives the formula, positive definite since $1-\theta\alpha>0$. Mixed derivatives of shares with aggregate totals vanish at the common optimum because it maximizes output for every total.
+
+\emph{Optimal deviations.}
+Let $z^D$ denote the vector at totals one and common shares $s_D$. The supporting tangent at $z^D$ exceeds normalized output by at least $c\|z-z^D\|^2$ on the reachable box for some $c>0$ independent of small $\epsilon$. Locally this follows from the strictly negative production Hessians of the two Cobb--Douglas sectors and positive CES marginal products. Extend along rays by convexity as in Section~\ref{sec:network}. Dropping fees and telescoping investment using $\rho_r l_r=\alpha_r$ gives
+\[
+ \E c_t^A\le a_R-\sum_{r\in U}\delta_r l_r+
+  (a_R-1)\sum_{r\in U}\alpha_r\E(X_{rt}-1)
+  -c\,\E\|z_t-z^D\|^2 .
+\]
+Inherited stationary replacement achieves the first two terms less $O(\epsilon^2)$. Jensen implies $\E\|z_t-z^D\|^2=O(\epsilon^2)$. This controls share deviations too: near unit totals shares are Lipschitz, and otherwise bounded shares are controlled by the total deviation. On any fixed finite prefix stocks, investments and consumption approach positive stationary levels. Two-sided share variations at dates $t\ge1$ are admissible locally.
+
+\emph{Linear response.}
+Along any sequence $\epsilon\downarrow0$ extract a diagonal subsequence such that $(s_t-s_D{\bf1})/\epsilon\to d_t$ for each fixed $t$. The preceding estimate gives $\sum\beta^t\|d_t\|^2<\infty$ by Fatou and $d_0={\bf1}$. Define the diagonal matrix $C$ of cost curvatures on share changes at the threshold. For an accumulated factor,
+\[
+ C_{rr}=l_r\phi_r''(\delta_r)/[s_*(1-s_*)].
+\]
+For a fixed-supply factor use the second derivative of its cost in share changes in normalized resource units. At fixed aggregate totals the two investment rates differ from the aggregate rate by the share change times $X_{r,t+1}/X_{rt}$ divided by the current sector share, with opposite signs. The weighted linear terms cancel. This gives the quadratic cost $\tfrac12(s_{t+1}-s_t)'C(s_{t+1}-s_t)$ to second order, with zero mixed derivatives against totals. Divide the share first-order conditions at $t\ge1$ by $\epsilon$ and stationary marginal utility. All level deviations are $O(\epsilon)$ at fixed dates, and the limiting equations are
+\[
+ B d_t+C(d_t-d_{t+1})+\beta^{-1}C(d_t-d_{t-1})=0.
+\]
+Only derivatives at two successive dates are used. No differentiation of an infinite-horizon policy is needed.
+
+\emph{Sign of the first response.}
+Put $u_t=\beta^{t/2}d_t$. On $t\ge1$ the diagonal block is $B+(1+\beta^{-1})C$, the off-diagonal blocks are $-\beta^{-1/2}C$, and the forcing at $t=1$ is $\beta^{-1/2}C{\bf1}$. The sine basis $\sqrt{2/\pi}\sin(t\omega)$ on $(0,\pi)$ diagonalizes this recurrence by the addition formula, with square summability justifying the transform in $L^2$. With $v=1+\beta^{-1}-2\beta^{-1/2}\cos\omega>0$,
+\[
+ d_1=\frac{2}{\pi\beta}\int_0^\pi \sin^2\omega\,(B+vC)^{-1} C{\bf1}\,d\omega .
+\]
+The scalar weight $2\sin^2\omega/(\pi\beta v)$ integrates to one: set $B=0$, $C=1$ in the scalar recurrence whose square-summable transformed solution comes from $d_t=1$. Consequently $\mathbf 1-d_1$ is the weighted average of $(B+vC)^{-1}B{\bf1}$. This vector is componentwise positive even for strong complements. Put $D=\operatorname{diag}(\mathbf a)+vs_*(1-s_*) C$. Rank-one inversion gives
+\[
+       (B+vC)^{-1}B{\bf1}
+        =\frac{(1-\theta\alpha)D^{-1}\mathbf a}
+                    {1-\theta\mathbf a'D^{-1}\mathbf a}>0,
+\]
+since $\mathbf a'D^{-1}\mathbf a\le\alpha$. The limit is independent of subsequence.
+
+\emph{Releasing one factor.}
+Keep all date-one stocks and all subsequent choices exactly as on the actual path. The gradient of date-zero net resources in initial shares divided by $\epsilon$ tends to
+$-B{\bf1}-C({\bf1}-d_1)$, strictly negative in every coordinate since $B{\bf1}>0$. Reduce any allowed initial share by a sufficiently small fixed multiple of $\epsilon$, correcting initial investments or mobility flows to reach unchanged date-one stocks. Investments stay positive. Bounded local second derivatives give a gain of at least $c'\epsilon^2$ in date-zero consumption for some $c'>0$. Positive consumption bounds and CRRA translate this to the welfare lower bound.
+\end{proof}

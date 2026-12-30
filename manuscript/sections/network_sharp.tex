@@ -1,0 +1,48 @@
+\section{The sign of the gain and the price externality}
+\label{sec:sharp}
+\begin{thm}[Sharp tail and a foreign loss]\label{t:sharp}
+Write $j=\min\{t:b_{Ht}<1\}$, $d=\tau_D/\tau_I$, $q=R^{-n}$ and $u=\lim_{R\to\infty}R^n(1-S_H)>0$. Define
+\[
+ C=\frac{u}{m}[(1-a)d^n-d^m+a],\qquad E=2u(d^n-d^m).
+\]
+Then
+\[
+ \begin{aligned}
+ \lim_{R\to\infty}\frac{\log(1+\lambda_H)}{q}
+ &=\frac{1-\beta_H^j}{2}\left(E+\frac{C}{1-\beta_H\kappa}\right)>0,\\
+ \lim_{R\to\infty}\frac{\log(1+\lambda_F)}{q}
+ &=\frac{1-\beta_F^j}{2}\left(-E+\frac{C}{1-\beta_F\kappa}\right)<0.
+ \end{aligned}
+\]
+Thus the home effect has order $1-S_H$. A unilateral release can harm the partner even when it improves home welfare.
+\end{thm}
+\begin{proof}
+The integrated normalized log stocks converge: the steady balance condition implies convergence of $z_H-z_F$ by the exponential asymptotes, not merely boundedness. Let $w_\infty$ be the corresponding limiting world log price. At the leading order of the right-tail expansion in Section~\ref{sec:ends}, both locations have the same normalized real output at each date (balance with $X_i=1$). Their stock ratio thus stays $\beta_H/\beta_F$, including on impact by integrated stationarity. Therefore $w_\infty=\log(A_H/A_F)+\kappa\log(\beta_H/\beta_F)$ throughout the limit transition and $u=(\tau_I e^{w_\infty})^n$.
+
+At any fixed date the home weak share is $vq+o(q)$, with $v=u$ if still locked and $v=d^n u$ if mobile. In the latter case both bounds permit the free choice for large enough $R$, since $b_{Ht}<1$ and $d^n>1$. For given prices, writing $r_*=\tau_D e^{w_\infty}$, the correction to log output beyond $\log(A_H\widehat K_H^\kappa/(2\sqrt{r_H}))$ is
+\[
+ q(r_*^m v^a-av)/m+o(q),\qquad \log X_H=-2q r_*^m v^a+o(q).
+\]
+Hence releasing the lock at common stocks gives direct log output change $Cq$ and log export-fraction change $-Eq$ to first order. Foreign coefficients cancel across paths. Market clearing gives world log price change $(C-E)q$ at common stocks. Consequently if $D_t$ denotes the vector of log output changes divided by $q$ in the limit,
+\[
+ D_t=\kappa P D_{t-1}+{\bf1}_{t<j}\binom{(C+E)/2}{(C-E)/2},
+ \qquad
+ P=\tfrac12\begin{pmatrix}1&1\\1&1\end{pmatrix},\qquad D_{-1}=0.
+\]
+This also follows by expanding the balance equation with the stock changes included. Uniform $O(q)$ control from Section~\ref{sec:ends} permits summation by dominated convergence. Use $P^2=P$ to obtain the expressions. Finally $C>0$ by strict convexity of $z^p$ at $z=d^m>1$, and $mC<E/2$ by subtraction. Since $(1-\beta_F\kappa)^{-1}<m$, the second limit is negative.
+\end{proof}
+
+\begin{prop}[A sufficient condition for a positive home gain throughout]\label{p:sign}
+Put
+\[
+ B=d^m\max\{1,[(A_H/A_F)(\beta_H/\beta_F)^\kappa]^m\}.
+\]
+If $\kappa\le1/2$ and $\beta_H\kappa B<1-\beta_H\kappa$, then $\lambda_H>0$ for every $R>\tau_I$. The endpoint results above do not need either restriction.
+\end{prop}
+\begin{proof}
+Write $L=\log d$. A box of log stocks between the integrated levels minus $mL$ and the integrated levels is invariant for every assignment interval obtained by relaxing a fraction of the original locks. To verify this, in trade compare the root with $w_I-L$ and $w_I+L$. At the lower bracket home pays its old relative price, so its excess export volume at fixed stocks is unchanged. The foreign price has risen, so its export volume is weakly smaller or nonpositive. Indeed $Y$ falls and $r Z$ rises as the domestic import price rises: $s$ and $\pi$ both fall, causing the two physical supplies to move in opposite directions. The relative-stock effect on the log ratio of the export volumes is at most $\kappa mL\le L$, cancelled by the world price change in $e^w$. At the upper bracket reverse the roles. Thus each domestic price is between its integrated value and $d^2$ times that value. This conclusion remains true without trade because $r_i^0\ge R\ge r_{iI}$ and $r_H^0r_F^0\le\tau_D^2$. At given stocks the output loss in logs is between zero and $L$: the integrated share remains feasible, and the local envelope is nonincreasing up to domestic clearing. Adding the stock effect gives the box by $\kappa m+1=m$.
+
+At common stocks inside this box, gradually lower the home lower bound toward zero, then lift the upper bound. The upper bound cannot bind at the new prices since $r_H\ge r_{HI}$. In trade, releasing excess home specialization lowers home export volume at given price, reducing $w$. Real home output rises by the direct gain plus the favorable price change. Foreign output falls only by the price effect. Along this change, the foreign log loss per unit home log gain is at most $X_F/X_H=Q_H/Q_F$. A switch into no trade ends the foreign response and leaves a weak home improvement. These derivative comparisons integrate continuously across switches. The output ratio is at most $B$: the box gives the factor $d^m$, and integrated balance bounds the initial ratio by the remaining maximum in $B$ (if $Q_H>Q_F$ then $z_H<z_F$). At date zero the lower benchmark bracket is strict in trade since stocks start at integrated levels and $L>0$. The inherited home constraint therefore binds strictly, also under domestic clearing.
+
+Let $g_t$ be the direct home log gain from such a release holding actual stocks fixed at date $t$. It is nonnegative and $g_0>0$. Subtract the log path equations, using the released map for the difference in stocks. The difference is a sum of impulses $(g_t,-f_t)$, $0\le f_t\le Bg_t$, propagated by $\kappa$ times row-stochastic matrices by Lemma~\ref{l:map} (integrate along each stock segment). Its date-$t$ home contribution is $g_t$, with later home effects bounded below by $-\kappa^l B g_t$ at lag $l\ge1$. Discounting each impulse gives the sufficient condition.
+\end{proof}

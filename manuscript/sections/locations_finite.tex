@@ -1,0 +1,55 @@
+\section{Finite unilateral interventions with endogenous prices}
+Return to arbitrary finite weights, unrelated orientations and no mirror restriction. Assume $\kappa\le1/2$ and positive integrated trade. The following argument ranks unilateral interventions using finitely many spot equilibria. It also applies to simultaneous release.
+
+\begin{lem}[A price band and a dispersion bound]\label{lem:band}
+Throughout either history
+\[
+   -md\le\log(K_{it}/K_i^I)\le0,\qquad |w_t|\le d,\qquad 0\le X_{it}\le T_i=\tanh y_i.
+\]
+When two stock vectors in this box face the same constraints, let $D$ be the vector of their log stock differences and let $\mathrm{sp}(D)=\max_i D_i-\min_i D_i$. Then the resulting log real income difference vector $D'$ satisfies
+\[
+ |w'-w|\le\kappa\,\mathrm{sp}(D),\qquad
+ |D'_i-\kappa D_i|\le\tfrac12 T_i\kappa\,\mathrm{sp}(D),\qquad
+ \mathrm{sp}(D')\le 2\kappa\,\mathrm{sp}(D).
+\]
+Here $w',w$ refer to the two contemporaneous equilibria.
+\end{lem}
+\begin{proof}
+For active exporters let $F=QX$. The envelope formula and revenue odds imply
+\[
+ \partial_v\log Q=-X/2,\qquad
+ -\partial_v\log F=X/2+\nu(1-X^2)/(2X)\ge 1/2 ,
+\]
+where $\nu=m$ under a binding share and $\nu=n$ otherwise. Beyond domestic clearing exports are zero and $Q$ constant in the cap. At $w=-d$ the positive side faces its integrated price and supplies at least $e^{-\kappa md}$ times its integrated value of $F$. The negative side faces $2d$ and supplies at most $e^{-d}$ times its integrated value. Since $\kappa m\le1$, clearing has the required sign. The reverse holds at $+d$. The root is unique with trade, since one side's aggregate $F$ decreases and the other increases. Without trade the zero interval is independent of stocks and I take its midpoint. At every such root the domestic cap lies between zero and $2d$. Real income relative to the integrated value is between $e^{-\kappa md-d}$ and one, proving invariance by the saving rule. The bound on $X$ follows from monotonicity and the old share being feasible.
+
+In trade, at fixed $w$ changing log stocks by $D$ changes the log ratio of aggregate positive to negative export magnitudes by at most $\kappa\,\mathrm{sp}(D)$ in absolute value. Each magnitude scales by a weighted mean of $e^{\kappa D_i}$ on its own side. The log ratio decreases at rate at least one in $w$ between the two roots, using the derivative above on each active set. The first claim follows. Integrating the income envelope gives the second, and subtracting any two coordinates gives the last. Continuity handles entry and exit.
+\end{proof}
+
+\begin{thm}[A finite test for infinite-horizon ranks]\label{th:cert}
+For intervention $B_i$, write $D_{jt}^{(i)}=\log(Q_{jt}^{B_i}/Q_{jt}^A)$, $r_i=\beta_i\kappa$. Take $J$ such that the constraints in both histories are slack or redundant from $J+1$ on. It suffices that $b_{j,J+1} S_j\le1/2$ for every $j$ since all free shares lie in $[1/2,S_j]$. Define
+\[
+ P_i=(1-\beta_i)\left(\sum_{t=0}^{J-1}\beta_i^t D_{it}^{(i)}
+       +\frac{\beta_i^J D_{iJ}^{(i)}}{1-r_i}\right),\qquad
+ E_i=\frac{(1-\beta_i)\beta_i^J}{1-r_i}
+ \frac{r_i T_i}{2(1-2r_i)}\,\mathrm{sp}(D_{\cdot J}^{(i)}).
+\]
+Then $W_i(B_i)\in[P_i-E_i,P_i+E_i]$. A location whose lower bound exceeds both endpoint upper bounds forces a positive interior maximum if its lower bound is positive. Pairwise disjoint intervals can give a complete ranking. All inputs for $J=0$ are integrated allocations, primitives and impact market clearing.
+\end{thm}
+\begin{proof}
+After $J$, log stock differences equal preceding income differences. The errors in the scalar recursion $D_{it}=\kappa D_{i,t-1}+e_{it}$ at lags $\ell\ge1$ are bounded by $(T_i/2)\kappa(2\kappa)^{\ell-1}\mathrm{sp}(D_{\cdot J})$. Discount the recursion, summing each error with multiplier $1/(1-r_i)$. Since $2r_i<1$ this gives the displayed bound. Increasing $J$ eventually separates every strict rank.
+\end{proof}
+
+\section{Identical specialization, opposite rankings}
+Set $\kappa=.32$, $a=.5$, $\beta=.95$, $e^d=1.3$, one locked date, and
+\[
+ (S_L,S_M,S_H)=(.55,.70,.90),\quad \sigma=(-,+,-),\quad
+ Q^I=(r,1,(.4-.1r)/.8).
+\]
+These weights clear at price one for every $0<r<4$. The HHI vector is $(.505,.58,.82)$. Only the scale parameters $A_i$ change across the two economies. The CE column below is $100(e^{W_i}-1)$. Brackets for $100 W_i$ use only impact data from Theorem~\ref{th:cert}, rounded out. Each row uses its own unilateral release.
+\begin{center}\small
+\input{../results/locations/ranktable.tex}
+\end{center}
+With $r=2.5$ the exact order is $M>H>L$. With $r=.1$ the exact order is $H>M>L$. Both inequalities hold on open parameter sets by strict margins and continuity. Thus specialization alone cannot determine the ranking even at identical shares, common preferences, identical frictions and the same breakup. Since the balanced-release peak lies between $h$ and $c$ and here $y_L<h<c<y_M<y_H$, both samples span that benchmark peak. The size change alters the terms of trade. At $r=2.5$ location $M$ faces a larger post-breakup rise in the relative import price and location $H$ a smaller rise. The impact log price caps $(d+w_A,d-w_A)$ move from approximately $(.159,.366)$ to $(.382,.143)$.
+
+\hd{Verification}
+The script \texttt{verify.py} supplies a rational interval check of the impact inequalities independently of the floating-point path solver. The latter recomputes shipments, budgets and the income recursion, and reports results for longer horizons. No calibration to named countries is implied.

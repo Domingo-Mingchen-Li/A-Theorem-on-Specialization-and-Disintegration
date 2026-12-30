@@ -1,0 +1,49 @@
+\clearpage
+\section{Numerical checks and replication}
+\label{sec:computation}
+In the log--log mirror economy let $\alpha=.35$, $\beta=.95$, $\delta=.08$, $\tau_I=1.15$, $\tau_D=2.10$ and $\phi(i)=(i-.08)^2$. Each comparison uses the actual stock at the stated date. The date-one reset leaves the entire impact period untouched.
+
+\begin{center}
+\includegraphics[width=\linewidth]{../results/allocation/Persistence.pdf}
+
+\small\raggedright
+\textbf{Figure 1.} Panel A displays $100\lambda_h$ with dots at the largest sampled values. Panel B divides each loss by $1-s_I$, using a fraction for that denominator. Percentages are permanent supplements to consumption from the reset date onward. Lines join computed points. No country assignments or historical calibration are used.
+\end{center}
+\begin{center}
+\small
+\begin{tabular}{@{}rrrrr@{}}
+\toprule
+$R$ & Immediate & After 1 period & After 5 periods & After 10 periods\\
+\midrule
+1.48 & 0.169509 & 0.107437 & 0.017262 & 0.001750\\
+2.10 & 0.710777 & 0.501717 & 0.121964 & 0.020391\\
+5.00 & 0.380091 & 0.275184 & 0.072666 & 0.012998\\
+50.00 & 0.015221 & 0.011174 & 0.003095 & 0.000577\\
+\bottomrule
+\end{tabular}
+
+\smallskip\small Table 1. Conditional consumption equivalents, percent.
+\end{center}
+\noindent
+The peak remains visible after impact, although its magnitude falls substantially. At $R=2.10$ the date-one gain is about 71 percent of the immediate gain. The denominators refer to different consumption streams; this ratio is not an additive decomposition. The 85-point grid spans $[1,100]$. At 192 periods the largest sampled percentages are $0.711387,0.501843,0.121964,0.020391$. The first two occur at $R=2.087$, the others at $2.10$. Continuous peak locations are not inferred.
+
+\hd{Procedure}
+\texttt{numerical.py} optimizes log stock growth, with lower bound $\log(1-\delta)$ and a checked slack numerical upper bound. It uses analytical gradients, L-BFGS-B and Newton refinement. A stationary replacement tail begins at $T=96$ or $192$. For $h>0$ it solves the one-stock continuation from the computed actual $K_h$. Long solves use short paths to initialize. Both runs passed the final projected-gradient test and differed by less than $4\cdot10^{-12}$ percentage points over the grid. The optimizer flag alone is insufficient; ill-conditioned late controls motivated the warm starts.
+
+\hd{An independent optimality diagnostic}
+In stock and gross-investment levels the budget net of costs is concave. At a candidate positive path let $f_{k,t},f_{I,t}$ be partial derivatives of log net consumption holding the other argument fixed. For the current state, the tangent to normalized lifetime utility bounds all possible improvements from above by
+\[
+ \sum_{t\ge0} w_t\left[M\max\{0,\max_j z_{jt}\}-z_t\cdot I_t\right],\quad
+ z_t=f_{I,t}+\beta\sum_{l\ge0}[\beta(1-\delta)]^l f_{k,t+1+l}.
+\]
+Indeed a unit of investment propagates geometrically and all feasible total investments are at most $M$. The sum is evaluated with the exact geometric tail of the candidate replacement policy. The same argument bounds a continuation problem conditional on its computed initial stock. The maximum converted diagnostic at 192 periods is below $3\cdot10^{-11}$ percentage points. This is floating-point evidence. It does not certify the error in the inherited state at a delayed date or provide an interval-arithmetic proof.
+
+\hd{Static and analytical checks}
+\texttt{checks.py} compares the two-good closed-form gap with direct evaluation at 120 values, evaluates both counterexample bounds, and computes the price gap in a four-good hub example. For the three-location network it solves a separate static dual. Normalize delivered log prices $z_{ij}$ up to an additive constant, impose $z_{lj}-z_{ij}\le\log\tau_{ilj}$, and minimize
+\[
+ p^{-1}\log\sum_{ij}(A_{ij}\exp z_{ij})^p-\sum_{ij}w_i\gamma_j z_{ij}.
+\]
+For fixed stocks replace the first term by $\log\sum_{ij}y_{ij}\exp z_{ij}$. These formulas use the Cobb--Douglas unit cost and the support functions of the unit-stock and fixed-stock production sets. The test routes satisfy the triangle inequalities. With $w=(.22,.30,.48)$ and $\gamma=(.50,.30,.20)$ the normalized impact gap divided by $x^2$ is $0.031197$ at $.001$ and $0.031203$ at $.002$. Network checks concern static prices and allocations only. The nonlinear dynamic numerical exercise is confined to the mirror economy.
+
+\hd{Single-factor response}
+For Section~\ref{sec:partial}, the script also compares a direct 90-date block solve (zero terminal deviation) with midpoint quadrature of the infinite sine kernel. Across 50 four-factor draws with $\eta$ in $\{.12,.45,1,3,15\}$ and one zero cost curvature, the largest absolute difference in the first response was $3.7\cdot 10^{-8}$ or less. The smallest component of $\mathbf 1-d_1$ was about $.052$. This checks the linear calculation, not global nonlinear policy functions.

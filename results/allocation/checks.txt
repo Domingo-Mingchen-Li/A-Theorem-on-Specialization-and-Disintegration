@@ -1,0 +1,9 @@
+Mirror gap error 1.3271312217580378e-16
+Disposal CE floor 9.176799930014878
+Margin knife-edge CE floor 283.69548110737793
+Hub x, price gap rescaled 5 0.06684334324213456
+Hub x, price gap rescaled 10 0.07728445364002003
+Hub x, price gap rescaled 20 0.078867490404674
+Hub x, price gap rescaled 30 0.07888779814035948
+Network x, gap/x^2 [0.001 0.002 0.01 ] [0.03119723 0.03120326 0.031251  ]
+90-date truncation discrepancy 3.6481797631437995e-08 minimum response 0.05207427392410619

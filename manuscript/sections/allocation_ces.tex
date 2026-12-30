@@ -1,0 +1,44 @@
+\section{The mirror economy with endogenous saving}
+\label{sec:mirror}
+Before normalization, output components are $y=Rk_y^\alpha,z=k_z^\alpha$, $R\ge1$. The other location is the mirror image. In a symmetric allocation each sends $x$ units of its advantaged good and receives $x/\tau$ of the other. The final composite is the symmetric CES mean of $(y-x,z+x/\tau)$ with elasticity $\eta>0$ (geometric at one), maximized over $0\le x\le y$. This is a planner problem in symmetric allocations. A reverse flow in the other direction can also be allowed with a second threshold, without changing the shares or the two evaluations used below. A unilateral reset at endogenous world prices is a different experiment.
+
+Write $p=1/(1-\alpha)$, $d=\alpha+(1-\alpha)\eta$, $T_\tau=\tau^d$ and
+\[
+ \Phi_\tau=\tfrac12[(1+\tau^{1-\eta})/2]^{1/(\eta-1)},\qquad
+ \Phi_\tau|_{\eta=1}=1/(2\sqrt{\tau}).
+\]
+The optimal composite $F_\tau$ equals $\Phi_\tau(y+\tau z)$ if $y/z>\tau^\eta$ and the no-trade mean otherwise. Indeed, the interior ratio is $(y-x)/(z+x/\tau)=\tau^\eta$. Concavity follows by pooling feasible shipments, homogeneity in stocks has degree $\alpha$, and the regimes agree to first order. At total stock one the maximizing advantaged share is
+\[
+ s_\tau=
+ \begin{cases}
+ (1+R^{-(\eta-1)/d})^{-1}, & R\le T_\tau,\\
+ (1+(\tau/R)^p)^{-1},& R>T_\tau .
+ \end{cases}
+\]
+Equating the sector derivatives in autarky gives odds $R^{(\eta-1)/d}$ and $y/z=R^{\eta/d}$. In trade the odds are $(R/\tau)^p$. Both candidates are interior and unique by strict concavity in the interior. Denote the unit-total maximum by $A_\tau$.
+
+Assume $\phi$ is differentiable at replacement with $\phi'(\delta)=0$. Write $\rho=1/\beta-1+\delta$ and $H=\rho/\alpha$. The steady stock is $K_\tau=(A_\tau/H)^p$. Indeed, marginal products equal $\rho$ at that stock, and maintaining it is optimal by the supporting tangent inequality: relative to replacement, consumption gains are at most $\beta^{-1}(K_t-K_\tau)-(K_{t+1}-K_\tau)$. Discount, telescope from the same initial stock and apply the utility tangent. Boundedness kills the terminal term.
+
+\begin{thm}[Interior maximum and sharp right tail]\label{t:ces}
+Let $1\le\tau_I<\tau_D<\infty$ and $H\Phi_D/\Phi_I>\delta$. Then $\lambda$ is continuous, zero up to $T_I$, strictly positive for $R>T_I$, and
+\[
+                     \lambda(R)=\Theta(R^{-p})\qquad(R\to\infty).
+\]
+It attains a positive global maximum in the open trading range, also when indexed by the strictly increasing pre-shock share $s_I$ there. Multiple maxima are allowed.
+\end{thm}
+\begin{proof}
+In units of $K_I$ the coefficients are $a=H A_D/A_I\le H$ and $b=H F_D(s_I,1-s_I)/A_I$. For fixed inputs $F_\tau/\Phi_\tau$ is nondecreasing: in trade it equals $y+\tau z$, and outside trade the numerator is constant while $\Phi_\tau$ decreases. Thus $b\ge H\Phi_D/\Phi_I$ globally. This proves a uniform replacement margin from a single primitive inequality. The stronger $H\tau_I/\tau_D>\delta$ also works since $\tau\Phi_\tau$ increases.
+
+Shares coincide up to $T_I$. Afterwards $s_I>s_D$ by comparing log odds (their slopes in $\log R$ in the mixed regime differ by $p/d>0$). Strict concavity makes $G>0$. For $R>T_D$ both evaluations trade under $D$. Put $r=\tau_D/\tau_I>1$ and $q=(\tau_I/R)^p$. Direct substitution gives
+\[
+ \frac G H=\frac{\Phi_D}{\Phi_I}
+ \left[\left(\frac{1+r^p q}{1+q}\right)^{1/p}
+            -\frac{1+r q}{1+q}\right]
+ =\frac{\Phi_D}{\Phi_I}
+ \left[\frac{r^p-1}{p}-(r-1)\right]q+O(q^2).
+\]
+The bracket is positive by strict convexity. Theorem~\ref{t:compare} proves both orders. Lemma~\ref{l:exist} applies since $s_I$ stays interior locally. Choose a point with positive loss, then truncate the tail below that value and maximize on the remaining compact interval. Finally $1-s_I=q/(1+q)$, so the tail is also $\Theta(1-s_I)$.
+\end{proof}
+
+\hd{Interpretation}
+A high inherited share can survive separation. At intermediate advantage a larger part of the allocation depends on access to the integrated market. The result concerns shares and normalized efficiency. Absolute stock differences need not shrink. For $\eta<1$ even a trading location can have $s_I<1/2$ when $T_I<R<\tau_I$. An unsigned concentration index then folds the horizontal axis. Varying integration at fixed productivity is a separate comparative static.

@@ -1,0 +1,41 @@
+\section{Both exponents vary with endogenous saving}
+\label{sec:capital}
+This section returns to mirror locations to relax both production elasticities without imposing a constant saving rate. It is a separate theorem. Each location owns its domestic resources. The two locations exchange opposite goods under symmetric balanced shipments and both receive the same release. I compare symmetric allocations, not a unilateral reform in the directed network.
+
+Let $\rho=1/\beta-1+\delta$, $0<\delta\le1$, $0<\beta<1$,
+$\alpha_j,\nu_j>0$, $\alpha_j+\nu_j<1$, $j=1,2$.
+Define $\bar k_j=\alpha_j/(2\rho)$ and $\gamma_j=\nu_j/(\nu_1+\nu_2)$. Plants use predetermined capital and freely mobile labor with shares $l_1+l_2=1$:
+\[
+ y=R(k_1/\bar k_1)^{\alpha_1}(l_1/\gamma_1)^{\nu_1},\quad
+ z=(k_2/\bar k_2)^{\alpha_2}(l_2/\gamma_2)^{\nu_2}.
+\]
+Start in free trade with $R\ge1$. Thereafter $\tau>1$. At fixed outputs optimize the geometric mean of the two available goods under symmetric exchange. In the band $1/\tau\le y/z\le\tau$ the value is $\sqrt{yz}$; above it use $(y+\tau z)/(2\sqrt\tau)$, below it use the reversed expression $(\tau y+z)/(2\sqrt\tau)$. This follows by optimizing shipments in either direction. Let $F_\tau(k)$ also maximize over labor. Its concavity follows from pooling production and shipments. Utility is discounted CRRA with positive curvature and includes log. Capital obeys $k'_j=(1-\delta)k_j+I_j$, $I_j\ge0$. Consumption plus gross investments cannot exceed $F_\tau$. There are no installation fees. Compare actual welfare with a one-time free capital reset at the same total, after which both paths follow these laws. Let $\Lambda$ denote the permanent consumption supplement.
+
+\begin{thm}[Different capital and labor elasticities]\label{t:both}
+If $\rho/(\max_j\alpha_j\sqrt{\tau})>\delta$, then $\Lambda$ is continuous, zero at $R=1$, strictly positive immediately above one, and tends to zero at infinity. Its positive global maximum lies at an intermediate inherited capital share. More precisely,
+\[
+  \Lambda=\Omega((\log R)^2)\quad(R\downarrow1),\qquad
+  \Lambda=O(R^{-(1-\alpha_2)/(1-\alpha_1)})\quad(R\to\infty).
+\]
+No common production exponent is imposed. Neither the right order nor positivity at every interior point is claimed to be sharp.
+\end{thm}
+\begin{proof}
+\emph{Integrated steady state.}
+With $t=y/z$ and $b_j=\nu_j/(1-\alpha_j)<1$, the stationary user costs and labor first-order condition give
+\[
+ k_{1I}=\bar k_1 y,\quad k_{2I}=\bar k_2 z,\quad
+ l_1=\frac{\nu_1 t}{\nu_1 t+\nu_2},\quad
+ y=R^{1/(1-\alpha_1)}(l_1/\gamma_1)^{b_1},\quad
+ z=(l_2/\gamma_2)^{b_2}.
+\]
+Thus $t=1$ at $R=1$ and the derivative of $\log t-b_1\log(l_1/\gamma_1)+b_2\log(l_2/\gamma_2)$ in $\log t$ is $1-b_1l_2-b_2l_1>0$, bounded away from zero. Consequently $t$ and the capital share $\alpha_1t/(\alpha_1t+\alpha_2)$ increase strictly, the latter to one. The stationary plan is optimal by the production supporting plane with slopes $\rho$ and telescoping the discounted capital law from the same initial stocks.
+
+\emph{Regularity.}
+Use $K_I=k_{1I}+k_{2I}$ as the quantity unit. Output per unit after separation at inherited stocks is at least $(y+z)/(2\sqrt{\tau}K_I)\ge \rho/(\max_j\alpha_j\sqrt{\tau})$. The first bound follows by retaining labor and using the shipment formulas, including the no-trade band. Thus replacing the inherited stocks leaves a uniform consumption margin $m_0>0$. Now $K_I=\Theta(R^{1/(1-\alpha_1)})$ and $k_{2I}=O(1)$. Normalized production is bounded above by $C(K^{\alpha_1}+K^{\alpha_2})$ for normalized total $K$, uniformly in $R$. Hence all feasible stocks and consumption are uniformly bounded by induction. Compactness by diagonal extraction and Fatou on utility shortfalls from a common ceiling give existence and upper semicontinuity. For lower semicontinuity mix any optimum with a small weight on stationary replacement and reserve half the latter consumption as slack. At nearby parameters shift all normalized stock vectors by the change in inherited shares and all investments by $\delta$ times that change. Positive replacement stocks and investments and uniform continuity on compact sets preserve feasibility. Taking the mixture weight to zero proves continuity. At $R=1$ stationary replacement remains optimal after separation and even under free reset, by the same supporting plane with equal slopes.
+
+\emph{Entry.}
+For small $\log R>0$ the inherited post-shock labor optimum is domestic with $l=\gamma$ by the strict no-trade inequalities at one and concavity. At inherited stocks the ratio of post-shock capital marginal products $F_{k_2}/F_{k_1}=t$. Moving a small multiple of $\log R$ in normalized stock from sector one to two therefore raises impact resources by at least a positive constant times $(\log R)^2$ by bounded local curvature. Preserve the actual date-one stocks exactly by changing date-zero investments in opposite amounts. This is feasible: actual investments converge to strictly positive replacement by compactness and uniqueness at $R=1$. For uniqueness, equality in the integrated supporting plane requires the original inputs by strict joint concavity of each plant at its positive reference point, and post-shock production never exceeds integrated production. The gain transfers to consumption equivalents by positive lower and finite upper bounds on the two lifetime power means and a positive lower marginal utility bound.
+
+\emph{Right tail.}
+At any normalized total $K$, copy the free path's totals at inherited shares, choosing labor optimally. At fixed labor the strong plant can lose at most $O(1/K_I)$ in normalized output relative to any split, since $1-s_I=O(1/K_I)$, the coefficient on normalized strong capital is bounded and $K$ is bounded. All normalized weak output is at most $O(K_I^{\alpha_2-1})$. The trade composite has bounded one-sided partial derivatives on the orthant for finite $\tau$, by the band formula. Applying these bounds at the free path's labor gives a uniform net deficit at most $D=C' K_I^{\alpha_2-1}$. Mix the copied path with weight $D/(D+m_0)$ on stationary replacement. Concavity funds at least $m_0/(D+m_0)$ times free consumption each date, so homogeneity of the CRRA power mean yields $\Lambda\le D/m_0$. Continuity and truncation finish the proof.
+\end{proof}

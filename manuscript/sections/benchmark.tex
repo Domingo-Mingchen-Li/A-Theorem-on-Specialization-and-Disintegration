@@ -1,0 +1,223 @@
+\section{How integration changes industrial capacity}
+Two mirror countries each have one unit of industrial capital. In either country the share $s$ installed in its strong industry yields $y=R s^\alpha$, and the other industry produces $z=(1-s)^\alpha$. The foreign country has the opposite advantage. Let $R\ge1$, $0<\alpha<1$, $b=1-\alpha$, and $\sigma(v)=1/(1+e^{-v})$.
+
+Consider a symmetric planner who evaluates per-country welfare. The countries ship equal gross quantities $q$ of their strong goods. One unit delivered requires $\tau\ge1$ units shipped. Trade is balanced. For the log case take $s\in[1/2,1]$, so $y\ge z$ and reverse trade cannot help. Maximizing over shipments gives
+\[
+ u_\tau(s;R)=\max_{0\le q\le y}
+ \left\{\tfrac12\log(y-q)+\tfrac12\log(z+q/\tau)\right\},
+ \qquad q^*=\tfrac12(y-\tau z)_+.
+\]
+Thus the indirect utility is
+\[
+ u_\tau(s;R)=
+ \begin{cases}
+ \tfrac12\log(yz),&y\le \tau z,\\
+ \log(y+\tau z)-\log(2\sqrt{\tau}),& y>\tau z .
+ \end{cases} \tag{1}
+\]
+Both branches are strictly concave in $s$ and their first derivatives agree at the boundary. In the first branch the optimum is $1/2$ when feasible. In the second, $R s^{\alpha-1}=\tau(1-s)^{\alpha-1}$. Checking the branch yields the unique optimum
+\[
+ {\quad s_\tau(R)=\sigma\!\left(\frac{[\log(R/\tau)]_+}{b}\right).\quad} \tag{2}
+\]
+Any nonnegative adjustment fee that vanishes at rest preserves the optimal stationary allocation when the economy begins there.
+
+\sub{Proposition 1 \quad The inherited allocation gap}
+Suppose the cost rises permanently and unexpectedly from $\tau_I$ to $\tau_D>\tau_I$. Write $S=s_{\tau_I}$ and $P=s_{\tau_D}$. Then $S-P$ is zero up to $\tau_I$, strictly increasing up to $\tau_D$, and strictly decreasing thereafter.
+
+Indeed, for $R>\tau_I$, lowering $\log\tau_I$ by one marginal unit raises $S$ by $S(1-S)/b$. While $R\le\tau_D$, $P=1/2$. Above $\tau_D$, put
+\[
+ x=\log(R/\tau_I)/b,\quad h=\log(\tau_D/\tau_I),\quad d=h/b,\quad r=x-d.
+\]
+Then $S-P=\sigma(r+d)-\sigma(r)$ decreases strictly because $\sigma'$ decreases for positive arguments. Its limit is zero.
+
+\boxline{\hi{The issue for welfare.} A shrinking gap in capital shares alone does not imply a shrinking loss. Marginal products can diverge near a corner. The next step evaluates the utility gap directly and then bounds the entire transition.}
+
+
+\section{An interior maximum with general adjustment}
+Let $s_0=S$. Production precedes adjustment. New capacity becomes productive next period. Write $g_R(s)=u_{\tau_D}(P;R)-u_{\tau_D}(s;R)$ and $G(R)=g_R(S)$. Allow a nonnegative fee $C(s,s')$ in utility units with $C(s,s)=0$. Keeping the current allocation must be feasible. A one-time free bilateral conversion at date zero permits $s_t=P$ forever. Its value is
+\[
+ \Loss(R)=\min_{\{s_t\}}\sum_{t=0}^\infty
+   \beta^t\left[g_R(s_t)+C(s_t,s_{t+1})\right],
+ \qquad \CE=100\left[\exp\{(1-\beta)\Loss\}-1\right]. \tag{3}
+\]
+The comparison holds the new trade regime fixed. It excludes the welfare cost of losing market access that would remain under free conversion.
+
+\sub{Proposition 2 \quad The dynamic bound}
+Suppose the value is continuous in $R$ and $0<\beta<1$. Then
+\[
+ {\qquad G(R)\ \le\ \Loss(R)\ \le\ G(R)/(1-\beta).\qquad} \tag{4}
+\]
+The initial gap is unavoidable. Staying at $S$ attains the upper bound as a feasible cost. Strict concavity gives $G=0$ for $R\le\tau_I$ and $G>0$ above it.
+
+For $R\ge\tau_D$, both allocations lie on the trading branch of (1), including its boundary. With $F(v)=\log(1+e^v)$, direct substitution gives, for $z\ge0$,
+\[
+ g_R(\sigma(r+z))=bF(r)+\alpha F(r+z)-F(r+\alpha z). \tag{5}
+\]
+At $z=d$, expanding $F(v)=v+e^{-v}+O(e^{-2v})$ yields
+\[
+ G(R)=\left[b+\alpha e^{-d}-e^{-\alpha d}\right]e^{-r}+O(e^{-2r}).
+\]
+The coefficient is positive by strict convexity of the exponential. Hence $\Loss$ vanishes in the right tail. Continuity and positivity now imply a global maximum at finite $R>\tau_I$. Multiple maximizers are possible under these assumptions.
+
+\sub{Remove the impact loss}
+The excess over a free reset immediately \emph{after} date-zero production is $\Loss-G$. It lies between zero and $\beta G/(1-\beta)$ and includes any installation fee paid today. It has an interior maximum if it is positive somewhere. This holds if the target cannot be reached by date 1 for some $R$, or reaching it there necessarily costs a positive fee, with an attained optimum.
+
+{\small\hi{Regularity.} For a continuous feasible interval with continuous endpoints containing the current state and continuous fees on a compact state space, finite-horizon values are continuous by rescaling each choice to $[0,1]$. Discounted tails are locally uniformly bounded. On a restricted interval $[P,S]$, both endpoints stay interior on compact productivity ranges.}
+
+
+\section{Where a global maximum can occur}
+Assume a fraction $\delta\in(0,1)$ of installed capacity can be replaced at each date. Total capacity stays fixed. Replacement uses a predetermined endowment of investment goods. There is no choice of aggregate saving. Nonnegative gross investment in each industry implies
+\[
+ (1-\delta)s\le s'\le (1-\delta)s+\delta . \tag{6}
+\]
+Here and below intersect (6) with the state space. Consider fees of the form $\phi(|s'-s|)$ or $\phi((s'-s)^2/[s(1-s)])$, where $\phi$ is continuous, nondecreasing and $\phi(0)=0$. The second form sums proportional quadratic installation costs across two industries. Fees here enter additively in utility.
+
+\sub{Proposition 3 \quad A bound independent of adjustment speed}
+Every maximizer of $\Loss$ lies in the interval
+\[
+ {\quad \Rz=\tau_I^\alpha\tau_D^b\ \le R^*\le\tau_D.\quad}
+ \qquad
+ \sigma(h)\le S^*\le\sigma(d). \tag{7}
+\]
+\hi{Path reduction.} Replace a path by its running minimum, floored at $P$. This weakly lowers each flow gap. A new downward step starts from a weakly smaller share and ends at a weakly higher share than the original step. It obeys the depreciation floor, has a smaller absolute size and a weakly larger denominator $s(1-s)$ on $[1/2,1]$. A flat step costs zero. Thus one may restrict attention to decreasing or flat paths in $[P,S]$.
+
+\hi{Left side.} For $\tau_I<R\le\Rz$, even $S$ satisfies $y\le\tau_D z$, since $\log(y/z)=\log\tau_I+x$ there. Along a reduced path $P=1/2$ and $g_R(s)=-(\alpha/2)\log[4s(1-s)]$. Cap a path for a higher $S$ at a lower $S$ in this range. This lowers the date-zero gap strictly and never raises any later loss or cost. Therefore $\Loss$ increases strictly.
+
+\hi{Right side.} For $r\ge0$, increasing $r$ by $\epsilon>0$ maps an old path into a feasible new one by $H(s)=a_0s/[1+(a_0-1)s]$, $a_0=e^\epsilon$. The map adds $\epsilon$ to each log odds. Since $H(s)/s$ decreases, the depreciation floor holds. Absolute steps contract. The ratio of new to old quadratic arguments on a nonzero step is $a_0/[1+(a_0-1)s']^2\le1$. In (5), $z$ stays fixed and the derivative in $r$ is strictly negative for $z>0$ by strict concavity of $F'=\sigma$ on $[0,\infty)$. The initial state has $z=d$. This proves strict decline.
+
+\hi{Fixed productivity.} Capping also proves $\Loss_I\ge\Loss_J$ for $\tau_I<\tau_J<\tau_D$, strictly if $S_I>S_J$. The difference has a positive interior maximum across $R$ by (4). This comparison changes only the inherited state in the benchmark.
+
+\hi{Fixed inherited share.} Instead hold $S$ and $\tau_D$ fixed and raise $R$ while $P\le S$. At fixed $s\ge P$, $\partial g_R(s)/\partial\log R$ is zero in autarky and $P-y/(y+\tau_D z)\le0$ in trade. Floor the old decreasing path at the new, weakly higher $P$. This is feasible, cuts any step that would cross the floor, and sets all subsequent gaps to zero. Thus the value of free conversion weakly falls with $R$ at a given $S$ in the log model.
+
+
+\section{A sufficient condition for a unique peak}
+Set the additional fee to zero and retain (6). With $c_t=(1-\delta)^t$ the optimal path has a closed form
+\[
+ s_t^*=\max\{P,c_t S\},\qquad
+ L_k(R)=\sum_{t=k}^\infty\beta^t\ell_t(R),\qquad
+ \ell_t(R)=g_R(s_t^*). \tag{8}
+\]
+Indeed, every feasible date-$t$ allocation is at least $c_t S$. The displayed path reaches the closest feasible share to the target at every date simultaneously. At each step it either lets the strong industry depreciate or replaces just enough to stop at $P$. In particular $L_0=\Loss$ and $L_1$ excludes all date-zero losses.
+
+\sub{A finite test in primitives}
+Let $N=\max\{t:c_t\sigma(d)>1/2\}$. This is the last date that can contribute a positive loss for any $R$. For $x\le d$ the ratio $S/P$ rises weakly up to $d$. For $x\ge d$ it falls strictly since $\sigma(r+d)/\sigma(r)$ decreases. For $0\le t\le N$ define
+\[
+ \begin{aligned}
+ S_t^{\min}&=\max\{\sigma(h),1/(2c_t)\}, & x_t&=\lgt S_t^{\min},\\
+ H_t(S)&=\frac{1-S}{1-c_t S},&
+ Q_t&=\frac{\alpha}{2}
+ \left[1+c_t\left(H_t(S_t^{\min})-
+ \frac{(1-c_t)S_t^{\min}}{(1-c_t S_t^{\min})^2}\right)\right].
+ \end{aligned}
+\]
+Use $B_t=\max\{0,Q_t,\alpha-b^2\}$. For a given $k\le N$, test the following inequality for every integer $m=k,\ldots,N$,
+\[
+ \alpha+\sum_{t=k+1}^{m}\beta^{t-k}B_t
+ <
+ \left[\frac{\cosh(x_m/2)}{\cosh((x_m-h)/2)}
+       \left(b+\alpha H_k(\sigma(d))\right)\right]^2 . \tag{9}
+\]
+\hi{Proposition 4.} If (9) holds, $L_k$ is strictly increasing up to one maximum and strictly decreasing thereafter on its positive support. The unique peak lies at $h<x^*<d$. Outside its positive support $L_k=0$. The test is sufficient and can be conservative.
+
+\sub{Evaluation at the benchmark parameter values}
+For $\tau_D=2.10,\ \alpha=.35,\ \delta=.08$, setting the weights on the left to one checks all discount factors at once. The minimum right-minus-left margin over $m$ is positive.
+\begin{center}
+\begin{tabular}{lrrrrr}
+\toprule
+Prior cost & $N$ & $k=0$ & $k=1$ & $k=2$ & $k=3$ or later\\
+\midrule
+$1.05$ &4 & .03092 & .13670 & .25468 & $\ge .37720$\\
+$1.40$ &3 & .01485 & .19920 & .33741 & $\ge .51970$\\
+\bottomrule
+\end{tabular}
+\end{center}
+{\small All margins are rounded. Strict inequalities also hold locally in the other primitives since the active-date counts are locally constant at these parameters.}
+
+
+\section{Why the total derivative crosses zero once}
+For $x<h$ and positive losses, increasing $S$ increases each active gap by the no-trade formula in Section V.3. For $x\ge d$, let
+$z_t=[\lgt(c_t S)-r]_+$. This offset decreases weakly because $(\lgt(c_t S))'=H_t(S)\le1$, with primes denoting $x$ derivatives. Formula (5) decreases in $r$ at fixed $z>0$ and increases in $z$ at fixed $r$. Every active gap therefore falls strictly on the right.
+
+\sub{Step 1 \quad Derivatives within the remaining band}
+On $h\le x\le d$, $P=1/2$. For an active date set $u=c_tS>1/2$, $H=H_t(S)$, $V=S(1-S)$ and $w=\sigma(b(x-d)+\alpha\lgt u)$. The share $w$ is the strong good's value share at the trading price. Trade occurs for $w>1/2$. Differentiating (1) gives
+\[
+ \ell_t'=
+ \begin{cases}
+ \alpha H(u-1/2),&w\le1/2,\\
+ b(1/2-w)+\alpha H(u-w),&w>1/2 .
+ \end{cases} \tag{10}
+\]
+The derivatives match at entry and vanish at activation $u=1/2$. Before date $k$'s allocation trades, all later active dates are also in the no-trade branch, so $L_k'>0$ on that part of the positive support. The entry of date $k$ occurs in $[h,d)$ because its trade index increases in $x$, is nonpositive at $h$, and positive at $d$. At $d$, every active date satisfies $u>w>1/2+\alpha(u-1/2)$ by strict concavity of $\sigma$ on positive arguments. Since $H\le1$, (10) is then negative.
+
+\sub{Step 2 \quad A curvature bound after entry}
+Direct differentiation gives $(uH)'/V=c_t[H-(1-c_t)S/(1-c_t S)^2]$. The bracket decreases weakly with $S$ and is at most one. Hence the no-trade second derivative $\alpha[V+(uH)']/2$ is at most $Q_t V$. In trade,
+\[
+ \ell_t''=\alpha\{wV+(1-w)(uH)'\}-w(1-w)(b+\alpha H)^2 .
+\]
+Here $1/2\le w\le \sigma(x-h)\le S$. With $m$ the last active date, $x\ge x_m$ and
+\[
+ \frac{w(1-w)}{V}\ \ge\
+ \left[\frac{\cosh(x/2)}{\cosh((x-h)/2)}\right]^2
+ \ \ge\ \left[\frac{\cosh(x_m/2)}{\cosh((x_m-h)/2)}\right]^2\ge1.
+\]
+The middle inequality follows by differentiating the log ratio. Retain the stronger bound for date $k$ and use $B_t V$ for later dates. By (9), $L_k''<0$ on every smooth piece after entry. The finitely many switches preserve $L_k'$ by (10). Consequently its positive value at entry falls through zero exactly once before $d$.\hfill$\square$
+
+
+\section{Changing the elasticity across goods}
+Let welfare be the log of the equal-weight CES composite,
+\[
+ U(c_y,c_z)=\frac{1}{\rho}\log\!\left(\frac{c_y^\rho+c_z^\rho}{2}\right),
+ \qquad \rho=1-1/\eta,\qquad \eta>0 ,
+\]
+using the log limit at $\eta=1$. Allow $0\le s\le1$ and trade in either direction. Put $E=\alpha+b\eta$ and $\kappa=(\eta-1)/E$. In autarky the first-order condition is $\lgt A=\kappa\log R$. At $A$ the output ratio is $R^{\eta/E}\ge1$. Exports of the strong good start when $y/z>\tau^\eta$, since its domestic marginal rate of substitution at zero trade equals $(y/z)^{1/\eta}$ in units of the strong good per unit of the weak good.
+
+\sub{Proposition 5 \quad The interior maximum extends to CES}
+The optimal stationary share is
+\[
+ s_\tau(R)=\max\left\{A,\ \sigma\left(\frac{\log(R/\tau)}{b}\right)\right\},
+ \qquad A=\sigma(\kappa\log R). \tag{11}
+\]
+Indeed, the autarkic optimum is feasible without profitable exports if $R\le\tau^E$. Above that threshold the trading branch maximizes $y+\tau z$, which gives the second share. The two expressions coincide at the threshold. On each trading branch log utility equals log revenue minus a price-index constant. The autarkic and trading derivatives agree at both trade boundaries. Concavity and the position of $A$ rule out a reverse-trade optimum.
+
+Consequently $S=P$ up to $\tau_I^E$ and $S>P$ thereafter. Once $R\ge\tau_D^E$ the two shares are trading optima under their respective regimes. At the post-breakup prices $S$ also lies on the trading branch. The price-index constant cancels in the flow gap, giving exactly (5), with $r=\log(R/\tau_D)/b$ possibly negative. Its right-tail expansion and (4) establish a positive interior maximum under the same continuity and feasibility assumptions as Proposition 2.
+
+\boxline{\hi{Measurement matters.} With $\eta<1$, the autarkic strong industry's capital share falls as its productivity rises. Higher productivity allows a given output to be produced with less capital. On the positive-loss branch $S$ increases with $R$, but it may begin below one half. An unsigned concentration index may therefore reverse direction. The result in $R$ is a result in the directed export-industry share on that branch.}
+
+\sub{A counterexample to a causal interpretation}
+Fix $R$ and the post-breakup regime in (8). Reducing $\tau_I$ weakly raises $S$ by (11). This weakly raises $\max\{P,c_t S\}$ at every date, so it weakly increases each loss and strictly increases the full loss whenever $S$ changes. A regression varying only the prior degree of integration need not exhibit the cross-type inverted U.
+
+\sub{Equal inherited shares, different transition losses}
+For example, take the log model with $\alpha=.35$, $\delta=.08$, $\beta=.95$ and $\tau_D=2.10$. Set $S=.70$ in each history by choosing $R=\tau_I(7/3)^b$. With $\tau_I=1.05$, $R=1.8213$, $P=.5000$ and the full gain from conversion is $.24109\%$. With $\tau_I=1.40$, $R=2.4284$, $P=.5556$ and the gain is $.07237\%$. The same observed share can reflect very different degrees of reliance on access to the integrated market.
+
+
+\section{Strict peaks under complementary goods}
+For $\eta=.45$, $\alpha=.35$, $\delta=.08$, $\beta=.95$, $\tau_D=2.10$ and either $\tau_I=1.05$ or $1.40$, both $L_0$ and $L_1$ in (8) have exactly one peak on their positive support. The argument combines analytic tail signs with interval enclosures on a compact band. It does not require a grid approximation to the transition path.
+
+\sub{Signed derivatives}
+Let $h_\eta=\eta\log\tau_D-\log\tau_I$. On the positive-loss branch $S=\sigma(x)$. For each date let $u=\max(P,c_tS)$, $H=(1-S)/(1-u)$ and $Z=\log R+\alpha\lgt u$. Define
+\[
+ w=\max\{\sigma(\rho Z),\sigma(Z-\log\tau_D)\}, \qquad
+ \ell_t'=b(P-w)+\alpha H(u-w). \tag{12}
+\]
+The maximum picks the autarkic expenditure share below the export threshold and the trading share above it. The optimized target's derivative with respect to $\log R$ is $P$ by the envelope theorem. At an inactive date $w=P=u$, so the formula also gives zero there. The gap derivative is continuous through the switches.
+
+For $x\le h_\eta$, all active states are in autarky. Then $P=A$ and $w\le P<u$ because $\rho<0$, implying strict increase wherever the loss is positive. For $x\ge d$, the right-side argument in Section V.5 applies. On the remaining band $P\ge\sigma((\eta-1)\log\tau_D)$ and $S\le\sigma(d)$. Thus $c_9S<P$ in both histories and all dates from 9 onward are inactive.
+
+\sub{Covering the band}
+The script \texttt{certificate.py} bounds (12) for all points of each closed subinterval. Left of the central interval both discounted sums have positive derivative. Right of it both have negative derivative. Inside, the target is autarkic and all active dates trade. With $P'=b\kappa P(1-P)$, $H'=-(1-c_t)S(1-S)/(1-u)^2$ and $w'=w(1-w)(b+\alpha H)$, the script bounds
+\[
+ \ell_t''=b(P'-w')+\alpha H'(u-w)+\alpha H[u(1-S)-w']
+\]
+for active dates. Both sums have strictly negative curvature there. Continuity gives existence and uniqueness of the zero of each derivative.
+\begin{center}
+\begin{tabular}{lrrrr}
+\toprule
+$\tau_I$ & Central $x$ interval & Pieces left / middle / right & $x_0^*$ & $x_1^*$\\
+\midrule
+1.05 & $[.620,.650]$ & 5 / 1 / 22 & .63804 & .63414\\
+1.40 & $[.198,.214]$ & 4 / 1 / 86 & .21110 & .20833\\
+\bottomrule
+\end{tabular}
+\end{center}
+{\small Bounds use 32-digit decimal arithmetic with outward widening. Bisection covers both endpoints of every child interval. The two root columns are separately computed numerical locations. The strict sign certificates, including the count of inactive dates, are reproducible with the Python standard library.}
+

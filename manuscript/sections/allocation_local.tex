@@ -1,0 +1,49 @@
+\section{Local welfare with separate budgets and a trading hub}
+\label{sec:hub}
+The previous network theorem prices a local reform in common welfare units. Here residents consume and invest from their own disposable income each date. The price of this sharper welfare interpretation is a hub with constant marginal production costs. The model permits many peripheral locations with different technologies, barriers and utility functions. No insurance, transfers, or international borrowing is needed.
+
+\hd{A location}
+Let $\gamma_j>0$, $\sum\gamma_j=1$, and let $C$ be an increasing, concave, degree-one composite, normalized so $C(\gamma)=1$ and $\nabla C(\gamma)={\bf1}$. Assume continuity on the closed orthant, strictly positive derivatives on the interior, and unique strictly positive unit expenditure demand at every positive price vector. Include, for example, weighted CES means of $c_j/\gamma_j$ with weights $\gamma_j$ and any positive elasticity. The sector technologies are
+\[
+ y_j=A_j k_j^\alpha,\quad A_j=\gamma_j^{1/p} e^{b_j x}/Z(x),
+ \quad Z(x)=\left(\sum_j\gamma_j e^{pb_jx}\right)^{1/p},\quad
+ 1=b_1>b_2\ge\cdots\ge b_n=0 .
+\]
+The normalization fixes integrated unit-stock output at one and is optional for CRRA at given hub prices. It also keeps all hub demands uniformly bounded. For prices in hub units, integration permits buying and selling at one. After separation a unit shipped out earns $e_j\in(0,1)$ net of melting and a unit delivered in costs $d_j>1$. The location transforms its endowment into the largest $C(c)$ subject to
+\[
+          \sum_j d_j(c_j-y_j)_+\le\sum_j e_j(y_j-c_j)_+ .
+\]
+This is a balanced trade budget. At optimum it binds. Denote the resulting production frontier by $F_D$. This is the minimum of $\pi\cdot y/P(\pi)$ over $\pi_j\in[e_j,d_j]$, by the same supporting-price argument as in Section~\ref{sec:many}. A sector selling receives its bid, one buying pays its ask, and nontraded prices clear local demand. Common installation costs within each location are as in Section~\ref{sec:mirror}.
+
+\begin{thm}[Individual welfare and specialization]\label{t:hub}
+Suppose $H\min_j e_j/\max_j d_j>\delta$. The local consumption supplement from a unilateral reset is continuous, vanishes at $x=0$, is strictly positive at every finite $x>0$, and satisfies
+\[
+   \lambda(x)=\Theta(e^{-p(1-b_2)x})
+             =\Theta(1-s_{I1}(x))\quad (x\to\infty).
+\]
+The interior-maximum result holds in the leading share and in relative entropy from the no-advantage allocation. It applies to CRRA and to the preferences with bounded relative risk aversion of Section~\ref{sec:utility}. There is a competitive hub implementation for any finite collection of such locations.
+\end{thm}
+\begin{proof}
+The free-trade shares are $s_{Ij}=A_j^p$. They sum to one, and output at those shares at unit stock equals $s_I$ component by component. The integrated frontier is maximal there. A post-shock plan can realize at least the fraction $\min e_j/\max d_j$ of integrated output by valuing sales at the lowest bid and purchases at the highest ask (domestic netting can only improve the budget). Thus the replacement margin is uniform. At $x=0$ no shipment is needed.
+
+If $s_I$ still maximized post-shock output, supporting domestic prices at the joint optimum would have to be identical across sectors since all physical marginal products there are equal. Positive trade would require both a bid and an ask, which rules this out. Without trade equal prices require demand proportional to $\gamma$, whereas $s_I\ne\gamma$ for $x>0$. Existence of supporting prices follows by concave maximization with the finite box-vertex constraints and a strictly feasible plan. Strict positivity follows from Theorem~\ref{t:compare} or Theorem~\ref{t:resource}.
+
+For large $x$ take $\pi=(e_1,d_2,\ldots,d_n)$. Maximizing revenue at these prices gives shares proportional to $(\pi_j A_j)^p$. At those shares and at inherited shares the first output is bounded away from zero and every other one vanishes. Strictly positive demands at $\pi$ ensure that the leading good is exported and all others imported for sufficiently large $x$. Thus the price bound is attained at both evaluations. It follows exactly that
+\[
+           G=\frac{H}{P(\pi)}
+      \left[\left(\sum_j s_{Ij}\pi_j^p\right)^{1/p}
+                      -\sum_j s_{Ij}\pi_j\right].
+\]
+This is a difference of two power means of domestic prices under inherited weights. Writing $q=1-s_{I1}$, the bracket equals
+\[
+ \sum_{j>1}s_{Ij}
+ \left[\frac{\pi_j^p-\pi_1^p}{p\pi_1^{p-1}}-(\pi_j-\pi_1)\right]+O(q^2).
+\]
+Every coefficient is strictly positive. The runner-up determines $q$ and the two-sided bounds yield the rate. Finally $s_{I1}'=p s_{I1}(1-\sum_j s_{Ij}b_j)>0$, and $\frac{d}{dx}\sum s_{Ij}\log(s_{Ij}/\gamma_j)=p^2 x\,\op{Var}_{s_I}(b)>0$ for $x>0$. Relative entropy here measures divergence from an explicit baseline. It does not generally coincide with sector concentration.
+
+\emph{Market clearing.}
+Give the hub a fixed per-period labor endowment $L_h$ and one-for-one linear technologies converting labor to each good. Its households consume their wages with strictly positive Cobb--Douglas shares $\xi_j$ and no saving. At wage and goods prices one, imports into the hub from the periphery equal its exports in total value by the local budgets, both measured at the hub after accounting for melting. Let $n_j$ be net inflow of good $j$ to the hub. Set hub production to $\xi_j L_h-n_j$. These quantities sum to $L_h$ and are positive for a sufficiently large fixed $L_h$: local capital is uniformly bounded by Section~II.1, $A_j\le1$, integrated stocks are fixed, and the collection is finite. Thus local plans, including the unilateral counterfactual, clear markets at the same hub prices. At each location the concave final frontier and convex investment problem can be operated by a representative household owning its producers. Shipment and assembly decisions maximize income at the supporting prices. The hub absorbs trade imbalances by good, never a net transfer in value.
+\end{proof}
+
+\hd{Economic content}
+The hub result permits non-CES local demand, multiple industries and genuinely separate local budgets. Its elastic outside supply removes cross-location terms-of-trade spillovers. Conversely Section~\ref{sec:network} permits these price movements with a common objective. Neither theorem combines unrestricted wealth effects with independent national budgets and endogenous world prices.

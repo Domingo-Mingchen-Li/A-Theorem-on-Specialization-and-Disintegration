@@ -1,0 +1,61 @@
+\section{Pure continuation welfare after a delayed reset}
+\label{sec:delay}
+The impact output difference can drive a lifetime comparison even when adjustment lasts just one period. To isolate persistence, freeze the entire actual history through date $h-1$, including all investment and consumption, for any fixed integer $h\ge1$. At the start of $h$ allow a single free reallocation of the actual total $K_h$. Optimize from then on. Let $\lambda_h$ be the proportional supplement on actual consumption \emph{only from date $h$ onward} equating continuation utilities. This experiment neither refunds past installation costs nor permits anticipation.
+
+\begin{thm}[Persistence at every fixed finite delay]\label{t:delay}
+Take the mirror economy of Theorem~\ref{t:ces}, with CRRA utility and $\phi''\ge\kappa>0$ on the nonnegative half-line. For every fixed $h$ the same zero region, strict interior positivity, continuity and positive interior maximum hold for $\lambda_h$. Moreover
+\[
+ \lambda_h=\Theta(R^{-p})\quad(R\to\infty),\qquad
+ \lambda_h=\Theta\big((\log(R/T_I))^2\big)\quad(R\downarrow T_I).
+\]
+Constants may depend on $h$. This is not a uniform lower bound as time goes to infinity.
+\end{thm}
+\begin{proof}
+Use inherited units and write $s_t$ for actual shares and $g(s)=f(s_D)-f(s)$ under $D$. I supply the details because the inherited share at $h$ is itself an optimal policy outcome.
+
+\emph{Uniform control on fixed prefixes.}
+The safe-plan derivative inequality in Theorem~\ref{t:resource} gives $\E[(c^A)^{-\sigma}]\le 2M(m/2)^{-\sigma}/m$ with uniform bounds. Thus $c_t^A$ and $K_t\ge(c_t^A/H)^{1/\alpha}$ are uniformly separated from zero for each fixed $t$. Conditional actual power means from any fixed date onward are uniformly positive too: the power-mean inequality of orders $-\sigma<1-\sigma$ gives a lower bound from the conditional negative moment. All are bounded above by $M$. Actual stocks are unique. Indeed distinct optimal paths would either differ in consumption or create strict extra output when pooled at a date with different stocks, by strict concavity on the positive-output region. Thus actual stocks vary continuously by compactness and Lemma~\ref{l:exist}.
+
+Continuation optimal values are continuous as well. Actual conditional value follows by subtracting a continuous finite prefix. The free continuation is a one-stock problem starting at the positive continuous $K_h$. I need a continuation plan with a uniform margin at this starting total.
+
+\emph{A strictly feasible continuation from any viable positive total.}
+For the one-stock problem with output $aK^\alpha$, put $r=\min_{i\ge0}(i+\phi(i))\le\delta$ and choose a minimizer $i_0\in[0,\delta]$. Since $\phi'(\delta)=0$, $i_0<\delta$. At $K_h$ projected actual consumption is positive, so $aK_h^{\alpha-1}>r$. Choose a positive $i<\delta$ with $i+\phi(i)<aK_h^{\alpha-1}$. Use this rate until replacement has strictly positive consumption, then replace forever. Stocks, investments and consumption have positive lower bounds along this plan. Mix a small amount of it with an optimal continuation, reserve half its consumption contribution as slack, then shift all stocks by the change in starting total and all investments by $\delta$ times that change. The proof of Lemma~\ref{l:exist} now applies. This proves continuity of $\lambda_h$.
+
+\emph{Relating gains to the actual state.}
+Let $V_h^B,V_h^A$ be normalized conditional utilities. Projection of the actual continuation onto $s_D$ improves date $h$ by at least $K_h^\alpha g(s_h)$. Conversely the whole plan with the delayed reset is dominated by projection of all totals onto $s_D$ from date zero. Hence
+\[
+ (1-\beta) M^{-\sigma} K_h^\alpha g(s_h)
+ \le V_h^B-V_h^A\le\beta^{-h}(V_0^B-V_0^A)\le C_h G .
+\]
+These bounds transfer to $\lambda_h$ by the positive conditional means. What remains is to show that optimal investment cannot completely erase the distortion in finite time.
+
+\emph{A one-step inequality.}
+Let $J_t=\sum_j P(I_{jt},k_{jt})-P(I_t,K_t)\ge0$. At any fixed $t$, move investments a fraction $v\in(0,1)$ toward proportional investment $s_t I_t$. This saves at least $vJ_t$ and makes next shares $s'=(1-v)s_{t+1}+v s_t$. After that date keep the actual total path at constant shares $s'$. Relative to actual consumption the future deficit is at most $D=L^\alpha g(s')$ each date. Keep earlier choices unchanged. Mix the entire candidate with weight $w=D/(D+m/2)$ on stationary replacement. The mixture finances $(1-w)c^A+w m/2$ at every date plus $(1-w)vJ_t$ at $t$. Optimality and utility concavity give
+\[
+  w_t M^{-\sigma}(1-w)v J_t
+   \le w[u(M)-u(m/2)],\qquad
+             vJ_t\le C_t g(s').
+\]
+Here $w_t$ is the discount weight, distinct from the mixing weight. Constants are uniform in $R$. If $s_{t+1}=s_D$ but $s_t\ne s_D$, then $J_t>0$ by strict convexity, while $g(s')=o(v)$ at the interior optimum. This is impossible. Induction proves strict positivity at every finite delay. At the left plateau replacement is optimal.
+
+\emph{Quantitative induction.}
+Write $q=(\tau_I/R)^p$ in the right tail and $q=(\log(R/T_I))^2$ just above the left threshold. In either limit $g(s_0)=\Theta(q)$ and the preceding continuation bound gives $g(s_t)=O_t(q)$. Suppose inductively $g(s_t)=\Theta_t(q)$ and along a subsequence $g(s_{t+1})=o(q)$. In the left limit both shares approach the common interior optimum by continuity and uniqueness. The local strictly negative autarky curvature gives
+$|s_t-s_D|=\Theta_t(\sqrt q)$ and $|s_{t+1}-s_D|=o(\sqrt q)$, using the first component as the scalar share.
+
+On the right let $z=1-s$ and $z_D=1-s_D\sim(\tau_D/\tau_I)^p q$. Pricing gross output at the trading prices bounds actual output above, with equality at $s_D$. Hence
+\[
+ \frac{g(s)}a\ge
+ 1-(1-z_D)^{1-\alpha}(1-z)^\alpha-z_D^{1-\alpha}z^\alpha .
+\]
+The right side is the sum over the two components of $d_j[1+\alpha(r_j-1)-r_j^\alpha]$, with $d=(1-z_D,z_D)$ and $r_j=s_j/d_j$. Each bracket is nonnegative, quadratic near one, positive elsewhere and asymptotically linear. Consequently $g(s_t)=O_t(q)$ implies $z_t=O_t(q)$ and $g(s_{t+1})=o(q)$ implies $z_{t+1}=z_D+o(q)$. All such shares trade for large $R$, so equality holds and $|z_t-z_D|=\Theta_t(q)$.
+
+In both limits, for sufficiently small fixed $v$, $\limsup g(s')/q\le C_t'v^2$ by these quadratic bounds. On the other hand strong convexity gives
+\[
+ J_t\ge \frac{\kappa K_{t+1}^2}{2K_t}
+          \sum_{j:s_{jt}>0}\frac{(s_{j,t+1}-s_{jt})^2}{s_{jt}} .
+\]
+This follows by writing $I_{jt}-s_{jt}I_t=K_{t+1}(s_{j,t+1}-s_{jt})$. In the right limit the weak share in the denominator is $O_t(q)$; in the left limit shares stay interior. Zero shares cannot restart under strong convexity and thus cannot explain a positive next share. In each case $\liminf J_t/q>0$. The one-step inequality contradicts this as $v$ decreases to zero. This proves both lower orders by induction.
+\end{proof}
+
+\hd{A sharp distinction}
+If $\delta=1$ and installation costs are zero, any positive next total can be freely split through new investment. Optimal shares equal $s_D$ from date one, so every delayed gain vanishes identically even though the impact-inclusive theorem survives. Some persistence friction is essential for the delayed claim.

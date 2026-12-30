@@ -1,0 +1,20 @@
+\section{Checking the infinite tail of the recovery clocks}
+\label{sec:audit}
+\centerline{\includegraphics[width=.87\linewidth]{../results/network/Recovery.png}}
+
+\noindent\small Panel A measures the consumption equivalent of immediate unilateral release. Panel B uses $\epsilon=.001$ around the new steady state. The dotted line marks $R=\tau_D$. Curves connect grid observations.\normalsize
+
+\hd{A sufficient stopping rule}
+Let $r$ bound the sup distance of both log stock vectors from the free post-shock fixed point at date $h$. In the unconstrained trading equilibrium the price equation in Lemma~\ref{l:map} gives $|\Delta w|\le 2\kappa r$ since $D_H+D_F\ge1$. Under domestic clearing prices are fixed. Either regime is determined by $R$ alone when free. Thus the logarithms of both free shares $s_i,1-s_i$ differ from their limiting logs by at most $2n\kappa r$ by the logistic formula. If both limiting shares exceed their respective locked minima at $h$ multiplied by $\exp(2n\kappa r)$, the free solution is feasible throughout the ball. The free map contracts by $\kappa$, and the minima fall. Induction keeps both paths free forever.
+
+At free choices, the two local quantities are proportional to $K^\kappa s^{1-1/n}$ and $K^\kappa(1-s)^{1-1/n}$ respectively. For $j\ge0$, taking positive fixed-price sums gives
+\[
+ |\log(V_{h+j}/V_D)|\le(2n-1)\kappa^{j+1}r,\qquad
+ |\log(Q_{h+j}/Q_D)|\le\kappa^{j+1}r .
+\]
+An upper bound on omitted absolute log consumption-equivalent differences from $h$ onward is $2\beta_H^h\kappa r$ by normalized discounting.
+
+\hd{Audit results}
+At $h=99$ adding $10^{-10}$ to the larger observed stock distance gives a production bound below $1.4\cdot10^{-10}$ for every grid point. The smallest absolute log margin of the long-run level from the pre-dissolution 95 percent floor exceeds $0.00054$. The tail cannot change the reported clock classifications under these bounds. In 246 of 308 cases the permanent pre-dissolution floor is unattainable, first at $R=1.62$ on this grid. Grid counts carry no population weights. These are analytic bounds evaluated in floating point, without interval verification of the simulated dates.
+
+The network counterexample also retains its negative sign at horizon 80. No historical ranking follows from these exercises. The next test is a joint asymmetric model with sector-specific capital elasticities, checking the saving response and equilibrium selection before imposing any shape restriction.

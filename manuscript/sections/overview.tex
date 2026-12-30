@@ -1,0 +1,71 @@
+\thispagestyle{empty}
+\noindent{\color{accent}\small\bfseries PRELIMINARY THEORETICAL MANUSCRIPT\hfill 31 DECEMBER 2026}
+\vspace{10mm}
+
+{\noindent\LARGE\bfseries\color{ink}A Theorem on Specialization and Disintegration\par}
+\medskip\noindent{\large Mingchen Li}\par
+\bigskip\hrule\bigskip
+\noindent Which location has most to rebuild when an economic union dissolves? A natural conjecture singles out the most specialized producer. Yet the same advantage that led a location to specialize may keep its leading sector profitable once trade barriers return.
+
+\begin{quote}
+\hi{Theorem.} \emph{The transitional welfare loss suffered by a location following the dissolution of an economic union exhibits an inverted U-shaped relationship with its degree of specialization prior to dissolution.}
+\end{quote}
+
+\noindent I give conditions under which this theorem holds. Throughout, an inverted U in the weak sense permits several peaks. The benchmark loss vanishes at both ends of the trading range and attains a positive maximum in its interior. Strict monotonicity on either side requires more structure. A separate result compares members of a single union.
+
+\hd{Economic intuition}
+A location that starts with a diversified production structure may already produce nearly the mix of goods it will need after dissolution. At intermediate specialization, access to the union had made it worthwhile to concentrate resources in a sector that can no longer support its former scale. The location must rebuild domestic capacity in other industries. At the upper end, a sufficiently strong advantage sustains specialization even behind new borders. The resources that must change sectors can therefore be scarce at both ends.
+
+\hd{What the household loses}
+Consider two histories with the same new barriers. In the first, the location inherits the sectoral allocation chosen under integration. In the second, a one-time opportunity allows it to reassign the initial stock across sectors. How much extra consumption along the first path would leave the household as well off as in the second? This comparison can give a small loss even when permanent exclusion from the union is very costly.
+
+\hd{The principal qualification}
+Where domestic prices depend on the choices of other locations, freeing a location changes what it can buy and sell. The ranking can then depend on the size of its trading partners. Part IV constructs two unions with the same specialization shares and opposite rankings of the two more specialized locations.
+
+\vfill
+\noindent{\small\color{accent}Research draft. The arguments and computations are provided for review.}
+\clearpage
+\markright{OVERVIEW}
+\section*{The theorem and its scope}
+\addcontentsline{toc}{section}{The theorem and its scope}
+\noindent Fix an integrated trade cost $\tau_I$ and a higher, finite cost $\tau_D$. Vary comparative advantage $R$ across economies. In the mirror economy of Part II, each location produces two goods with capital elasticity $\alpha$, accumulates sector-specific capital and trades with its counterpart. On the integrated trading branch, its inherited leading-sector capital share is
+\[
+ S=\frac{1}{1+(\tau_I/R)^{1/(1-\alpha)}}.
+\]
+This is a signed choice of sector. With sufficiently complementary goods, an industry's equipment share can be less than half even when it exports. A concentration index that discards the identity of the industry can therefore change the question.
+
+\hd{Benchmark theorem}
+Under the preferences, common installation technology and uniform replacement margin of Sections II.1--II.2, write $\lambda$ for the proportional consumption supplement under inheritance. At the threshold for trade the two regimes choose the same shares. For all higher $R$ the supplement is positive and continuous. As $S$ tends to one,
+\[
+                  \lambda=\Theta(1-S).
+\]
+Consequently a positive global maximum occurs at intermediate specialization. The proof is in Theorems~\ref{t:compare} and~\ref{t:ces}.
+
+\hd{Why this is a dynamic result}
+The date-zero efficiency gap is $G$. An allocation with a free initial split can copy the entire path of total investment under inheritance and earn at least $G$ more on impact. To go in the other direction, copy the free path at the inherited split and mix it with a feasible replacement plan. The weight needed for this repair is of order $G$. Together these constructions bound the welfare cost above and below by multiples of $G$, even when the household chooses its saving path. Section II.9 then holds the actual history fixed for any given finite delay, isolating the remaining value of a reset.
+
+\hd{Two comparative statics}
+A fall in trade barriers can induce specialization at fixed technology. The theorem varies technological strength at fixed barriers. The two experiments need not trace the same curve. Part V shows how different combinations of access and productivity can generate the same inherited share but different losses.
+
+\hd{Two meanings of a transition}
+The duration of a shortfall below the new steady state differs from the time needed to recover an old income level. A location can have little to reallocate and still never regain its former purchasing power.
+\clearpage
+\section*{A guide to the results}
+\noindent I state the assumptions and define the notation separately for each part.\footnote{ChatGPT and Gemini contributed to the formulation and generalization of the theorem, the development of its proofs, and computational verification.} In particular, an initial capital reset and the release of inherited contracts are distinct economic interventions.
+\begin{center}\small\renewcommand{\arraystretch}{1.23}
+\begin{tabular}{@{}p{.21\linewidth}p{.35\linewidth}p{.37\linewidth}@{}}
+\toprule
+Object & Comparison & What follows\\\midrule
+I. Sectoral distance & Two efficient allocations at the prevailing prices & An interior maximum in the share shift can coexist with a strictly increasing loss of aggregate capital.\\
+II. Transition welfare & Initial capital split is optional at fixed total stock & Two-sided dynamic bounds. A delayed release needs additional curvature assumptions.\\
+III. Endogenous prices & Remove one location's sectoral constraints and clear markets again & Interior maxima under the stated restrictions. Price changes can make a welfare effect negative.\\
+III. Output and time & Actual shortfalls relative to the new steady state & A one-sided recovery time has an interior maximum for sufficiently small tolerances when $a>\kappa$.\\
+IV. Locations & Compare members of a single equilibrium & Balanced groups admit a strict peak under a common one-date release. Finite unilateral releases require additional conditions.\\
+V. Peak uniqueness & Fix total capital and constrain replacement & Stronger shape results in a benchmark, including two interval-verified CES cases.\\
+\bottomrule
+\end{tabular}\end{center}
+\hd{An example of a ranking reversal}
+Take three locations with leading shares of 55, 70 and 90 percent. Let the first location's initial income relative to the second rise from 0.1 to 2.5, adjusting the third location's size to preserve integrated clearing. Under unilateral releases the middle location's consumption gain rises from about 0.083 to 0.180 percent. The highest-share location's gain falls from 0.205 to 0.030 percent. Section IV.4 gives disjoint rational bounds on the relevant log welfare gains. This comparison explains why the cross-location theorem needs restrictions on size and equilibrium prices.
+
+\hd{Reading the computations}
+The proofs distinguish analytical inequalities from interval checks and numerical examples. The two enclosure programs verify specified inequalities in Sections IV.4 and V.7. The remaining calculations report floating-point evidence. Run \texttt{python reproduce.py} from the repository root to rebuild the results.

@@ -1,0 +1,56 @@
+\section{Sector-specific installation costs and a failure of the tail}
+\label{sec:hetero}
+Return to one accumulated factor with common depreciation. Allow arbitrary sector-specific closed perspectives $P_j$ with convex fees, nonnegative and flat at replacement. The free optimum may prefer a composition different from the static optimum. I first derive a strictly positive loss somewhere without relying on common costs.
+
+\begin{lem}[A test using only steady stocks and impact output]\label{l:local}
+Use the unit-total notation of Section~II.1 with $a=H A_D/A_I$, where $A_\ell$ is the unit-stock maximum, $b=F_D(s_I)/A_I$ times $H$, and $H=\rho/\alpha$. Define
+\[
+ U(a)=\max_{K\ge0}\{aK^\alpha-\rho K\}-(a-\rho).
+\]
+If $(1-\beta)G>U(a)$, the welfare loss is strictly positive under all such fees.
+\end{lem}
+\begin{proof}
+Let $c_*=a-\delta>0$. Free stationary replacement at the post-shock optimal split sustains $c_*$. For the actual plan use $F\le aK^\alpha$, subtract $G$ at date zero, drop all fees and sum the budget. Bounded stocks and the accumulation law imply
+\[
+ \E c^A\le (1-\beta)/\beta+\E[aK^\alpha-\rho K]-(1-\beta)G
+ \le c_*+U(a)-(1-\beta)G .
+\]
+Jensen now gives the claim. The optimizer defining $U$ is $(a/H)^p$, hence $U(H)=U'(H)=0$ and $U(a)=O((H-a)^2)$ near $H$.
+\end{proof}
+
+\begin{thm}[Heterogeneous costs with a sufficient idle-cost restriction]\label{t:hetero}
+Use the two-good CES economy of Section~\ref{sec:mirror} under its margin condition. Let sector 1 be the advantaged sector. If $\phi_1(0)<\alpha\delta$, loss is zero up to $T_I$, strictly positive just above $T_I$, and tends to zero as $R\to\infty$. Thus there is a positive interior global maximum. The proof permits several peaks and does not assert strict positivity at every trading point.
+\end{thm}
+\begin{proof}
+Below the threshold both steady stocks coincide; stationarity is optimal by the supporting tangent. For $z=\log(R/T_I)>0$ small, the inherited allocation is strictly inside post-shock autarky because $\tau_D>\tau_I$. The log odds difference is $(p/d)z$, so the share difference is of order $z$. The autarky objective has strictly negative second share derivative near the common interior optimum: the component production curvatures enter with positive marginal utilities and the CES Hessian is negative semidefinite. Thus $G=\Theta(z^2)$. Further, $A_I-A_D=O(z^2)$: the trading and autarky optimum value formulas are smooth on their respective sides and match in level and slope at $T_I$ by zero exports and the envelope condition. This also holds for $\tau_I=1$ using a right derivative. Hence $U(a)=O(z^4)$ and Lemma~\ref{l:local} applies. Existence and continuity use the same interior stationary mixture as before.
+
+For the tail put $q=1-s_I=O(R^{-p})$ and $B_R=H\Phi_D R/A_I\to B=H\Phi_D/\Phi_I>\delta$. Normalized output satisfies
+\[
+ B_R k_1^\alpha\le F_D^{\rm norm}(k)\le B_R(k_1^\alpha+(\tau_D/R)k_2^\alpha).
+\]
+The lower bound uses sector 1 alone, and the upper bound prices shipments at the trading prices even in autarky. All totals obey $K\le L_R=(a/\delta)^p$ with $a\to B$. Take a free optimum with sector 1 path $k_t,I_t$ and $k_0\le1$. In the actual candidate keep sector 2 forever at $q$. Assign to sector 1
+\[
+ \tilde k_t=(1-q)k_t+e_t,\qquad
+ e_t=(1-q)(1-k_0)(1-\delta)^t,\qquad
+ \tilde I_t=(1-q)I_t .
+\]
+These start at the correct stocks. Subadditivity of the perspective bounds sector 1 expenditure by $(1-q)$ times its free expenditure plus $e_t\phi_1(0)$.
+
+Define $z_t=k_t+(1-k_0)(1-\delta)^t$. It starts at one, and
+\[
+ z_{t+1}\le(1-\delta)z_t+B_R z_t^\alpha+B_R(\tau_D/R)L_R^\alpha .
+\]
+For any fixed $L'>(B/\delta)^p$ this increasing map sends $[0,L']$ into itself eventually. Choose $L'$ close enough to $(B/\delta)^p$ that $\alpha B_R (L')^{\alpha-1}>\phi_1(0)$ for large $R$. The output increment from $e_t$ then covers its idle cost. Scaling $k_t$ by $1-q$ loses at most $q B_R L_R^\alpha$ in output. Dropping free sector 2 production and replacing its inherited stock costs at most $B_R(\tau_D/R)L_R^\alpha+\delta q$. The total reverse-copy deficit is $O(1/R)$ uniformly over dates. Use Theorem~\ref{t:resource} with $g=0$ for the tail, then continuity and local positivity for the peak.
+\end{proof}
+
+\begin{prop}[A counterexample when idling capital is costly]\label{p:dump}
+Take $\eta=1$, $\delta=1$, $\alpha=\beta=1/2$, $\tau_I=1$, $\tau_D=9$, $\phi_1(i)=10(i-1)^2$, $\phi_2=0$ and log utility. Both capital shares tend to the same corner, yet $\liminf_{R\to\infty}\lambda(R)>0$.
+\end{prop}
+\begin{proof}
+Here $H=4$ and $B_R\to B=4/3>1$, so replacement is feasible with a uniform margin. Sector 1 expenditure per unit is at least $r=\min_{i\ge0}[i+10(i-1)^2]=39/40$. The normalized weak-sector contribution is uniformly $o(1)$ on bounded stocks. Since inherited sector 1 tends to one,
+\[
+ c_0^A\le B-r+o(1),\qquad c_t^A\le \max_{k\ge0}(B\sqrt{k}-rk)+o(1)
+ =B^2/(4r)+o(1).
+\]
+Consequently $W_A\le\E c^A\le (B-r)/2+B^2/(8r)+o(1)<0.408+o(1)$. In the free problem initially assign $4/9$ to sector 1 and the rest to sector 2. Keep sector 1 constant and let sector 2 depreciate completely at zero cost. This funds at least $B_R\sqrt{4/9}-4/9\to4/9$ each period. The limiting lower bound on $\lambda$ exceeds $8.9\%$. The free reset permits indirect disposal of excess capital through the cheaper sector. Even zero limiting share distance cannot detect this option.
+\end{proof}

@@ -1,0 +1,2 @@
+175 CES peaks verified on grid
+concave technology example 0.04290213233357831 0.04317214324441587

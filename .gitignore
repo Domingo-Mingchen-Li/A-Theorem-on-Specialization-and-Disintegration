@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+fresh/
+*.aux
+*.log
+*.out
+*.toc
+.DS_Store

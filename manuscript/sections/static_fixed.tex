@@ -1,0 +1,31 @@
+\section{Production at fixed pre-dissolution prices}
+Still use the preceding power and Cobb--Douglas case. Let $V$ measure production in both regimes at the common integrated producer prices. There are no intermediate inputs at plants. This is a volume index for their gross value added. Let $M_V=\log(V^I/V^D)$. At $v=\min(x,d)$ define $\pi_D=f(x-v)$. Then
+\[
+ M_V=M-\log\left[e^{v/2}\{\pi_D+(1-\pi_D)e^{-v}\}\right].
+\]
+Indeed the bracket converts current real income to the fixed producer price base, since nominal output is $Y+e^vZ$ while the base values it as $Y+Z$. For a nonzero initial iceberg cost the same formula applies with the prices expressed relative to the initial local price ratio for an initially trading type. Use excess log comparative strength and the log increase in costs. A previously nontrading type remains unchanged.
+\begin{thm}[When the production-volume loss is monotone]
+Set $C=m(1-e^{-nd})$, $F=n(1-e^{-d})$ and
+\[
+ H(q)=C(1+qe^{-d})-F(1+qe^{-nd}).
+\]
+The log loss starts at zero, rises strictly through the trade cutoff and tends to $\kappa md/2$. For the right branch there are three possibilities.
+\begin{enumerate}
+\item If $C\ge F$, the loss rises strictly everywhere.
+\item If $H(1)\le0$, the loss peaks at $x=d$ and falls strictly thereafter.
+\item Otherwise $C<F$ and $H(1)>0$. It peaks strictly beyond the cutoff at
+\[
+ x_V=d-n^{-1}\log\frac{F-C}{Ce^{-d}-Fe^{-nd}}
+\]
+and then declines.
+\end{enumerate}
+\end{thm}
+\begin{proof}
+Below the cutoff $M_V=(m/n)\log\cosh(nx/2)-\log\cosh(x/2)$. Its derivative is positive for $x>0$ since $m,n>1$. Above the cutoff set $q=e^{-n(x-d)}$. The derivative of $M$ is $m[f(x)-f(x-d)]$. The conversion term has derivative $n[f(x-d+d/n)-f(x-d)]$. Subtraction yields
+\[
+ M_V'=\frac{q}{1+q}\left[\frac C{1+qe^{-nd}}-\frac F{1+qe^{-d}}\right].
+\]
+The sign is that of $H(q)$, whose slope is strictly positive since $m(e^{nd}-1)>n(e^d-1)$ for $n,m>1$. The root and cases follow as $q$ falls from one to zero. The conversion term tends to $d/2$ and $M$ tends to $md/2$.
+\end{proof}
+\hd{Implication for the historical application}
+A production series at pre-dissolution prices can exhibit an interior peak in the permanent loss even while the local cost-of-living measure continues to worsen monotonically. A peak in the fixed-price GDP gap therefore cannot identify adjustment costs. The result here concerns steady states, without any transitional friction.

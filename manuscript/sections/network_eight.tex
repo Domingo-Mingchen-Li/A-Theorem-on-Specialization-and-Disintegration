@@ -1,0 +1,103 @@
+\section{A competitive two-location transition}
+\label{sec:eight}
+Two locations $H,F$ have opposite strong goods. In local order plants produce
+\[
+ Y_i=A_i R K_{iy}^{\kappa} s_i^{a(1-\kappa)},\qquad
+ Z_i=A_i K_{iz}^{\kappa}(1-s_i)^{a(1-\kappa)},
+ \quad R\ge1,\quad a,\kappa\in(0,1).
+\]
+Here $A_i>0$ can differ, $K_{iy}+K_{iz}=K_i$ is domestically mobile equipment, and $s_i$ is the strong-sector share of a second input with total one. Decreasing returns can represent a fixed plant factor. Residents own domestic producers and take spot prices as given. No foreign asset, transfer or international insurance is available. Before separation the iceberg cost is $\tau_I\ge1$ and the economy is stationary with free factor allocation. At date zero the cost rises permanently and unexpectedly to $\tau_D>\tau_I$.
+
+\hd{Adjustment}
+Of the pre-shock sector assignments $S_i,1-S_i$, a fraction $b_{it}$ remains locked in its original industry. Thus
+\[
+       s_i\in J_{it}=[b_{it}S_i,\,1-b_{it}(1-S_i)],\qquad
+       b_{i0}=1,\quad 0\le b_{i,t+1}\le b_{it},\quad b_{it}\to0.
+\]
+Mobile units remain mobile. For example, industry-specific contracts expire at staggered dates. I compare the inherited equilibrium $A$ with a unilateral release $B$ in which only $H$ is freed at date zero. Trade prices and investments are recomputed everywhere. This baseline changes the adjustment technology from Part II. It distinguishes legacy immobility from new lock-in.
+
+\hd{Local budgets and saving}
+Let $r_i$ be the domestic price of the other good in units of the strong good. The final composite for consumption and investment is the geometric mean of the two delivered inputs. Put
+$m=1/(1-\kappa)$, $p=1/(1-a)$, $n=mp$, and $\ell(v)=1/(1+e^{-v})$. Revenue maximization over equipment first, then over $s$, gives
+\[
+ Q_i=A_i K_i^\kappa \max_{s\in J_i}
+ \frac{[R^m s^a+r_i^m(1-s)^a]^{1/m}}{2\sqrt{r_i}},
+ \qquad s_i=\operatorname{proj}_{J_i}\ell(n\log(R/r_i)).
+\]
+Indeed the equipment share and the strong-good revenue share both equal
+$\pi_i=R^m s_i^a/[R^m s_i^a+r_i^m(1-s_i)^a]$. At an unconstrained optimum $\pi_i=s_i$. Final demand spends half on each good. Write $X_i=2\pi_i-1$. Net exports in local revenue units are the fraction $X_i/2$ of total revenue.
+
+Full depreciation and lifetime utility $\sum_{t\ge0}\beta_i^t\log c_{it}$, $0<\beta_i<1$, imply
+\[
+ c_i+K_i'=Q_i,\qquad K_i'=\kappa\beta_i Q_i,\qquad c_i=(1-\kappa\beta_i)Q_i .
+\]
+At fixed price paths put $K'_i=\xi_i Q_i$. Each $\log\xi_{it}$ enters later log consumption with powers of $\kappa$, so maximize $\log(1-\xi)+\kappa\beta_i\log\xi/(1-\kappa\beta_i)$ independently. Prices at any fixed $R$ are bounded on the equilibrium paths as proved below. The share terms are nonpositive and can be summed by monotone convergence.
+
+\begin{prop}[A local output identity]\label{p:output}
+For the permanent supplement on local actual consumption that matches release welfare,
+\[
+       \log(1+\lambda_i)
+       =(1-\beta_i)\sum_{t\ge0}\beta_i^t\log(Q^B_{it}/Q^A_{it}).
+\]
+This follows pointwise from the saving rule. Here $Q$ measures real income in units of the domestic consumption-investment composite. Terms-of-trade changes enter this measure. A fixed-price production index is considered separately.
+\end{prop}
+
+\hd{Integrated initial conditions}
+For any steady regime with $\tau<R$, let $e^w$ be the foreign export price relative to the home export price. Then $r_H=\tau e^w$, $r_F=\tau e^{-w}$. With $z_i=\log(R/r_i)$, free factor choices and balanced trade yield
+\[
+ z_H+z_F=2\log(R/\tau),\quad Q_H\tanh(nz_H/2)=Q_F\tanh(nz_F/2),
+\] \[
+ Q_i=\left[A_i(\kappa\beta_i)^\kappa
+  2^{1/n-1}\sqrt R\,\cosh(nz_i/2)^{1/n}\right]^m .
+\]
+Indeed $Q_H X_H=Q_F X_F$ after converting the export values to common currency. Cancelling the common power of $R$, each side is strictly increasing in its own $z_i$ from zero to infinity. The unique positive solution has both $z_i$ increasing strictly with $R$. Thus $S_i=\ell(nz_i)$ is a strictly increasing coordinate on $R>\tau_I$. For $R\le\tau$ the stationary allocation is domestic with $s_i=1/2$, $r_i=R$, and no trade. These formulas join continuously.
+
+\section{Equilibrium, stability and the two ends}
+\label{sec:ends}
+\begin{lem}[A contraction with separate budgets]\label{l:map}
+At any date the log real-output vector is nondecreasing in both log stocks, and is $\kappa$-Lipschitz in their sup norm. Output and domestic prices are unique and continuous in primitives and bounds.
+\end{lem}
+\begin{proof}
+Let $l_i$ be the lower endpoint of $J_i$. Its upper endpoint is at least $1/2$. At domestic clearing $s_i^0=\max(l_i,1/2)$ and $r_i^0=R(s_i^0/(1-s_i^0))^{a/m}$. There is no trade if $r_H^0 r_F^0\le\tau_D^2$; reverse trade is excluded since both ratios are at least one. Otherwise solve
+\[
+ Q_H X_H=Q_F X_F,\qquad
+ \log(\tau_D/r_F^0)< w <\log(r_H^0/\tau_D).
+\]
+The left side vanishes at the upper endpoint and the right side at the lower. On the trading interval $X_i>0$. Write $v_i=\log r_i$. The envelope derivative is $\partial\log Q_i/\partial v_i=-X_i/2$. The negative derivative of $\log(Q_iX_i)$ is
+\[
+  D_i=X_i/2+\nu_i(1-X_i^2)/(2X_i)\ge1/2,\qquad
+  \nu_i=\begin{cases}n&\text{free choice locally},\\ m&\text{binding bound}.\end{cases}
+\]
+This follows by differentiating the revenue odds. The trade root is unique and continuous, including the zero-volume limit. At fixed bounds the log stock Jacobian of log outputs is
+\[
+  \kappa\begin{pmatrix}1-h_H&h_H\\ h_F&1-h_F\end{pmatrix},
+  \qquad h_i=\frac{X_i}{2(D_H+D_F)}\in[0,1/2].
+\]
+It is $\kappa$ times the identity in autarky. The derivative bounds integrate across the projection switches by continuity and monotonicity of the root in relative stocks. This proves the claim.
+\end{proof}
+
+On compact ranges of $R$, the image of zero log stocks under the next-stock map is uniformly bounded over all dates and both histories. The contraction bounds all subsequent log stocks. Log prices are bounded by the domestic clearing thresholds and the trading bounds. Continuity of welfare follows by geometric domination. Both economies converge to the same free post-shock steady state since the bounds converge to $[0,1]$ and the limiting map contracts. Formally the distance at the next date is bounded by $\kappa$ times the present distance plus an error going to zero, obtained by evaluating both maps at the limiting fixed point.
+
+\begin{thm}[Interior maximum with local budgets and endogenous prices]\label{t:out}
+The home supplement $\lambda_H$ is continuous and zero for $R\le\tau_I$. It satisfies
+\[
+ \lambda_H=\Theta\big(\log^2(R/\tau_I)\big)\quad(R\downarrow\tau_I),\qquad
+ |\lambda_H|=O(R^{-n})\quad(R\to\infty).
+\]
+Consequently it attains a positive global maximum at an interior pre-shock own-sector share. The conclusion so far permits signed effects elsewhere.
+\end{thm}
+\begin{proof}
+If $R\le\tau_I$ the inherited allocation is undistorted. Just above entry the two domestic clearing prices have product strictly below $\tau_D^2$ uniformly across all dates and both experiments, by continuity at $\tau_I$ and $s_i^0\in[1/2,S_i]$. Only date zero binds for sufficiently small shocks in $R$ if $b_{H1}<1$. In general let $j$ be the first date with $b_{Hj}<1$. Only dates before $j$ bind in this neighborhood. In autarky, the indirect quantity at a fixed $s$ is proportional to $K^\kappa\sqrt R[s(1-s)]^{a/(2m)}$. For $t<j$ the direct log gain is
+\[
+  g=-\frac{a}{2m}\log[4S_H(1-S_H)]>0.
+\]
+The log output difference obeys $d_t=\kappa d_{t-1}+g{\bf1}_{t<j}$, $d_{-1}=0$. Thus $\log(1+\lambda_H)=g(1-\beta_H^j)/(1-\beta_H\kappa)$. The positive entry derivatives in the steady balance equation give $S_H-1/2=\Theta(\log(R/\tau_I))$, proving the left order.
+
+For the right tail put $q=R^{-n}$, $\widehat K=K/R^m$, $\widehat Q=Q/R^m$. The two pre-shock $z_i$ both diverge, and their difference stays bounded by the steady balance equation and the exponential asymptotes of $\cosh$. Hence $1-S_i=\Theta(q)$, and initial normalized stocks are bounded above and away from zero. At any bounded log prices and normalized stocks in a positive compact box, every interval contains $S_i$, so the chosen shares have $1-s_i=O(q)$. Uniformly there,
+\[
+ \widehat Q_i=\frac{A_i\widehat K_i^\kappa}{2\sqrt{r_i}}[1+O(q)],
+ \qquad X_i=1-O(q).
+\]
+Here $R^{-m}q^a=q$. For each fixed box, bracket the trade root by the limiting root
+$w_0=\log(A_H/A_F)+\kappa\log(\widehat K_H/\widehat K_F)$ plus and minus one. These brackets are in the trading interval eventually since $r_i^0\ge R$. The expansions hold at both brackets with opposite imbalance signs, and at the resulting root, giving $w=w_0+O(q)$. In particular the normalized next-stock map at unit normalized stocks is uniformly bounded. Contraction therefore confines both paths to a single compact log box uniformly in date and large $R$. Their maps differ by $O(q)$ on that box, and from identical initial stocks the path difference is $O(q)/(1-\kappa)$. The identity in Proposition~\ref{p:output} proves the upper bound. Compact truncation gives the maximum.
+\end{proof}

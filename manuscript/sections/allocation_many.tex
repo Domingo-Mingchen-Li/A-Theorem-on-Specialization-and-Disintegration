@@ -1,0 +1,56 @@
+\section{Many traded goods with endogenous trading sets}
+\label{sec:many}
+Introduce $n\ge2$ locations and $n$ goods. Each row of the productivity matrix is a cyclic shift of
+\[
+ A_j=\exp(b_j x),\qquad 1=b_1>b_2\ge\cdots\ge b_n=0,\qquad x\ge0 .
+\]
+Here $b_j$ are productivity slopes, distinct from the resource level $b$ in Section~II.1. Output of good $j$ in local rank order is $y_j=A_j k_j^\alpha$. The symmetric CES mean of the $n$ goods has elasticity $\eta>0$. Trade loses a fraction $1-1/\tau$ on every route. Work within cyclically symmetric allocations. Every rank exports the same volume across its copies. Since each good appears once at each rank, total withdrawals equal total arrivals times $\tau$ for each good if and only if
+\[
+        \sum_j (y_j-c_j)_+\ \ge\ \tau\sum_j(c_j-y_j)_+ .
+\]
+Slack can be discarded. With slack removed, route each exporting rank to the importing ranks of that good in proportion to their needs. Thus this single inequality exactly describes the local resources. Write $F_\tau$ for optimized output. Pooling shipments gives concavity, and homogeneity has degree $\alpha$. With positive productivities and finite trade costs all consumed goods are positive at the optimum for positive total stock. Extra physical output can strictly increase the composite. Strict concavity of each sector production function then gives a unique optimal capital vector. Continuity follows by compactness and feasible scaling of consumption (or the price representation below).
+
+\begin{thm}[Many-good interior maximum and rate]\label{t:many}
+Let $H\tau_I/\tau_D>\delta$ and keep the common costs and saving assumptions of Section~\ref{sec:mirror}. For CRRA or the bounded-curvature preferences of Section~\ref{sec:utility},
+\[
+ \lambda(x)=0\quad(x\le d\log\tau_I),\qquad
+ \lambda(x)>0\quad(x>d\log\tau_I),\qquad
+ \lambda(x)=\Theta\!\left(e^{-p(1-b_2)x}\right)\quad(x\to\infty).
+\]
+An interior maximum follows. The largest-productivity sector's share is strictly increasing on the trading interval if $\eta\ge1$ or $\tau_I=1$. Under either restriction this is an interior maximum in that share. With $\tau_I=1$ the result also holds in the Herfindahl index of inherited shares.
+\end{thm}
+\begin{proof}
+\emph{Prices and shares.}
+Let $\pi_j$ be supporting prices with export value one and import cost $\tau$. The resource inequality is equivalent to $\pi\cdot c\le\pi\cdot y$ for all $\pi\in[1,\tau]^n$. Supporting prices follow by maximizing CES subject to these linear inequalities (only box vertices are needed, and strict feasibility holds by taking very small consumption at positive output). Equivalently $F_\tau=\min_\pi\pi\cdot y/P(\pi)$ over the box, where $P$ is the minimum cost of a unit composite. Indeed the active supporting multiplier combination, normalized to a convex combination, prices the CES demand at its optimum. Output derivatives in the joint optimum give shares
+\[
+ s_j=\frac{(A_j\pi_j)^p}{\sum_l(A_l\pi_l)^p}.
+\]
+The marginal product at zero is infinite at positive prices. Consumption is proportional to $\pi_j^{-\eta}$ and production to $A_j^p\pi_j^{\alpha p}$, so for a common scalar $B>0$,
+\[
+ \pi_j=\min\{\tau,\max\{1,(B/A_j)^{1/d}\}\}.
+\]
+Hence all goods can be nontraded exactly when $e^x\le\tau^d$. Then the price ratio of bottom to top is $e^{x/d}$, even though the level may be indeterminate. Otherwise the highest rank exports and the lowest imports, giving ratio $\tau$. The case $\tau=1$ has equal prices throughout. Thus the relative shares of the two extreme ranks necessarily differ between regimes whenever $x>d\log\tau_I$. Before then they and all other shares coincide. A feasible integrated delivery plan at $D$ retains at least the fraction $\tau_I/\tau_D$ of every component by sending the same gross exports. This proves the uniform replacement margin after the same normalization as Section~\ref{sec:mirror}.
+
+\emph{Reindexing.}
+For exporting and importing sets $E,J$, balance yields
+\[
+ B^p=\frac{\sum_{j\in E} A_j^p+\tau^p\sum_{j\in J} A_j^p}
+ {|E|+\tau^{1-\eta}|J|}.
+\]
+On each open fixed-set interval, $(\log B)'$ is a weighted mean of trading slopes, strictly below one. A nontrader's $\log(A_j\pi_j)$ has derivative $(1-1/d)b_j+(\log B)'/d$, below one if $d\ge1$. Every other trader's slope is below one as well. Continuity joins the intervals (the finitely many candidate switches solve finite exponential sums, which have finitely many zeros by repeated division and Rolle's theorem, ignoring identities). Thus $s_1$ increases. For $\tau_I=1$, shares are directly proportional to $\exp(pb_jx)$. The derivative of the log Herfindahl index is $2p$ times the increase in the weighted mean slope when the exponent doubles, positive for $x>0$ by positive variance.
+
+\emph{Tail.}
+For each regime the top rank alone exports eventually. Indeed $B/A_1$ tends to $[1+(n-1)\tau^{1-\eta}]^{-1/p}$ under this candidate pattern and $B/A_j$ diverges for other ranks, verifying it. The inherited allocation evaluated at $D$ also has this pattern eventually: all other outputs relative to the top vanish, while demands at prices $(1,\tau_D,\ldots,\tau_D)$ have strictly positive limiting shares of top output. Therefore each relevant frontier evaluation uses a linear revenue formula with a constant CES deflator. With
+\[
+ q=\sum_{j>1}(\tau_I A_j/A_1)^p,\quad
+ r=\tau_D/\tau_I,\quad
+ \Phi_\ell=1/P(1,\tau_\ell,\ldots,\tau_\ell),
+\]
+the formula for $G/H$ in Section~\ref{sec:mirror} follows verbatim by summing low-rank revenues. Its linear coefficient is positive, and $q=\Theta(e^{-p(1-b_2)x})$. Apply the two-sided comparison and continuity.
+\end{proof}
+
+\hd{What determines the tail?}
+The next best sector sets the rate. The number of sectors does not enter the exponent when the productivity gap is fixed. The argument allows several goods to enter or leave trade at distinct thresholds. It makes no claim of one peak. The CES-in-trade condition is used to derive prices, not to restrict intertemporal substitution.
+
+\hd{Beyond CES on the right}
+For a symmetric, continuous, increasing, concave, degree-one composite with strictly positive demand at all positive prices and differentiability at interior bundles, the same tail proof applies. Unit-cost demand at the two fixed extreme price vectors determines the eventual trading sets by direct verification of the proposed shares, using the supporting revenue bound. At $x=0$, equal shares are optimal by symmetry and concavity. Thus vanishing at zero and at infinity and strict positivity for all sufficiently large finite $x$ suffice for an interior maximum, even without a characterization of intermediate trading sets. Require strict increase in the interior and unique continuous optimal unit shares; these follow, for example, with positive marginal utilities and interior consumption at the joint optimum. For $\tau_I=1$ the inherited shares and their monotonicity remain explicit.

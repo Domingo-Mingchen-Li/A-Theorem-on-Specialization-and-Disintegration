@@ -1,0 +1,25 @@
+\section{Numerical checks and interpretation}
+\centerline{\includegraphics[width=\linewidth]{../results/static/ScaleComposition.png}}
+
+\noindent\small The dotted line marks the post-shock trade cutoff. The initial share is common to employment, equipment and revenue in this example. Labor reallocated is expressed as a percentage of a fixed labor endowment. The endpoint at 100 percent is a limit.\normalsize
+
+\hd{Illustration}
+Use the elasticities and barriers of the Part III bilateral illustration, $\kappa=.32$, $a=.45$, $\tau_I=1.15$, $\tau_D=2.10$, but impose mirror balance. Here $x=\log(R_{\rm raw}/\tau_I)$ and $d=\log(\tau_D/\tau_I)$. The calculation isolates the symmetric mechanism. The earlier asymmetric price path cannot be imported into these formulas.
+\begin{center}
+\small
+\begin{tabular}{@{}rrrrrr@{}}
+\toprule
+$R_{\rm raw}$ & $S^I$ & Labor moved & $K,Q$ loss & Gross $K$ move & Fixed-base loss\\
+\midrule
+1.15 & 50.00 & 0 & 0 & 0 & 0\\
+2.10 & 83.34 & 33.34 & 14.94 & 66.68 & 11.05\\
+5.36 & 98.39 & 5.95 & 33.53 & 40.36 & 13.25\\
+$\infty$ & 100.00 & 0 & 35.77 & 35.77 & 13.21\\
+\bottomrule
+\end{tabular}
+\end{center}
+All entries after the first column are percentages. The third row evaluates the exact fixed-price peak, with relative productivity rounded for display. The peak exceeds the tail by only about 0.04 percentage points. The difference between income and fixed-price volume is much larger.
+
+\hd{Reproduction}
+\texttt{check14.py} compares the CES peak formula with 175 grids and evaluates the concave-production counterexample. With $b=.5,C=10,m=1.5,d=.2$, displacement increases from $.04290$ at the cutoff to $.04317$ at twice the cutoff.
+\texttt{check16.py} checks 180 combinations. Fixed-price losses rise throughout in 110 cases, peak at the cutoff in 39 and peak later in 31. These are grid counts only. Direct calculations of the two sector quantities and stationary saving agree with the log loss formulas to within $2\cdot10^{-15}$ in this run. A finite-difference check with $g'(s)=s^{-1/2}e^{-2s}$ and three demand elasticities gave a maximum scale derivative discrepancy below $3\cdot10^{-11}$. The grids illustrate the proofs and do not estimate historical parameters.

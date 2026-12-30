@@ -1,0 +1,97 @@
+\section{A three-location theorem from pre-dissolution data}
+This section gives a sufficient condition requiring no equilibrium solves after separation. Here $L,M,H$ label locations in increasing order of inherited specialization. Write $\ell=T_L$, $p=T_M$, $t=T_H$, so $T_i=2 S_i-1$, and $I_i=Q_i^I$. Use $0<\kappa<1/2$, $r_i=\beta_i\kappa$. Allow different discount factors and arbitrary location-specific release schedules as in Section IV.1. Orientations of $M,H$ are opposite. The orientation of $L$ is unrestricted.
+
+\begin{thm}[Interior maximum in a single finite union]\label{th:trio}
+Fix $p\in(0,1)$, preferences, technology elasticities, and the common tariff-equivalent iceberg barrier $d>0$. Suppose the integrated income ratio $I_L/I_M$ is bounded above by a fixed constant, and
+\[
+ {\qquad \frac{r_M}{1-r_M}\, e^{md}\frac{p}{1+p}<1 .\qquad}
+\]
+For all sufficiently small positive $\ell$ and $1-t$, in every such clearing three-location union, under separate unilateral releases,
+\[
+ \begin{aligned}
+ W_L(B_L)&=\Theta((S_L-1/2)^2),\\
+ W_M(B_M)&\ge c_0>0,\\
+ W_H(B_H)&=\Theta(1-S_H).
+ \end{aligned}
+\]
+The constants can be chosen independently of the lock schedules. In particular the middle location loses strictly more than either endpoint. If $(S_L-1/2)^2=o(1-S_H)$ along a sequence, the eventual order is $M>H>L$. The opposite relative rate gives $M>L>H$. These are statements about the three members of each union. No mirror partners or negligible traders are required.
+\end{thm}
+
+\hd{Finite checks and proof}
+I give explicit sufficient tests, then show they hold under the theorem's conditions. Choose $\delta>2y_L/m$ with $\delta<d$. For each orientation $s\in\{-1,1\}$ require
+\begin{equation}\label{eq:trade}
+ e^{-\kappa md-\delta/2}
+ \sum_{\sigma_j=s} I_j\tanh([y_j-n\delta/2]_+)
+ >e^{-d+\delta/2}\sum_{\sigma_j=s} I_j T_j .
+\end{equation}
+At a cap $\delta$ on this side, every spot supply $F_j$ is bounded below by the corresponding left summand. The income bound follows by integrating the envelope and the export share is at least its free value. On the other side the cap is $2d-\delta$ and export magnitude is bounded above by the right side by Section IV.3 and integrated clearing. Thus at equilibrium both caps are at least $\delta$ for every stock vector in the invariant box, every date and every release. Since $2y_L/m$ is the highest possible domestic clearing log price for $L$, it always clears domestically. Assume $y_H>nd$. Then $H$ necessarily trades, hence $M$ trades too. Endogenous terms of trade link the latter two.
+
+The $L$ comparison is exact. At any date its capacity share is $\max(1/2,b_{Lt}S_L)$ in $A$ and $1/2$ in $B_L$. Its capital feedback is scalar. With $z_{Lt}$ the half log odds of the former share,
+\[
+ W_L=\frac{(1-\beta_L)a}{m(1-r_L)}\sum_{u\ge0}\beta_L^u L(z_{Lu}).
+\]
+Here $L(\cdot)$ denotes log cosh. Keeping just the impact term or replacing every $z_{Lu}$ by $y_L$ gives lower and upper bounds of quadratic order.
+
+\hd{How much of an initial gain survives price feedback?}
+For $i=M,H$ let $j$ be the other trader. Define
+\[
+ B_H=\tanh(y_H-nd),\qquad B_M=e^{-md}(I_H/I_M) B_H,\qquad
+ R_i=T_j/B_i,\qquad h_i^*=\frac{T_i^2 T_j}{T_i+T_j}.
+\]
+Then $B_i\le X_i\le T_i$. The lower bound for $H$ uses free supply at the largest possible cap. For $M$ use $Q_M X_M=Q_H X_H$ and the invariant income box.
+
+At each date and at the actual stocks compare the two spot maps, freeing only $i$. Write the log income increments as $(g_u,-f_u)$ in order $(i,j)$. At a fixed cap, releasing reduces the strong share toward the free allocation. To check that exports fall, write $F$ up to a positive factor as $(P-Z)/(P+Z)^\kappa$ where $P=e^{mx}s^a$ and $Z=e^{mv}(1-s)^a$ on the active range. This expression increases in $s$. The new clearing cap on $i$ therefore falls weakly, raising its real income further. The partner's cap rises by the same amount. Integrating the envelope on the original maps between the caps gives
+\[
+ g_u\ge0,\qquad 0\le f_u\le R_i g_u .
+\]
+Indeed $X_i$ on the original map along this fall is at least $B_i$ while $X_j\le T_j$. The direct gain at fixed price is nonnegative. At impact the fixed-price gain at the old cap gives
+\[
+ g_0\ge D_i(\delta)>0,\quad
+ D_i(v)=\{aL(y_i)-L([y_i-mv/2]_+)+(1-a)L([y_i-nv/2]_+)\}/m.
+\]
+The gain from a full release of a completely locked assignment increases with the cap because the locked export fraction exceeds the free fraction up to domestic clearing.
+
+At subsequent dates subtract the two equilibrium maps, evaluating the direct intervention at actual stocks and the stock difference on the released map. The two-trader log stock Jacobian of that map, integrated along the connecting log stock segment, is
+\[
+ \kappa\begin{pmatrix}1-h_i&h_i\\ h_j&1-h_j\end{pmatrix},
+ \qquad 0\le h_i\le h_i^* .
+\]
+To see this, write $D_k^F=-\partial_v\log F_k\ge 1/(2X_k)$. Differentiating bilateral clearing gives $h_i=X_i/[2(D_i^F+D_j^F)]\le h_i^*$ before integration. This bound also holds across the share regimes by continuity, or by integrating the almost-everywhere derivative. The log stock box is convex. A product of $\ell'$ such stochastic matrices after removing the common factor $\kappa$ assigns at least $(1-h_i^*)^{\ell'}$ to staying in $i$, by the path that never switches. Thus the contribution to $i$ at lag $\ell'$ of a unit gain with a partner loss bounded by $R_i$ is at least
+$\kappa^{\ell'}[(1+R_i)(1-h_i^*)^{\ell'}-R_i]$, and at most $\kappa^{\ell'}$.
+After discounting, define
+\[
+ C_i=\frac{1+R_i}{1-r_i+r_i h_i^*}-\frac{R_i}{1-r_i}.
+\]
+When $r_i R_i h_i^*<1-r_i$, this is positive. Each direct impulse then contributes positively in present value. In particular
+\begin{equation}\label{eq:trader}
+ (1-\beta_i) C_i D_i(\delta)\le W_i
+ \le\frac{1-\beta_i}{1-r_i}\sum_{u\ge0}\beta_i^u g_u .
+\end{equation}
+
+\hd{A small upper bound for the highly specialized trader}
+For $H$, holding its cap fixed at the actual price, the direct log income increase is at most $D_H(2d)$. Its log export magnitude falls by at most $\log(t/B_H)$ because its income weakly increases and the new export fraction is at least $B_H$. The clearing log ratio has absolute slope at least one, so the cap shifts by at most that amount. The envelope now gives the uniform bound
+\[
+ W_H\le \frac{D_H(2d)+\tfrac12\log(t/B_H)}{1-r_H}.
+\]
+At any fixed $v>0$, as $y_H$ grows,
+\[
+ D_H(v)=m^{-1}\{a-e^{mv}+(1-a)e^{nv}\} e^{-2y_H}+O(e^{-4y_H}).
+\]
+The coefficient is strictly positive by strict convexity of the exponential. Also $\log(t/B_H)=O(e^{-2y_H})$ and $e^{-2y_H}=(1-S_H)/S_H$.
+
+\hd{Why the checks eventually hold}
+Normalize $I_M=1$. Integrated clearing and bounded $I_L$ imply $I_H\to p$. At $\delta=0$ the multiplicative inequality in (\ref{eq:trade}) is strict because $\kappa m<1$. In the limit the integrated export mass on each side is $p>0$. By continuity one small fixed $\delta>0$ works on both sides uniformly for sufficiently extreme endpoints, and exceeds $2y_L/m$. Then $B_M\to e^{-md}p$ and $B_H\to1$. The limits of $R_i h_i^*$ are $e^{md}p/(1+p)$ at $M$ and $p^2/(1+p)$ at $H$. Thus both $C_i$ stay bounded away from zero under the stated condition and $r_H<1/2$. Equation (\ref{eq:trader}) and the two endpoint bounds prove the theorem. \hfill$\square$
+
+\hd{Scope}
+Separation of the endpoint shares is essential to this sufficient result. $L$ still traded in the initial union, but after the shock its trade stops. $M,H$ remain price-taking traders of non-negligible size. The theorem compares the welfare effects of removing inherited adjustment constraints. It does not rank returns to pre-dissolution output. The two goods, common shock, common exponents and fully depreciating equipment are maintained restrictions. Higher-dimensional HHI or equal measured industrialization across countries do not establish these conditions.
+
+\hd{How conservative are the inequalities?}
+For a numerical check use the primitives of Section IV.4 except $I_L/I_M=1$, $y_M=\operatorname{arctanh}(.4)$, $y_H=7$ and $y_L=.005$. Set $I_H$ by clearing. At $\delta=.03$ the two sides of (\ref{eq:trade}) differ by at least $.0031$. The bounds on $100W_L$ and $100W_H$ from above are $.000611$ and $.000495$ respectively, while $100W_M$ exceeds $.000787$. They suffice uniformly over admissible schedules. This is deliberately extreme, with $S_H>.999999$. Section IV.4 obtains much less extreme finite results by using the impact equilibria.
+
+\section{Size sensitivity at fixed shares}
+\includegraphics[width=\linewidth]{../results/locations/Reversal.png}
+
+\noindent The legend gives the inherited leading share. Each point on the horizontal axis represents one union with the same three shares as Section IV.4. Dotted vertical lines indicate $r=.1$ and $r=2.5$. Integrated clearing requires $I_H/I_M=(.4-.1r)/.8$. Varying $r$ therefore changes the relative sizes on both sides of the market.
+
+\medskip
+In panel B, $b_{iu}=.95^u$ for every location. At $r=.1$, the gains in percent are $(.01463,.13765,.36993)$, compared with $(.01463,.38636,.03641)$ at $r=2.5$. The $M,H$ ordering changes between adjacent grid points $1.10$ and $1.15$ in panel A and between $.95$ and $1.00$ in panel B. The 79-point grid per schedule does not establish unique crossings. Calculations use Theorem~\ref{th:cert} at $J=31$ and floating-point arithmetic. The exact rational check in Section IV.4 pertains only to the two selected panel A rankings.

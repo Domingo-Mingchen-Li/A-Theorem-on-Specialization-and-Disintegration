@@ -1,0 +1,70 @@
+\section{Real production, real income and recovery}
+\label{sec:volumes}
+Real income measured with the local consumption price index is $Q$. To separate production volume from the terms of trade, fix a domestic producer price $\bar r$ across both histories and all dates at a given $R$. With no intermediates in the plants, real gross value added in that base is
+\[
+      V_t(\bar r)=\frac{Y_t+\bar r Z_t}{2\sqrt{\bar r}}.
+\]
+The denominator merely chooses units. Relevant bases include the domestic pre-shock $r_I$ and new steady $r_D$. Subscripts $I,D$ denote steady states. Write $j$ as in Theorem~\ref{t:sharp}. Comparisons below are for home.
+
+\begin{thm}[Three distinct output comparisons]\label{t:volume}
+Use either base above. The statements apply to each fixed parameter pair of barriers.
+\begin{enumerate}
+\item For any fixed date $t\ge j$, the log production gain $\log(V_t^B/V_t^A)$ has a positive interior maximum. The same holds for its discounted average from $j$ onward and for level differences divided by $V_I$. These gains are signed. The claim holds as well for $Q$ and its discounted average from date zero.
+\item For $a>\kappa$, the discounted shortfall of actual production below its own new steady level,
+\[
+      \mathcal D_V=(1-\beta_H)\sum_{t\ge0}\beta_H^t
+                 [\log V_D-\log V_t^A]_+ ,
+\]
+has a positive interior maximum. So does the analogous $\mathcal D_Q$. For all sufficiently high $R$ both vanish identically. The shortfall need not be largest at the same location as the welfare gain.
+\item A return to the old level need not occur. As $R\to\infty$,
+\[
+ Q_D/Q_I\longrightarrow d^{-m/2},\qquad
+ V_D/V_I\longrightarrow d^{-\kappa m/2}<1.
+\]
+A comparison against a pre-dissolution index of 100 therefore includes a permanent loss which survives even when the transitional welfare loss vanishes.
+\end{enumerate}
+\end{thm}
+\begin{proof}
+\emph{Low advantage.}
+For $R\le\tau_I$ there is no effect. For $R$ just above $\tau_I$, all paths are domestic after separation. Write $z=\log(R/r_I)$ and $L=\log\cosh(nz/2)$. From the steady formula and the binding domestic share loss,
+\[
+ \log(Q_I/Q_D)=mL/n,\qquad g=(a/m)L.
+\]
+During $0\le t<j$ the actual deviation from the new steady state obeys
+\[
+ e_t=\log(Q^A_t/Q_D)=\kappa e_{t-1}-g,\qquad e_{-1}=m L/n.
+\]
+Thus $e_0=(\kappa-a)L$ since $m/n=1-a$. From date $j$ onward $e_t=\kappa e_{t-1}$. When $a>\kappa$, $e_j<0$. At every $t\ge j$ the actual, released and post-shock steady allocations use identical equipment and legacy \emph{shares}, so their fixed-base production ratios equal the corresponding income ratios. This proves strict shortfalls at $j$ under that condition. Regardless of $a>\kappa$, the log release gain at every fixed $t\ge j$ is $g\sum_{\ell=0}^{j-1}\kappa^{t-\ell}>0$. It has quadratic order at entry.
+
+\emph{High advantage.}
+Both base prices converge to positive finite limits. In the normalized box, $1-s_i,1-\pi_i=O(q)$. Hence $Y_i/R^m=A_i\widehat K_i^\kappa[1+O(q)]$ and $Z_i/R^m=O(q)$ since $R^{-1}q^{\kappa+a/m}=q$. The cross-history gains consequently vanish uniformly in date. Contraction and boundedness on compacts give continuity for all the stated discounted sums. This proves (1) by truncating the parameter range.
+
+The limiting steady ratio of stocks between locations is $\beta_H/\beta_F$ in each regime. The limiting $w$ is unchanged, so the import price rises by factor $d$. The leading steady output formula in normalized units gives the ratios in (3). To see why the actual path has no negative deviations at all for large $R$, let $J$ be the first date when both locks have fallen strictly below one. For any fixed date the limit of $\log(Q_{it}^A/Q_{iD})$ is $\kappa^{t+1}(m/2)\log d>0$ by the common leading-order recursion. The limit of $\log(V_{it}^A/V_{iD})$ is the same. This handles dates through $J$. Starting at $J$, free spot allocations fit within both sets of bounds uniformly at all later dates for sufficiently large $R$. Indeed the limiting log stock ratio is approached uniformly in dates: subtract the two log saving equations and use $X_i=1-O(q)$ and balanced trade. Thus $w=w_\infty+o(1)$ uniformly. The weak share under free choice divided by $1-S_i$ tends uniformly to $d^n>1$, and strong shares approach one. Both the lower and upper bounds are slack. From date $J$ both stocks dominate the new steady stocks componentwise. Monotonicity of the free output map preserves this order, proving the real income claim.
+For fixed-price volume, the two log stock deviations at $J$ have a common strictly positive limit. Later deviations are $\kappa$ times row-stochastic averages of the previous ones by Lemma~\ref{l:map}. Thus their minimum remains at least half their maximum for large $R$ at every finite date after $J$. At free allocations, $Y=A K^\kappa R s^{1-1/n}$ and $Z=A K^\kappa(1-s)^{1-1/n}$. At fixed stocks the derivative of log volume with respect to the domestic log import price is $(n-1)(s-Y/(Y+\bar r Z))=O(q)$ on the whole compact log stock box. The free market-clearing log price has bounded log stock derivatives there. Therefore the volume deviation is $\kappa$ times the own log stock deviation plus at most $O(q)$ times the maximum absolute log stock deviation. This is positive for large $R$, uniformly in date. This proves (2).
+\end{proof}
+
+\begin{prop}[A sign reversal under pre-shock prices]\label{p:reverse}
+Write $b=a/m$ and use $\bar r=r_I$. Just above $\tau_I$, the date-zero log production gain equals
+\[
+       \frac{b n^2 z^2}{8}
+          \left[1-\frac{2-a}{m}\right]+o(z^2).
+\]
+For the discounted average starting on impact, the leading term is
+\[
+  (1-\beta_H^j)\frac{b n^2 z^2}{8}
+       \left[\frac{1}{1-\beta_H\kappa}-\frac{2-a}{m}\right].
+\]
+If the bracket is strictly positive the signed full-window production gain has a positive interior maximum. If it is negative, the local comparison near entry is opposite to welfare. Neither sign is imposed by the welfare theorem.
+\end{prop}
+\begin{proof}
+In domestic equilibrium both equipment shares equal one half. At identical total equipment the numerator of fixed-price output is proportional to
+$s^b+e^{-z}(1-s)^b$. The direct release gain in logs is therefore
+\[
+ g_V=b\log\cosh(nz/2)+\log\cosh(z/2)
+                       -\log\cosh((1+bn)z/2).
+\]
+Expanding gives the first formula. At every date the indirect gain from inherited equipment is $\kappa$ times the previous real income gain in logs, initially zero. The discounted average therefore equals $(1-\beta_H^j)[g_V+\beta_H\kappa g/(1-\beta_H\kappa)]$. The formulas follow. Normalizing level differences by pre-shock volume gives the same leading terms.
+\end{proof}
+
+\hd{How to interpret the result}
+At impact, reallocation toward home consumption can improve the household's purchasing power while reducing output valued at the old prices. A series measured against the pre-dissolution base also moves with the new long-run income level. Neither problem is resolved merely by changing the discount rate.

@@ -1,0 +1,48 @@
+\section{Heterogeneous industry intensities on a directed network}
+\label{sec:unequal}
+This extension keeps independent budgets, competitive prices, the differentiated legacy constraints and full depreciation in Section~\ref{sec:net}. Replace plant output by
+\[
+ A_i e^{x{\bf1}_{i=j}} K_{ij}^{\kappa}
+          (s_{ij}/\gamma_{ij})^{a_{ij}/m},\qquad
+ 0<a_{ij}<1,\quad
+ \gamma_{ij}=\frac{a_{ij}}{\sum_l a_{il}},\quad m=(1-\kappa)^{-1}.
+\]
+The labor or dedicated-capacity elasticity now varies across goods and locations, changing factor intensity. The equipment elasticity is common. The productivity normalization makes unit prices support each row's domestic efficient shares $\gamma_i$ at $x=0$. This is a substantive restriction on the low-advantage benchmark. It does not restrict costs after the shock except as in Section~\ref{sec:net}.
+
+\begin{thm}[Local income and fixed-price recovery]\label{t:unequal}
+Set $q=\max_{i\ne j}\exp[-mx/(1-a_{ij})]$. For any unilateral release the local supplement is continuous, zero at zero, strictly positive of order $x^2$ near zero and $O(q)$ in absolute value at infinity. It has a positive interior maximum. So does the signed gain in local production volume at integrated producer prices at any fixed date $t\ge1$, or its discounted average starting at any such date, in log differences or levels divided by integrated volume. At entry the exact log volume gain from date one onward is
+\[
+   \log(V_{it}^B/V_{it}^A)=\kappa^t g_i,\qquad
+   g_i=\frac{\sum_j a_{ij}}{mN}\sum_j\gamma_{ij}\log(\gamma_{ij}/S_{ij}).
+\]
+The conclusions allow multiple peaks and negative values away from entry. The horizontal axis is $x$ or the relative specialization measure below.
+\end{thm}
+\begin{proof}
+At prices $v$ in logs, after optimizing equipment let
+\[
+ W_i(v)=\max_s\sum_j e^{m(v_j+x{\bf1}_{i=j})}
+                      (s_j/\gamma_{ij})^{a_{ij}} .
+\]
+Write $W_i^*$ for the unconstrained version. The row's nominal output is $A_i K_i^\kappa W_i^{1/m}$ and sector revenue shares $\pi$ are normalized summands. The local saving rule still holds. For positive residual mobility each $s_j$ equals the larger of its floor and
+\[
+ \gamma_{ij}\left(\frac{e^{m(v_j+x{\bf1}_{i=j})}}{L_i}\right)^{1/(1-a_{ij})},
+\]
+where $L_i$ clears the unit total. Increasing another price raises $L_i$ weakly and thus reduces each rival's share weakly. When all assignments are fixed this last comparison holds trivially. Monetary supply of a rival is proportional to its summand divided by $W_i^{1-1/m}$. The strict gross substitutes proof of Lemma~\ref{l:networkspot} and its existence argument therefore apply unchanged: log revenue is a maximum of convex log-sum-exponentials, its gradient is $\pi$, and an interior feasible vector exists on each compact range. Domestic feasible output and aggregate resource bounds give the same compactness of stock paths.
+
+\emph{Initial shares.} Minimize $\sum_i B_i^*W_i^*(v)$ over centered common prices with $B_i^*$ from Section~\ref{sec:net}. This gives integrated clearing by differentiation. The free normalizer is smooth by implicit differentiation. Evaluating at the old optimum gives a supporting function with strictly positive definite Hessian from the exponential terms, so the minimized objective has positive definite price Hessian and the solution is smooth. At zero $v=0$, $S_i=\gamma_i$, $\pi_{ij}=1/N$. No row can have $S_i'(0)=0$ as a vector. Otherwise the share formula forces $v'(0)+e_i$ to be constant across goods, where $e_i$ is the unit vector for good $i$. In each other row $l$ the effective price change up to a constant is $e_l-e_i$. Its normalizer in logs has derivative a strictly weighted average of these effective log changes times $m$. Thus its share of good $i$ falls strictly. Its revenue fraction for good $i$ falls strictly too since the total log revenue derivative at the uniform revenue vector is the mean effective log change. The allegedly stationary row's revenue shares do not move. This contradicts differentiated world revenue balance: at uniform shares the derivatives of location income weights cancel.
+
+\emph{Autarky after separation near zero.} Domestic use spends equally on goods and allocates equipment uniformly. Free capacity shares maximize $\sum a_{ij}\log s_{ij}$, giving $\gamma_i$. For sufficiently small $x$ they are feasible from date one because $b_{i1}<1$. At date zero only the released row can reassign its capacity. Centered domestic prices approach zero and satisfy all strict foreign shipping inequalities. Hence the initial log gain is the stated divergence, strictly quadratic by the nonzero derivative. The log saving recursion propagates it as $\kappa^t g_i$. At every later date the two domestic output vectors differ by that common multiplicative factor, so every common positive producer price base gives the same log difference. The log supplement equals $(1-\beta_i)g_i/(1-\beta_i\kappa)$.
+
+\emph{Upper end.} Scaled integrated objectives $e^{-mx}\sum_i B_i^* W_i^*$ bound centered minimizers by evaluating diagonal-only production and comparing with zero prices. In each row $L_i=\Theta(e^{mx})$: the diagonal first-order condition gives the lower bound and the unit total gives the upper. Each off-diagonal integrated share is therefore $\Theta(\exp[-mx/(1-a_{ij})])$. On compact normalized stock boxes, post-shock prices are uniformly bounded in relative terms by the column balance argument of Section~\ref{sec:net}. The constrained formula again gives the same upper order per weak share by the diagonal marginal bound on $L_i$ when any capacity is mobile. This also bounds off-diagonal revenue shares because $e^{-mx}\exp[-mxa_{ij}/(1-a_{ij})]=\exp[-mx/(1-a_{ij})]$.
+
+With $\widehat K=K/e^{mx}$ the leading log output map in Section~\ref{sec:net} now uses $A_j\gamma_{jj}^{-a_{jj}/m}$ instead of $A_j$. Its common row of stock coefficients remains $\kappa/N$, and the remainder is uniformly $O(q)$. The invariant-box and contraction comparison apply. At integrated producer prices, normalized physical volume
+$V_{it}/e^{mx}=\sum_j e^{v_j^I}Y_{ijt}/e^{mx}$
+has weak components of order at most $q$ by bounded relative prices and the revenue-share estimates. The diagonal term is a positive bounded multiple of $\widehat K_i^\kappa[1+O(q)]$, the multiple common to both histories. Thus discounted gains vanish uniformly at the upper end. Continuity, entry positivity and compact truncation imply the maxima.
+\end{proof}
+
+\hd{What measures specialization?}
+Define $U_{ij}=(1-a_{ij})\log(S_{ij}/\gamma_{ij})$. The free share equations imply
+\[
+     (U_{ii}+U_{ll}-U_{il}-U_{li})/(2m)=x .
+\]
+This comparison uses observed allocations and elasticity parameters. It is not the Herfindahl index. If the rows of elasticities are cyclic permutations placing each leader in the same role and $B_i^*$ are equal, integrated prices are equal. Increasing the diagonal effective price then raises its share strictly by the normalizer equation. In this case the conclusions hold in each location's own leading share directly.

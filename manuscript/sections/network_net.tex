@@ -1,0 +1,77 @@
+\section{A directed network without a hub or international insurance}
+\label{sec:net}
+Use $N\ge2$ locations, each leading in a different good. Write $x=\log R$, $A_{ij}=A_i\exp(x{\bf1}_{i=j})$. Industry $j$ produces $A_{ij} K_{ij}^{\kappa}s_{ij}^{a(1-\kappa)}$, with equipment total $K_i$ and capacity shares summing to one. Retain local log saving, common exponents and location-specific $\beta_i$. A final unit is the geometric mean of $N$ goods. Initially delivery is free. After separation let $\tau_{ilj}>1$ be finite gross units needed to deliver one unit of good $j$ from $i$ to $l\ne i$. Set domestic cost one and take shortest paths, so triangular inequalities hold. There are no international transfers, trade deficits or common objective. Each location faces $s_{ij}\ge b_{it} S_{ij}$, where $S$ denotes the integrated allocation and $b_{i0}=1$, $b_{i1}<1$, $b_{it}\downarrow0$. One location may unilaterally release all its old assignments.
+
+Let $v_{ij}$ be local log prices, $P_i=N\exp(\sum_j v_{ij}/N)$, and
+\[
+ E_i=K_i^\kappa\max_s\left[\sum_j(A_{ij}e^{v_{ij}})^m s_j^a\right]^{1/m},
+ \quad Q_i=E_i/P_i,\qquad K_i'=\kappa\beta_i Q_i .
+\]
+As before the equipment shares equal revenue shares $\pi_{ij}$, the normalized summands in brackets at the maximizing $s$. Every maximizing assignment is positive even when its lower bound is zero, by the infinite marginal contribution. The vector of local excess demands in currency units is $B_{ij}=E_i(1/N-\pi_{ij})$. At a competitive equilibrium
+\[
+ v_{lj}-v_{ij}\le\log\tau_{ilj},\qquad
+ B_{ij}=\sum_l(T_{lij}-T_{ilj}),
+\]
+where $T\ge0$ is shipment value, zero on slack inequalities. Tightness makes shipped and delivered values equal. Summing the second equation across goods proves balance separately for each location.
+
+\begin{lem}[Existence and real uniqueness of spot equilibrium]\label{l:networkspot}
+At all positive stocks and finite $x$, an equilibrium exists. Relative prices within each location and all real outputs are unique and continuous. Shipments and relative currency scales of disconnected trading components need not be unique.
+\end{lem}
+\begin{proof}
+\emph{Existence.}
+Center the full log price array to sum to zero. Write $f_i(v)=\log Q_i$. This is convex in log prices, as a maximum of log-sum-exponential functions, and differentiable by the unique assignment with gradient $\pi_i-{\bf1}/N$. For weights $\mu$ in the closed simplex minimize
+\[
+           \sum_i\mu_i f_i(v)+\epsilon\|v\|^2
+\]
+over centered prices satisfying the route inequalities. There is a uniform bound on the minimizers for $0<\epsilon\le1$ and all $\mu$. Indeed the feasible integrated shares are strictly positive and give each $f_i$ a lower bound of the form $\max_j v_{ij}-\operatorname{mean}_j v_{ij}-C$. This is coercive on the feasible centered set because the range across locations for each good is bounded by route costs. Compare with zero prices. The bound is locally uniform on compact primitive sets with stocks bounded away from zero. The regularized minimizer is unique and continuous in weights. Apply Brouwer to the map from weights to $E_i/\sum_l E_l$ evaluated at this minimizer. Along a subsequence as $\epsilon\to0$ a limiting minimizer has precisely these positive weights. Its first-order conditions on the polyhedron, multiplied by total income, give the displayed flow equations with nonnegative route multipliers. The centering multiplier vanishes by summation.
+
+\emph{Uniqueness.}
+At fixed own price, increasing another price strictly increases monetary excess demand for the given good. To verify, the optimal shares have form $\max\{b S_j,c(A_{ij}e^{v_{ij}})^n\}$ with a common normalizer $c$ (when all are fixed use the fixed vector). A rise in a rival price weakly lowers the given share. Its monetary supply equals
+$K_i^\kappa(A_{ij}e^{v_{ij}})^m s_{ij}^a/(E_i/K_i^\kappa)^{m-1}$,
+so it weakly falls while expenditure strictly rises.
+
+For two equilibria take the set of price nodes with maximal log price increase. Inside this set new excess demand is at most old demand scaled by the maximal gross increase, strictly so if any row is split. Old inward shipments and new outward shipments across the cut are impossible by route inequalities. Summed old excess demand is therefore nonpositive and new excess demand nonnegative. This rules out a split row and forces all cross-cut flows in both equilibria to vanish. Remove the set and repeat on the remaining whole rows. Thus within-row prices agree up to a common factor, proving real uniqueness. Bounded limiting equilibria from the existence construction and uniqueness give real continuity. Equivalently take limits of the weighted minimization inequalities using continuous primitives at fixed routes.
+\end{proof}
+
+\hd{Integrated steady state}
+For free trade use a common centered goods log price $v$. Put $L_i(v)=\|(\exp(v_j+x{\bf1}_{i=j}))_j\|_n$, $B_i^*=[A_i(\kappa\beta_i)^\kappa]^m$. Then
+\[
+ S_{ij}=\frac{\exp(n(v_j+x{\bf1}_{i=j}))}{L_i^n},\qquad
+ E_i=N^{-\kappa m} B_i^* L_i^m .
+\]
+World clearing $\sum_i E_i S_{ij}=\sum_i E_i/N$ is the stationarity condition for minimizing $\sum_i B_i^* L_i^m$ over centered $v$. This objective is strictly convex and coercive (each log norm is strictly convex on the centered subspace). Its minimizer is unique, smooth by the positive definite Hessian, and bounded uniformly in $x\ge0$ by comparing with zero prices after dividing the objective by $e^{mx}$. As $x\to\infty$ the scaled objective converges uniformly on compact sets to $\sum B_i^*e^{mv_i}$, so limiting integrated prices exist and every off-diagonal share is $\Theta(e^{-nx})$.
+
+\hd{A specialization coordinate observable from shares}
+When $B_i^*$ are equal the inherited diagonal share is $e^{nx}/(e^{nx}+N-1)$, strictly increasing. For arbitrary sizes one need not assume monotonicity of an unadjusted concentration index. For $i\ne l$ the cross-ratio
+\[
+    \frac12\log\frac{S_{ii}S_{ll}}{S_{il}S_{li}}=nx
+\]
+eliminates all prices. This is a relative measure of specialization in the pair, not an individual concentration measure. A separate within-location statement below uses the local leading share on the entire parameter range if that share is monotone.
+
+\begin{thm}[Interior maximum for a unilateral reform]\label{t:net}
+The consumption supplement at the reforming location is continuous in $x\ge0$, zero at zero, $\Theta(x^2)$ near zero, and $O(e^{-nx})$ in absolute value in the upper tail. Hence it has a positive interior maximum, also in the relative specialization coordinate or, with equal $B_i^*$, in the own share. A common increase in comparative advantage across locations is being varied. This is not a cross-sectional ordering theorem.
+\end{thm}
+\begin{proof}
+\emph{Paths.}
+For bounded $x$, domestic use of inherited shares yields $Q_i\ge c K_i^\kappa$ uniformly on compacts since one can allocate equipment equally. This bound uses the fact that selling domestic output and buying inputs can always replicate domestic assembly. World physical supplies imply $Q_i\le C\sum_l K_l^\kappa$ by the arithmetic mean bound. Iteration bounds stocks away from zero and infinity uniformly in date on compacts. The spot construction then gives bounded price representatives. Recursion proves existence and uniqueness of the real perfect-foresight path, and geometric domination gives continuity of lifetime values.
+
+\emph{Entry.}
+At $x=0$ the integrated shares are uniform. For $x$ small, all dates admit domestic clearing, because at zero the within-row prices coincide and all foreign route inequalities are strict. More explicitly, at impact the domestic equipment allocation is uniform and the fixed capacity vector is $S_i$. Uniform expenditure determines relative goods prices inversely to supplies. With free capacity both factors are uniform in autarky. At every later date uniform shares are feasible for sufficiently small $x$ since $b_{i1}<1$. These price ratios are independent of total stock. Choose row scales making each row's mean log price zero. By continuity the strict inequalities persist. From integrated clearing, if $\omega_j= B_j^*/\sum B_l^*$, differentiation at zero gives $v_j'=1/N-\omega_j$, since expenditure-weight derivatives cancel there. In particular $S_{ii}'(0)=n(1-\omega_i)/N>0$.
+The direct log output gain is
+\[
+  g_i=-\frac{a}{mN}\sum_j\log(NS_{ij})=\Theta(x^2)
+\]
+by a Taylor expansion on the simplex. Only date zero binds in this neighborhood. Subsequent log gains are $\kappa^t g_i$, so $\log(1+\lambda_i)=(1-\beta_i)g_i/(1-\kappa\beta_i)$.
+
+\emph{Upper tail.}
+Write $q=e^{-nx}$. Normalize $K,Q$ by $e^{mx}$ and scale prices so their largest level equals one. Fix a positive compact box of normalized stocks. Total normalized income is bounded below uniformly: for the highest-priced good, the price in its own leading location is bounded below by the reciprocal of the largest route cost. That location can assign integrated shares and use equipment there, producing a normalized quantity bounded away from zero. Column balance gives each good $1/N$ of world revenue. All normalized physical supplies are bounded above, so the highest price of \emph{each} good is bounded away from zero. Arbitrage extends this to every price.
+
+The unconstrained shares in a row have off-diagonal entries $O(q)$. Lower bounds on them are also $O(q)$. The constrained formula with a common normalizer therefore gives off-diagonal shares $O(q)$ and revenue shares $O(q)$ since $e^{-mx}q^a=q$. Each nonleader in a good therefore imports for large $x$. Its price is exactly the leader's price times the shortest delivery cost: trace positive inflows backward to the only net supplier along tight arcs. All route costs strictly exceed one off the diagonal, so no directed cycle of such arcs is possible.
+
+Rescale prices again to make mean normalized nominal income one. Column balance gives each normalized income $1+O(q)$. Thus the leader prices satisfy $v_{ii}=-\log A_i-\kappa\log\widehat K_i+O(q)$, with hats denoting normalized quantities. Write $D_i=(\prod_j\tau_{jij})^{1/N}$ for the geometric mean cost of receiving leaders' goods. It follows that
+\[
+ \log\widehat Q_i=-\log(ND_i)
+    +\frac1N\sum_j(\log A_j+\kappa\log\widehat K_j)+O(q).
+\]
+All estimates are uniform on the fixed box and in date. The leading affine log stock map is a sup-norm contraction with coefficient $\kappa$. Choose a large symmetric log box containing the integrated normalized initial stocks and mapped strictly inward by this affine map. Both exact maps preserve that box for large $x$. Their log path differences are therefore uniformly $O(q)/(1-\kappa)$, even without a contraction for the exact maps. Discount and truncate the parameter interval to prove the assertion.
+\end{proof}

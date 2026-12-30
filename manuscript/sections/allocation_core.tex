@@ -1,0 +1,39 @@
+\section{A bound for the entire transition}
+A location inherits sector-specific capital. At date zero the trade regime changes permanently from $I$ to $D$. Compare the inherited optimum $A$ with an optimum $B$ that has a single opportunity to change the initial split at fixed total stock. Thereafter technologies, prices implicit in the production frontier, and constraints coincide. A consumption supplement is paid to households outside the production problem. This measures the cost of inherited composition, including date zero. It excludes the common change in long-run opportunities.
+
+\hd{Primitives}
+Use inherited total capital as numeraire for all quantities, so $K_0=1$. Write $k=Ks$, $K=\sum_j k_j$, with $s$ on the finite simplex. Post-shock output is $K^\alpha f(s)$, $0<\alpha<1$, continuous and concave in the stock vector, zero at the origin. Put
+\[
+ a=\max_s f(s)=f(s_D),\qquad b=f(s_I),\qquad G=a-b,\qquad m=b-\delta>0 .
+\]
+The integrated shares $s_I$ are interior. Capital obeys $k'_j=(1-\delta)k_j+I_j$, $I_j\ge0$, $0<\delta\le1$. Consumption cannot exceed output less $\sum_j[I_j+P(I_j,k_j)]$. The common installation cost $P(I,k)=k\phi(I/k)$ uses a finite continuous convex function on $[0,\infty)$ with $\phi\ge0$ and $\phi(\delta)=0$. Take its closed perspective
+\[
+ P(0,0)=0,\qquad P(I,0)=I\lim_{v\to\infty}\phi(v)/v\quad(I>0).
+\]
+This is the lower semicontinuous convex extension by taking limits from positive stocks (at the origin use nonnegativity). The limit exists by convexity. Infinite cost at positive investment from zero stock is appropriate for superlinear $\phi$. Imposing it also for zero fees would break closedness. Mixing with permanent replacement approximates the same values under a no-restart convention.
+
+\hd{Welfare}
+Let $w_t=(1-\beta)\beta^t$, $0<\beta<1$. Maximize $\sum w_t u(c_t)$ with $u'(c)=c^{-\sigma}$, $\sigma>0$, using the limit at zero. Equivalently maximize the power mean $W(c)=u^{-1}(\sum w_tu(c_t))$, including the geometric mean. Then $1+\lambda=W_B/W_A$. The free opportunity is optional. Homogeneity makes normalization innocuous.
+
+\begin{lem}[Existence and parameter continuity]\label{l:exist}
+Both optima exist and have positive consumption at every finite date. Their values and $\lambda$ are continuous under continuous variation of $f,s_I$ with $m>0$ and fixed technology of investment, where $f$ varies uniformly on the simplex.
+\end{lem}
+\begin{proof}
+Set $L=\max\{1,(a/\delta)^{1/(1-\alpha)}\}$ and $M=aL^\alpha$. The inequality $K'\le(1-\delta)K+aK^\alpha$ gives $K\le L$ by induction, and $I_j,c\le M$. These bounds hold locally uniformly. The stock and flow constraints have closed graph. Diagonal extraction on the bounded coordinate boxes gives a feasible limit. The utility sum is upper semicontinuous by Fatou applied to nonnegative shortfalls from a common upper utility bound. Replacement at the inherited split gives $c=m$ forever. This proves existence, finiteness and upper semicontinuity of optimal utility. If $u(0)$ is finite, mixing a plan having a zero with replacement gains order $\epsilon^{1-\sigma}$ at that date while losses elsewhere are at most order $\epsilon$ by concavity. Infinite negative utility at zero rules it out directly in the other cases.
+
+For the reverse inequality fix an optimal path. Mix its stocks and investments with weight $h\in(0,1)$ on the inherited stationary plan, consuming $(1-h)c_t+hm/2$. Concavity of net resources leaves slack at least $hm/2$ at every date, and stocks in each sector are uniformly positive. For nearby parameters change every stock vector by the constant difference in inherited shares, and every investment by $\delta$ times that difference. In the free problem the initial total is unchanged, so this is allowed there too. Stocks and investments stay nonnegative since the mixture included replacement. Uniform continuity on this bounded set away from zero sector stocks preserves feasibility. The displayed consumption delivers at least $(1-h)V+h u(m/2)$ by concavity, where $V$ is optimal normalized utility. Let $h$ decrease to zero. This argument also proves the assertion about no-restart suprema.
+\end{proof}
+
+\begin{thm}[Two-sided comparison]\label{t:compare}
+At every parameter value,
+\[
+ {\quad (1-\beta)\frac{m^\sigma}{M^{\sigma+1}}G
+ \ \le\ \lambda\ \le\ \frac{L^\alpha}{m}G .\quad}
+\]
+In particular the welfare loss is of exactly the order of the normalized impact output gap whenever $a$ is bounded above and $m$ bounded away from zero.
+\end{thm}
+\begin{proof}
+For any path keep its total stocks and investments, and assign both in shares $s_D$ at all dates. This preserves accumulation. Jensen's inequality gives $\sum_jP(I_j,k_j)\ge P(\sum I_j,K)$, with equality on the new path, also at the closed boundary. Output is maximal for each total. Thus $B$ can use a constant share, and applying this construction to $A$ increases date-zero consumption by at least $G$ with no loss later. The difference in normalized utilities is at least $(1-\beta)M^{-\sigma}G$. Since $m\le W_A\le W_B\le M$, concavity gives $u(W_B)-u(W_A)\le m^{-\sigma}M\lambda$.
+
+Conversely copy the totals of that free optimum at shares $s_I$. Its net resources may be negative but are at least $c^B_t-D$, where $D=L^\alpha G$. Mix these stocks and investments with weight $h=D/(D+m)$ on permanent replacement at $s_I$. The resulting net resources are at least $(1-h)(c^B_t-D)+hm=(1-h)c^B_t$. This is a feasible plan for $A$. Homogeneity yields $W_A\ge(1-h)W_B$, proving the upper bound. No uniform lower bound on optimal consumption or convergence theorem for the optimal policy is required.
+\end{proof}

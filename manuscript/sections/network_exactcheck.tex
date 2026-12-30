@@ -1,0 +1,20 @@
+\section{Numerical verification of the bilateral economy}
+The example takes $a=.45,\kappa=.32,(A_H,A_F)=(1,1.2)$, $(\beta_H,\beta_F)=(.95,.92)$, $\tau_I=1.15,\tau_D=2.10$ and survival factors $(.94,.90)$ raised to date $t$. It is illustrative. The solver computes physical shipments and market clearing, compares both steady states with free spot allocations, tests the local expansion via its exact finite-$R$ formula, and checks the two right-tail coefficients. At $R=300$ the computed scaled log supplements differ from their limiting coefficients by less than one part per million in relative terms.
+
+\begin{center}
+\small
+\begin{tabular}{@{}rrrrrr@{}}
+\toprule
+$R$ & Home CE & Foreign CE & Impact $V$ & Average $V$ & $\mathcal D_Q$\\
+\midrule
+1.40 & 0.16637 & 0.00000 & $-0.07942$ & 0.01471 & 0.11152\\
+2.10 & 1.31657 & $-0.49434$ & $-2.39161$ & $-0.53757$ & 0.76906\\
+4.00 & 0.34652 & $-0.36354$ & $-1.06187$ & 0.01033 & 0.00000\\
+12.00 & 0.01769 & $-0.02105$ & $-0.07483$ & 0.00160 & 0.00000\\
+\bottomrule
+\end{tabular}
+\end{center}
+\noindent
+CE entries are percentage supplements. Volume columns are 100 times log differences (released less actual) at integrated producer prices, on impact and averaged with home discount weights. The shortfall column uses 100 times discounted positive log gaps below the new steady income. The home welfare peak on 183 sampled points is at $R=2.10$. The shortfall in real income peaks at $1.94$ on this grid. At the welfare peak the fixed-price quantity comparison has the opposite sign, including when date zero is omitted.
+
+A further 200 seeded draws vary equipment and sector elasticities, productivity, discounting, barriers and lock survival. In 83 draws the global sign condition applies. No computed home welfare gain is negative beyond $10^{-8}$ percentage points. In 69 draws the product of the home supplement in percent and the average fixed-price log gain in log points times 100 is below $-10^{-9}$. This is a diagnostic over a chosen sample, not a probability statement. All reported simulations are truncations (90 periods on the grid, 110 in the draws). See \texttt{test\_ge.py} and the output files for details.

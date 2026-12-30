@@ -1,0 +1,54 @@
+\section{A comparison principle beyond CRRA}
+\label{sec:utility}
+A useful separation is between technology, which delivers bounds in units of the consumption good, and preferences, which convert those bounds into welfare. The next result also permits different investment technologies across sectors. I write $\E$ for averaging with weights $w_t$. A unit of normalized consumption can be worth $N>0$ physical units. Let $v(c)=u(Nc)$ up to positive affine normalization. Assume $u$ is strictly increasing, strictly concave, continuously differentiable on positive consumption with $u'(0+)=\infty$. Define the supplement on the actual optimal path by
+\[
+             \E v((1+\lambda)c^A)=V_B .
+\]
+This is generally different from the ratio of constant consumption equivalents.
+
+\begin{thm}[Resource comparison]\label{t:resource}
+Assume optimal plans exist, $A$ is feasible for $B$, all feasible consumptions lie in $[0,M]$, and a plan for $A$ can provide $m>0$ each date. Mixing stocks and controls within either problem preserves the non-consumption constraints and delivers at least the mixture of net resources. Suppose
+\begin{enumerate}
+\item a plan for $B$ improves on $c^A$ by $g\ge0$ at date zero with no later loss;
+\item a candidate for $A$ meets all non-consumption constraints and delivers net resources at least $c^B_t-D$ at every date, $D\ge0$.
+\end{enumerate}
+Then, with $J=v'(m/2)/v'(2M)$,
+\[
+ \lambda\ \ge\ \frac{(1-\beta)g}{2MJ},
+ \qquad
+ \lambda\ \le\ \frac{2MJ}{m^2}D
+ \quad\text{if }\ \frac{2MJ}{m^2}D\le1 .
+\]
+The constants are uniform in $N$ if relative risk aversion is bounded above by $\gamma$ and $M/m$ is bounded, since $J\le (4M/m)^\gamma$ (in the bounds on $\lambda$, measure $g,D$ relative to $m$). No curvature restriction at zero beyond Inada is required pointwise.
+\end{thm}
+\begin{proof}
+Mixing with the safe plan and the infinite slope at zero imply positive optimal consumption at every date as in Lemma~\ref{l:exist}. For $c=c^A$, the right derivative of the payoff from mixing toward the constant $m$ is nonpositive. Specifically the difference quotients are bounded below by $-Mv'(m/2)$ for mixing weights at most $1/2$ (a loss requires $c>m$). Fatou yields $\E[(m-c)v'(c)]\le0$. Hence
+\[
+ \E[c v'(c)]\le m\E[v'(c)]\le 2M v'(m/2).
+\]
+For the last inequality use $\E[(m/2-c)v'(c)]\le-(m/2)\E v'(c)$ and bound its negative part by $M v'(m/2)$. Integrability follows already from the first inequality on $\{c<m/2\}$. The supplement exists uniquely by strict increase, continuity on bounded scaling intervals by domination from below by $v(c)$, and monotone convergence to the utility ceiling, strictly above $V_B$. Its utility gain is at most $2M v'(m/2)\lambda$. The impact improvement gives at least $(1-\beta)v'(M)g$, proving the lower bound.
+
+Mix the candidate with weight $h=D/(D+m/2)$ on the safe plan. This funds $(1-h)c^B+h m/2$ pointwise. Concavity implies
+\[
+ V_B-V_A\le h[V_B-v(m/2)]\le (2D/m) M v'(m/2).
+\]
+A supplement $x\le1$ on $c^A$ delivers at least $x v'(2M)\E c^A\ge x v'(2M)m$ in utility by Jensen and the safe alternative. This suffices for the upper bound.
+\end{proof}
+
+\hd{Continuity of the supplement}
+In the setting of Lemma~\ref{l:exist}, allow $N$ to vary continuously in $(0,\infty)$ and keep physical utility fixed. Apply the same proof to physical consumption (the slack absorbs small changes in $N$). Strict concavity gives a unique optimal consumption sequence, so every convergent parameter sequence gives coordinatewise convergence by compactness and upper semicontinuity. For any fixed scaling $z\ge1$, expected utility of scaled actual consumption is continuous: upper semicontinuity follows by the same common ceiling argument. For the lower bound write it as optimal utility plus the expected nonnegative difference $u(zNc)-u(Nc)$ and apply Fatou at the positive limit path. Bracketing the root with fixed scalings proves continuity of $\lambda$, including at zero. This also works for the extensions below whenever the same slack construction applies.
+
+\begin{cor}[Technology without a power law]\label{c:nopower}
+Let $F$ be continuous, concave in stocks and bounded by $C(1+K^\nu)$ with $0<\nu<1$. Suppose an allocation $s_D$ maximizes output at every aggregate stock. Normalize $K_0=1$. Keep common depreciation and allow any common convex aggregate investment expenditure $Q(K,I)$ that is continuous at positive $K$, closed, at least $I$ and equal to $I$ at replacement. Sector expenditures together must be at least $Q$, with equality at proportional investment. Require joint convexity and continuity away from zero stocks, and $m=F(s_I)-\delta>0$. Define
+\[
+ g=F(s_D)-F(s_I),\qquad
+ D=\max_{0\le K\le L}\big[F(Ks_D)-F(Ks_I)\big],
+\]
+where $L\ge1$ satisfies $C(1+L^\nu)\le\delta L$. Theorem~\ref{t:resource} holds with these $g,D$ and $M=C(1+L^\nu)$. For CRRA the global upper bound is $\lambda\le D/m$.
+\end{cor}
+\begin{proof}
+Induction bounds $K$ by $L$. The free reallocation and the reverse copy in Theorem~\ref{t:compare} attain exactly the required comparisons, using the stated expenditure property. A common example is $F(k)=H(B(k))$ with a concave degree-one index $B$ and increasing concave $H$ satisfying the growth bound. If $H$ is Lipschitz on the relevant range and has slope bounded below at the unit-stock evaluations, then $D\le C' g$ by the mean value bound. Thus a principle of fixed proportions across scale suffices. The power exponent itself is dispensable.
+\end{proof}
+
+\hd{Implication for the mirror economy}
+Apply Theorem~\ref{t:resource} with $g=G$, $D=L^\alpha G$, and physical scale $N=K_I$. A bounded upper relative risk aversion preserves the exact tail order. The stationary saving formula is unchanged because utility derivatives cancel at a steady consumption level. Endogenous saving need not generate homothetic policy functions.
