@@ -8,6 +8,8 @@ Under the conditions I establish in the [manuscript](A%20Theorem%20on%20Speciali
 
 The welfare result holds across a broad class of economic environments. It does not hinge on a single functional form for preferences or production. I examine which assumptions each extension requires and when the relationship carries over to comparisons across locations within the same union. The inverted U allows for multiple peaks.
 
+**Archived version:** [Preliminary version, December 2026 (v0.2.0)](https://github.com/Domingo-Mingchen-Li/A-Theorem-on-Specialization-and-Disintegration/releases/tag/v0.2.0)
+
 ## Repository contents
 
 The [supplementary materials](Supplementary-Materials/) include the following files and directories.
